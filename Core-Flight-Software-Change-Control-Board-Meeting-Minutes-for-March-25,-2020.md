@@ -76,7 +76,14 @@ General Discussion:
 
 ***
 
-Invite list
+## Invite list
+
+| Name | Role | Tickets | Org | Present |
+|------|------|---------|-----|---------|
+|      |      |         |     |         |
+|      |      |         |     |         |
+|      |      |         |     |         |
+
 Name	Role	Tickets	Org	Present
 * GSFC
   * Jacob Hageman (cFS Framework Lead) x
