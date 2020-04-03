@@ -78,11 +78,9 @@ General Discussion:
 
 ## Invite list
 
-| Name | Role | Tickets | Org | Present |
-|------|------|---------|-----|---------|
-|      |      |         |     |         |
-|      |      |         |     |         |
-|      |      |         |     |         |
+| Name        | Role      | Tickets  | Org      | Present |
+|-------------|-----------|----------|----------|---------|
+| Leor Bleier | Developer | [556](https://github.com/nasa/cFE/issues/556); [559](https://github.com/nasa/cFE/issues/559) | GSFC\582 | x       |
 
 Name	Role	Tickets	Org	Present
 * GSFC
