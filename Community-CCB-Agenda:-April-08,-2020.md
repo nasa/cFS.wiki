@@ -18,21 +18,21 @@
 
 ## Closed Integration Candidate: 2020-03-18
 
-1. [cFS Bundle PR#57](https://github.com/nasa/cFS/pull/57)
-2. [cFE PR#566](https://github.com/nasa/cFE/pull/566)
-3. [OSAL PR#375](https://github.com/nasa/OSAL/pull/375)
-4. [sample_app PR#49](https://github.com/nasa/sample_app/pull/49)
-5. [sample_lib PR#16](https://github.com/nasa/sample_lib/pull/16)
-6. [cFS-Ground_System PR#64](https://github.com/nasa/cFS-GroundSystem/pull/64)
-7. [ci_lab PR#44](https://github.com/nasa/ci_lab/pull/44)
+1. cFS Bundle [PR#57](https://github.com/nasa/cFS/pull/57)
+2. cFE [PR#566](https://github.com/nasa/cFE/pull/566)
+3. OSAL [PR#375](https://github.com/nasa/OSAL/pull/375)
+4. sample_app [PR#49](https://github.com/nasa/sample_app/pull/49)
+5. sample_lib [PR#16](https://github.com/nasa/sample_lib/pull/16)
+6. cFS-Ground_System [PR#64](https://github.com/nasa/cFS-GroundSystem/pull/64)
+7. ci_lab [PR#44](https://github.com/nasa/ci_lab/pull/44)
 
 ## In-Progress Integration Candidate: 2020-04-01
 
-1. [cFS Bundle PR#57](https://github.com/nasa/cFS/pull/57)
-2. [cFE PR#566](https://github.com/nasa/cFE/pull/586)
-3. [OSAL PR#408](https://github.com/nasa/OSAL/pull/408)
-4. [PSP PR#151](https://github.com/nasa/OSAL/pull/151)
-5. [cFS-Ground_System PR#69](https://github.com/nasa/cFS-GroundSystem/pull/69)
+1. cFS Bundle [PR#57](https://github.com/nasa/cFS/pull/57)
+2. cFE [PR#566](https://github.com/nasa/cFE/pull/586)
+3. OSAL [PR#408](https://github.com/nasa/OSAL/pull/408)
+4. PSP [PR#151](https://github.com/nasa/OSAL/pull/151)
+5. cFS-Ground_System [PR#69](https://github.com/nasa/cFS-GroundSystem/pull/69)
 
 
 ## Review PRs:
