@@ -75,42 +75,42 @@
 
 | Name        | Role      | Tickets  | Org      | Present |
 |-------------|-----------|----------|----------|---------|
-| Leor Bleier | Developer | [556](https://github.com/nasa/cFE/issues/556); [559](https://github.com/nasa/cFE/issues/559) | GSFC\582 | x       |
+| Leor Bleier | Developer | [556](https://github.com/nasa/cFE/issues/556); [559](https://github.com/nasa/cFE/issues/559) | GSFC\582 |        |
 
 Name	Role	Tickets	Org	Present
 * GSFC
-  * Jacob Hageman (cFS Framework Lead) x
-  * Jonathan Wilmot (cFS Architect)
-  * Alan Cudmore (cFS Architect) x
-  * Gerardo Cruz-Ortiz (cFS Management) x
-  * Dan Knutsen (cFS Developer) x
-  * Jay Czarnecki (Software Process Imp) x
-  * Beth Timmons (GSFC Apps) x
-  * Dwaine Molock (Project Developer) x
+  * Jacob Hageman (cFS Framework Lead) 
+  * Jonathan Wilmot (cFS Program Manager)
+  * Alan Cudmore (cFS Architect) 
+  * Gerardo Cruz-Ortiz (cFS Management) 
+  * Dan Knutsen (cFS Developer) 
+  * Jay Czarnecki (Software Process Imp) 
+  * Beth Timmons (GSFC Apps) 
+  * Dwaine Molock (Project Developer) 
   * Anhelina Yurkova (cFS Test Automation)
 * JSC
   * Steve Duran	(PSP, OSAL Developer)
   * Ron Maglothin (Lunar CATALYST Developer)
   * Allen Brown	(AES Developer)
   * Thomas Brain (AES Integration)
-  * Tam Ngo	AES Lead			x
+  * Tam Ngo	AES Lead			
   * Carrejo, Daniel	Systems			
   * Schlesinger, Adam	Avionics and Software			
   * Thad Flemming
 * ARC
-  * Chris Knight (SBN Developer & Research) x
+  * Chris Knight (SBN Developer & Research) 
   * Joseph (Pat) Castle				
   * Michael Scott				
   * Craig Pires				
 * LaRC
-  * Chris Thames (Lead/FSW Management) x
+  * Chris Thames (Lead/FSW Management) 
   * Noah Ryan (Software Developer)
 * MSFC
   * Deanna Whitehead
   * Stefanie Justice
   * Lisa Vanderaar (Software lead)
 * GRC
-  * Joe Hickey (cFS Developer) x
+  * Joe Hickey (cFS Developer) 
 * IV&V
   * Matt Grubb (SmallSat baseline, build testing)
 * JHU/APL
