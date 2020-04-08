@@ -33,10 +33,15 @@
 
 1. cFS Bundle [PR#57](https://github.com/nasa/cFS/pull/57)
 2. cFE [PR#566](https://github.com/nasa/cFE/pull/586)
-3. OSAL [PR#408](https://github.com/nasa/OSAL/pull/408)
+3. OSAL [PR#408](https://github.com/nasa/OSAL/pull/408)*
 4. PSP [PR#151](https://github.com/nasa/OSAL/pull/151)
 5. cFS-Ground_System [PR#69](https://github.com/nasa/cFS-GroundSystem/pull/69)
 
+*[OSAL PR#396](https://github.com/nasa/osal/pull/396) doesn't work with current cFE using OMIT_DEPRECATED. Here are some options:
+
+- Keep the merge pending and update the bundle without OSAL until the cFE update is implemented
+- Publish regardless of OMIT_DEPRECATED not working since the bundle works otherwise
+- Code-fence the newly "broken" cFE functionailty with it's own OMIT_DEPRECATED tags
 
 ## Review PRs:
 
@@ -91,6 +96,7 @@ Name	Role	Tickets	Org	Present
   * Beth Timmons (GSFC Apps) 
   * Dwaine Molock (Project Developer) 
   * Anhelina Yurkova (cFS Test Automation)
+
 * JSC
   * Steve Duran	(PSP, OSAL Developer)
   * Ron Maglothin (Lunar CATALYST Developer)
