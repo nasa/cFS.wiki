@@ -47,12 +47,16 @@
 
 ### cFE
 
-1. [PR#574](https://github.com/nasa/cFE/pull/574): Fix #573 update RTEMS example Toolchain
+1. [PR #574](https://github.com/nasa/cFE/pull/574): Fix #573 update RTEMS example Toolchain
+2. [PR #585](https://github.com/nasa/cFE/pull/585): Fix #581, Propagate the OSAL compile definitions to CFE build
 
 ### OSAL
 
-1. [PR#402](https://github.com/nasa/osal/pull/402): Fix #232, pthread stack min typo
-2. [PR#405](https://github.com/nasa/osal/pull/405): Fix #397, Remove old unit test example, add README.md, further macro cleanup
+1. [PR #402](https://github.com/nasa/osal/pull/402): Fix #232, pthread stack min typo
+2. [PR #404](https://github.com/nasa/osal/pull/404): OSAL build cleanup (multiple issues)
+3. [PR #405](https://github.com/nasa/osal/pull/405): Fix #397, Remove old unit test example, add README.md, further macro cleanup
+
+ 
 
 ### PSP
 
@@ -70,7 +74,7 @@
 
 ### sch_lab
 
-1. [PR ##38](https://github.com/nasa/sch_lab/pull/38): Fix #37, Opaque CFE_SB_MsgId_t values
+1. [PR #38](https://github.com/nasa/sch_lab/pull/38): Fix #37, Opaque CFE_SB_MsgId_t values
 
 ### sample_app
 
