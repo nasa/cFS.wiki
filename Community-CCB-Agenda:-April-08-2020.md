@@ -81,11 +81,6 @@
 
 ## Invite list
 
-| Name        | Role      | Tickets  | Org      | Present |
-|-------------|-----------|----------|----------|---------|
-| Leor Bleier | Developer | [556](https://github.com/nasa/cFE/issues/556); [559](https://github.com/nasa/cFE/issues/559) | GSFC\582 |        |
-
-Name	Role	Tickets	Org	Present
 * GSFC
   * Jacob Hageman (cFS Framework Lead) 
   * Jonathan Wilmot (cFS Program Manager)
@@ -96,6 +91,7 @@ Name	Role	Tickets	Org	Present
   * Beth Timmons (GSFC Apps) 
   * Dwaine Molock (Project Developer) 
   * Anhelina Yurkova (cFS Test Automation)
+  * Leor Bleier (cFS Developer)
 
 * JSC
   * Steve Duran	(PSP, OSAL Developer)
