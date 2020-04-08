@@ -13,8 +13,11 @@
 ## Other topics:
 
 - Trying out using [GitHub Wiki](https://github.com/nasa/cFS/wiki) for Agenda and Notes
+- Version Numbers: Currently we increase the revision whenever a new merge is done on `master`. Regardless of the number of commits or the scope of the change. This is not very informative for our users who might ask "can I upgrade?", the only working solution for them is to sift through the pull requests and commit messages. Would [Semantic Versioning](https://semver.org) be an option? For releases we could switch to named versions like Ubuntu does.
+
+### Relevant Links
 - Data call: https://form.jotform.com/200561554287052
-- GitHub project: https://github.com/orgs/nasa/projects/4
+- GitHub project board: https://github.com/orgs/nasa/projects/4
 
 ## Closed Integration Candidate: 2020-03-18
 
