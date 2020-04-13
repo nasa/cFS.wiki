@@ -1,4 +1,8 @@
-Agenda discussed at 
+Notes for [CCB Meeting on April 08, 2020](/nasa/cFS/wiki/Community-CCB-Agenda:-April-08-2020)
+
+All notes enclosed in 
+>comment blocks
+
 
 ## Other topics:
 
