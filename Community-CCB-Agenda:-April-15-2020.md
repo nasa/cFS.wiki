@@ -2,6 +2,7 @@
 
 - Intermediate minor release for NASA-Gateway
 - OSAL Feature Freeze
+- Reminder: Use the "ready for CCB" label to help us build the agenda
 
 ### Relevant Links
 - How are you using cFS?: https://form.jotform.com/200561554287052
@@ -52,21 +53,36 @@
 6. [PR #406](https://github.com/nasa/osal/pull/406) Fix #12, Comment update to correct for microseconds not always rounding up...
 
 ### PSP
+1. [PR #147](https://github.com/nasa/PSP/pull/147) Fix #76, Microsec conversion lost resolution
+2. [PR #152](https://github.com/nasa/PSP/pull/152) Fix #150, update doxygen comments to fix warnings
 
 ### ci_lab
-
-
-### to_lab
-
-
-### sch_lab
-
+No new PRs
 
 ### sample_app
+No new PRs
+
+### sch_lab
+No new PRs
+
+### to_lab
+No new PRs
+
+### cFS-GroundSystem
+
+1. [PR #60](https://github.com/nasa/cFS-GroundSystem/pull/60) Fix #59, Update cmd and tlm definitions to match code
+2. [PR #68](https://github.com/nasa/cFS-GroundSystem/pull/68) Fix #67, Remove mission_inc reference
+3. [PR #575](https://github.com/nasa/cFE/pull/575) Fix #88, Updates comments to note that the length limit of OS_MAX_PATH_LEN and OS_MAX_API_NAME includes null terminator
+4. [PR #73](https://github.com/nasa/cFS-GroundSystem/pull/73) Fix #9, Convert Guide-GroundSystem.txt file content to Markdown...
+5. [PR #70](https://github.com/nasa/cFS-GroundSystem/pull/70) Remove .DS_Store file, add this file to `.gitignore`.
 
 
 ## Review issues
 
+### cFE
+1. [#65](https://github.com/nasa/cFS/issues/65) Add build verification scripts (CTF based)
+2. [#609](https://github.com/nasa/cFE/issues/609) EVS "CFE_PLATFORM_EVS_LOG_ON" option unit test failure
+3. [#612](https://github.com/nasa/cFE/issues/612) Unit tests need to link with UT_COVERAGE_COMPILE_FLAGS/UT_COVERAGE_LINK_FLAGS
 
 ## Invite list
 
