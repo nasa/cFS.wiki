@@ -3,7 +3,7 @@
 - Intermediate minor release for NASA-Gateway
 - OSAL Feature Freeze
 - Reminder: Use the `ready for CCB` label to help us build the agenda
-- Propoe New Labels: 
+- Propose New Labels: 
   - `NASA`: To prioritize issues and PRs needed by a NASA project
   - `unit test`: To identify unit-test related issues
 
