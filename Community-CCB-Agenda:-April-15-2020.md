@@ -2,7 +2,11 @@
 
 - Intermediate minor release for NASA-Gateway
 - OSAL Feature Freeze
-- Reminder: Use the "ready for CCB" label to help us build the agenda
+- Reminder: Use the `ready for CCB` label to help us build the agenda
+- Propoe New Labels: 
+  - `NASA`: To prioritize issues and PRs needed by a NASA project
+  - `unit test`: To identify unit-test related issues
+
 
 ### Relevant Links
 - How are you using cFS?: https://form.jotform.com/200561554287052
@@ -21,11 +25,10 @@
 
 ## In-Progress Integration Candidate: 2020-04-08
 
-1. cFS Bundle [PR#TBD](https://github.com/nasa/cFS/pull/TBD)
-2. cFE [PR#TBD](https://github.com/nasa/cFE/pull/TBD)
-3. OSAL [PR#TBD](https://github.com/nasa/OSAL/pull/TBD)*
-4. PSP [PR#TBD](https://github.com/nasa/OSAL/pull/TBD)
-5. cFS-Ground_System [PR#TBD](https://github.com/nasa/cFS-GroundSystem/pull/TBD)
+1. cFS Bundle [PR#66](https://github.com/nasa/cFS/pull/66)
+2. cFE [PR#615](https://github.com/nasa/cFE/pull/615)
+3. OSAL [PR#TBD] 
+4. PSP [PR#153](https://github.com/nasa/PSP/pull/153)
 
 ## Review PRs:
 
