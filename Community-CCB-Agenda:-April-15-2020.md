@@ -42,9 +42,14 @@
 10. [PR #474](https://github.com/nasa/cFE/pull/474) CMake: minor changes to improve the CLion IDE CMake experience
 
 
-
 ### OSAL
 
+1. [PR #414](https://github.com/nasa/osal/pull/414) Fix #368, Deprecate os_fs_err_name_t
+2. [PR #415](https://github.com/nasa/osal/pull/415) Fix #366, Deprecated exception handling APIs
+3. [PR #411](https://github.com/nasa/osal/pull/411) Fix #407, Resolve doxygen warnings for main doc
+4. [PR #398](https://github.com/nasa/osal/pull/398) Fix #88, Add test for name too long and update comments
+5. [PR #409](https://github.com/nasa/osal/pull/409) Fix #377, #390, #392, osal select API unit tests and fixes
+6. [PR #406](https://github.com/nasa/osal/pull/406) Fix #12, Comment update to correct for microseconds not always rounding up...
 
 ### PSP
 
