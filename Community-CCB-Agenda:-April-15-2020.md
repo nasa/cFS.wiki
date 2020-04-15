@@ -59,6 +59,7 @@
 
 ### OSAL
 
+0. [PR #418](https://github.com/nasa/osal/pull/418) Fix #354, Split out shell API
 1. [PR #414](https://github.com/nasa/osal/pull/414) Fix #368, Deprecate os_fs_err_name_t
 2. [PR #415](https://github.com/nasa/osal/pull/415) Fix #366, Deprecated exception handling APIs
 3. [PR #411](https://github.com/nasa/osal/pull/411) Fix #407, Resolve doxygen warnings for main doc
