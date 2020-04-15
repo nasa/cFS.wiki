@@ -26,12 +26,13 @@
 ## In-Progress Integration Candidate: 2020-04-08
 
 1. cFS Bundle [PR #66](https://github.com/nasa/cFS/pull/66)
-2. cFE [PR #615](https://github.com/nasa/cFE/pull/615)*a
-3. OSAL [PR #417](https://github.com/nasa/osal/pull/417)*b
+2. cFE [PR #615](https://github.com/nasa/cFE/pull/615) *See (a)*
+3. OSAL [PR #417](https://github.com/nasa/osal/pull/417) *See (b)*
 4. PSP [PR #153](https://github.com/nasa/PSP/pull/153)
 
-*a: Fast-Tracked [cFE PR #613](https://github.com/nasa/cFE/pull/613) Fix #612, Update coverage compile/link flag options*
-*b: Waiting on detailed review of [OSAL PR #404](https://github.com/nasa/osal/pull/404)
+*(a) Fast-Tracked [cFE PR #613](https://github.com/nasa/cFE/pull/613) Fix #612, Update coverage compile/link flag options*
+
+*(b) Waiting on detailed review of [OSAL PR #404](https://github.com/nasa/osal/pull/404)*
 
 ## Review PRs:
 
