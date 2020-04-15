@@ -45,6 +45,7 @@
 
 ### cFE
 
+0. [PR #605](https://github.com/nasa/cFE/pull/605) Fix #494
 1. [PR #602](https://github.com/nasa/cFE/pull/602) Fix #263, Consistent use of MsgId types
 2. [PR #588](https://github.com/nasa/cFE/pull/588) Fix #583, CFE_ES startup table
 3. [PR #584](https://github.com/nasa/cFE/pull/584) Fix #335: Shell unsigned pkt length bug
