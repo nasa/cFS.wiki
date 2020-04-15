@@ -1,6 +1,6 @@
 ## New topics:
 
-- Intermediate minor release for NASA-Gateway
+- [ ] Intermediate minor release for NASA-Gateway
 - OSAL Feature Freeze: 38 milestone 5.1 issues
   - unit test: 9
   - doc: 2
