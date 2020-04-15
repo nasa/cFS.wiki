@@ -1,7 +1,14 @@
 ## New topics:
 
 - Intermediate minor release for NASA-Gateway
-- OSAL Feature Freeze
+- OSAL Feature Freeze: 38 milestone 5.1 issues
+  - unit test: 9
+  - doc: 2
+  - code: 12
+    - need assignment: 2
+    - work in progress: 7
+    - static analysis warnings: 3
+  - pull request (linked:pr, - for not): 15
 - Reminder: Use the `ready for CCB` label to help us build the agenda
 - Propose New Labels: 
   - `NASA`: To prioritize issues and PRs needed by a NASA project
