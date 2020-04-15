@@ -10,7 +10,7 @@
     - static analysis warnings: 3
   - pull request (linked:pr, - for not): 15
 - Reminder: Use the `ready for CCB` label to help us build the agenda
-- Propose New Labels: 
+- Propose New Labels:
   - `NASA`: To prioritize issues and PRs needed by a NASA project
   - `unit test`: To identify unit-test related issues
 
@@ -92,12 +92,13 @@ No new PRs
 5. [PR #70](https://github.com/nasa/cFS-GroundSystem/pull/70) Remove .DS_Store file, add this file to `.gitignore`.
 
 
-## Review issues
-
 ### cFE
+1. [#609](https://github.com/nasa/cFE/issues/609) EVS "CFE_PLATFORM_EVS_LOG_ON" option unit test failure
+2. [#612](https://github.com/nasa/cFE/issues/612) Unit tests need to link with UT_COVERAGE_COMPILE_FLAGS/UT_COVERAGE_LINK_FLAGS
+3. [#603](https://github.com/nasa/cFE/issues/603) CFE_EVS_SendEvent stub should provide full context
+
+### cFS Bundle
 1. [#65](https://github.com/nasa/cFS/issues/65) Add build verification scripts (CTF based)
-2. [#609](https://github.com/nasa/cFE/issues/609) EVS "CFE_PLATFORM_EVS_LOG_ON" option unit test failure
-3. [#612](https://github.com/nasa/cFE/issues/612) Unit tests need to link with UT_COVERAGE_COMPILE_FLAGS/UT_COVERAGE_LINK_FLAGS
 
 ## Invite list
 
