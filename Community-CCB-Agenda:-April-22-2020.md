@@ -8,7 +8,7 @@
 - New Labels:
     - `deprecate`: To identify issues that deprecate features
     - `TBL`: Any other "services"?
-- Notes: [Inline](/Community-CCB-Agenda:-April-15-2020.md) vs [separate document](/Community-CCB-Notes:-April-08-2020.md)?
+- Notes: [Inline](/nasa/cFS/wiki/Community-CCB-Agenda:-April-15-2020) vs [separate document](/nasa/cFS/wiki/Community-CCB-Notes:-April-08-2020)?
 - Meta Agenda: Numbering to count number of items as opposed to reset for each repo.
 - Special CCB Extension from 1-2pm EST today for OSAL ticket
 
