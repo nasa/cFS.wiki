@@ -7,69 +7,82 @@
   - Option 2: Apply option 1 retroactively based on last tag
 - New Labels:
     - `deprecate`: To identify issues that deprecate features
+    - `TBL`: Any other "services"?
+- Meta Agenda: Numbering to count number of items as opposed to reset for each repo.
+- Special CCB Extension from 1-2pm EST today for OSAL ticket
 
 ### Relevant Links
 - How are you using cFS?: https://form.jotform.com/200561554287052
 - GitHub project board: https://github.com/orgs/nasa/projects/4 (only accessible to cFS team members)
 
 
-## Closed Integration Candidate: 2020-04-01
+## Closed Integration Candidate: 2020-04-08
 
-1. cFS Bundle [PR#57](https://github.com/nasa/cFS/pull/57)
-2. cFE [PR#566](https://github.com/nasa/cFE/pull/586)
-3. OSAL [PR#408](https://github.com/nasa/OSAL/pull/408)*
-4. PSP [PR#151](https://github.com/nasa/OSAL/pull/151)
-5. cFS-Ground_System [PR#69](https://github.com/nasa/cFS-GroundSystem/pull/69)
+- cFS Bundle [PR #66](https://github.com/nasa/cFS/pull/66)
+- cFE [PR #615](https://github.com/nasa/cFE/pull/615)
+- OSAL [PR #417](https://github.com/nasa/osal/pull/417)
+- PSP [PR #153](https://github.com/nasa/PSP/pull/153)
 
-*[OSAL PR#396](https://github.com/nasa/osal/pull/396) doesn't work with current cFE using OMIT_DEPRECATED. --> fixed by Fast-Tracking [cFE PR#595](https://github.com/nasa/cFE/pull/595)*
+## In-process Integration Candidate: 2020-04-15
 
-## In-Progress Integration Candidate: 2020-04-08
+- cFS Bundle [PR #70](https://github.com/nasa/cFS/pull/70)
+- cFE [PR #635](https://github.com/nasa/cFE/pull/635)
+- OSAL [PR #433](https://github.com/nasa/osal/pull/433)
+- PSP [PR #155](https://github.com/nasa/PSP/pull/155)
+- cFS-GroundSystem [PR #74](https://github.com/nasa/cFS-GroundSystem/pull/74)
 
-1. cFS Bundle [PR #66](https://github.com/nasa/cFS/pull/66)
-2. cFE [PR #615](https://github.com/nasa/cFE/pull/615) *See (a)*
-3. OSAL [PR #417](https://github.com/nasa/osal/pull/417) *See (b)*
-4. PSP [PR #153](https://github.com/nasa/PSP/pull/153)
-
-*(a) Fast-Tracked [cFE PR #613](https://github.com/nasa/cFE/pull/613) Fix #612, Update coverage compile/link flag options*
-
-*(b) Waiting on detailed review of [OSAL PR #404](https://github.com/nasa/osal/pull/404)*
 
 ## Review PRs:
 
 ### cFE
 
-0. [PR #605](https://github.com/nasa/cFE/pull/605) Fix #494
-1. [PR #602](https://github.com/nasa/cFE/pull/602) Fix #263, Consistent use of MsgId types
-2. [PR #588](https://github.com/nasa/cFE/pull/588) Fix #583, CFE_ES startup table
-3. [PR #584](https://github.com/nasa/cFE/pull/584) Fix #335: Shell unsigned pkt length bug
-4. [PR #577](https://github.com/nasa/cFE/pull/577) Fix #344, Remove mission/platform include dirs
-5. [PR #582](https://github.com/nasa/cFE/pull/582) Fix #580, Deprecate CFE_OS_ abstracted error codes
-6. [PR #578](https://github.com/nasa/cFE/pull/578) Fix #240, removes MESSAGE_FORMAT_IS_CCSDS ifdefs from code
-7. [PR #575](https://github.com/nasa/cFE/pull/575) Fix #88, Updates comments to note that the length limit of OS_MAX_PATH_LEN and OS_MAX_API_NAME includes null terminator
-8. [PR #598](https://github.com/nasa/cFE/pull/598) Fix #295, Resolve app table scanning race conditions
-9. [PR #605](https://github.com/nasa/cFE/pull/605) Fix #494, Updates CFE_SB_GetLastSenderID to check if message has been sent on pipe
-10. [PR #474](https://github.com/nasa/cFE/pull/474) CMake: minor changes to improve the CLion IDE CMake experience
+1. [PR #606](https://github.com/nasa/cFE/pull/606), Fix #503 - better events for CFE_TBL_Load()
+2. [PR #622](https://github.com/nasa/cFE/pull/622), Fix #121, Add check for UsedFlag and sets APID to CFE_TBL_NOT_OWNED
+3. [PR #492](https://github.com/nasa/cFE/pull/492), Unit test macros and example use with SB
+4. [PR #619](https://github.com/nasa/cFE/pull/619), Fix #591, Avoid deadlock in CFE_ES_CreatObjects
+5. [PR #624](https://github.com/nasa/cFE/pull/624), Fix #623, Replace OS_FS_* return codes with common definitions
+6. [PR #625](https://github.com/nasa/cFE/pull/625), Fix #410, separate SYSLOG configurable defaults for power on
 
 
 ### OSAL
 
-0. [PR #418](https://github.com/nasa/osal/pull/418) Fix #354, Split out shell API
-1. [PR #414](https://github.com/nasa/osal/pull/414) Fix #368, Deprecate os_fs_err_name_t
-2. [PR #415](https://github.com/nasa/osal/pull/415) Fix #366, Deprecated exception handling APIs
-3. [PR #411](https://github.com/nasa/osal/pull/411) Fix #407, Resolve doxygen warnings for main doc
-4. [PR #398](https://github.com/nasa/osal/pull/398) Fix #88, Add test for name too long and update comments
-5. [PR #409](https://github.com/nasa/osal/pull/409) Fix #377, #390, #392, osal select API unit tests and fixes
-6. [PR #406](https://github.com/nasa/osal/pull/406) Fix #12, Comment update to correct for microseconds not always rounding up...
+
+7. [PR #403](https://github.com/nasa/osal/pull/403), Fix #346, Adds library build, functional, and coverage test to CI
+8. [PR #428](https://github.com/nasa/osal/pull/428), Fix #425, Correct Test_OS_ConvertToArrayIndex assertion typo
+9. [PR #418](https://github.com/nasa/osal/pull/418) Fix #354, Shell related API separated for optional implementation
+10. [PR #426](https://github.com/nasa/osal/pull/426), Fix #424, Add looping wait for self exiting task #426
+11. [PR #423](https://github.com/nasa/osal/pull/423), Fix #344, Consistent directory entry size limit #423
+12. [PR #421](https://github.com/nasa/osal/pull/421) Fix #262, Removes OS_FS_* defines that aren't unique to FS #421
+13. [PR #431](https://github.com/nasa/osal/pull/431), unit-tests/osloader-test: make modules always be built for the test **Need to format title**
+14. [PR #634](https://github.com/nasa/cFE/pull/634), Fix #632, Infer OSAL_SYSTEM_BSPTYPE from CFE_SYSTEM_PSP_NAME
+
+### Special Topic
+15. [PR #427](https://github.com/nasa/osal/pull/427) Fix #285, Refactor OSAL code selection #427
+
+
+#### Fast Tracked
+16. [PR #422](https://github.com/nasa/osal/pull/422) Fix #413, Add reference to osal user's guide from ReadMe
 
 ### PSP
-1. [PR #147](https://github.com/nasa/PSP/pull/147) Fix #76, Microsec conversion lost resolution
-2. [PR #152](https://github.com/nasa/PSP/pull/152) Fix #150, update doxygen comments to fix warnings
+No new PRs
 
 ### ci_lab
 No new PRs
 
+### elf2cfetbl
+17. [PR #36](https://github.com/nasa/elf2cfetbl/pull/36), Fix #33, Resolve print format mismatches on 32-bit host
+
 ### sample_app
-No new PRs
+18. [PR #57](https://github.com/nasa/sample_app/pull/57), Fix #56, Update coverage compile/link flag options
+
+#### Fast Tracked
+19. [PR #59](https://github.com/nasa/sample_app/pull/59), Fix #50, Reference skeleton_app in ReadMe
+
+### sample_lib
+20. [PR #20](https://github.com/nasa/sample_lib/pull/20), Fix #19, Update coverage compile/link flag options
+
+#### Fast Tracked
+21. [PR #18](https://github.com/nasa/sample_lib/pull/18), Fix #17, Fix Doxygen Warnings
 
 ### sch_lab
 No new PRs
@@ -78,21 +91,15 @@ No new PRs
 No new PRs
 
 ### cFS-GroundSystem
-
-1. [PR #60](https://github.com/nasa/cFS-GroundSystem/pull/60) Fix #59, Update cmd and tlm definitions to match code
-2. [PR #68](https://github.com/nasa/cFS-GroundSystem/pull/68) Fix #67, Remove mission_inc reference
-3. [PR #575](https://github.com/nasa/cFE/pull/575) Fix #88, Updates comments to note that the length limit of OS_MAX_PATH_LEN and OS_MAX_API_NAME includes null terminator
-4. [PR #73](https://github.com/nasa/cFS-GroundSystem/pull/73) Fix #9, Convert Guide-GroundSystem.txt file content to Markdown...
-5. [PR #70](https://github.com/nasa/cFS-GroundSystem/pull/70) Remove .DS_Store file, add this file to `.gitignore`.
-
-
-### cFE
-1. [#609](https://github.com/nasa/cFE/issues/609) EVS "CFE_PLATFORM_EVS_LOG_ON" option unit test failure
-2. [#612](https://github.com/nasa/cFE/issues/612) Unit tests need to link with UT_COVERAGE_COMPILE_FLAGS/UT_COVERAGE_LINK_FLAGS
-3. [#603](https://github.com/nasa/cFE/issues/603) CFE_EVS_SendEvent stub should provide full context
+No new PRs
 
 ### cFS Bundle
-1. [#65](https://github.com/nasa/cFS/issues/65) Add build verification scripts (CTF based)
+No new PRs
+
+## Issues
+
+### cFS Bundle
+22. [#67](https://github.com/nasa/cFS/issues/67), Document deprecation process
 
 ## Invite list
 
