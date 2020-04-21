@@ -1,19 +1,12 @@
 ## New topics:
 
-- [ ] Intermediate minor release for NASA-Gateway
-- OSAL Feature Freeze: 38 milestone 5.1 issues
-  - unit test: 9
-  - doc: 2
-  - code: 12
-    - need assignment: 2
-    - work in progress: 7
-    - static analysis warnings: 3
-  - pull request (linked:pr, - for not): 15
-- Reminder: Use the `ready for CCB` label to help us build the agenda
-- Propose New Labels:
-  - `NASA`: To prioritize issues and PRs needed by a NASA project
-  - `unit test`: To identify unit-test related issues
-
+- Use draft pull request feature as default
+- Use code owners feature: https://github.blog/2017-07-06-introducing-code-owners/
+- Versioning Update:
+  - Option 1: tag current version of all repos and move forward with MAJOR.MINOR.FIX-beta-NUMBER_FROM_GIT_DESCRIBE
+  - Option 2: Apply option 1 retroactively based on last tag
+- New Labels:
+    - `deprecate`: To identify issues that deprecate features
 
 ### Relevant Links
 - How are you using cFS?: https://form.jotform.com/200561554287052
