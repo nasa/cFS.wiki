@@ -78,15 +78,19 @@ Fix #632 (https://github.com/nasa/cFE/pull/634), Infer OSAL_SYSTEM_BSPTYPE from 
 11. [PR #423](https://github.com/nasa/osal/pull/423), Fix #344, Consistent directory entry size limit #423
 > Approved
 12. [PR #421](https://github.com/nasa/osal/pull/421) Fix #262, Removes OS_FS_* defines that aren't unique to FS #421
+> Approved
 13. [PR #431](https://github.com/nasa/osal/pull/431), unit-tests/osloader-test: make modules always be built for the test **Need to format title**
+> Approved conditionally pending test
 14. [PR #634](https://github.com/nasa/cFE/pull/634), Fix #632, Infer OSAL_SYSTEM_BSPTYPE from CFE_SYSTEM_PSP_NAME
+> Approved
 
 ### Special Topic
 15. [PR #427](https://github.com/nasa/osal/pull/427) Fix #285, Refactor OSAL code selection #427
-> To be addressed in separate meeting 1:30-2:30 today.
+> Concepts reviewed and approved as special topic, line-by-line review and official approval off-line
 
 #### Fast Tracked
 16. [PR #422](https://github.com/nasa/osal/pull/422) Fix #413, Add reference to osal user's guide from ReadMe
+> Approved
 
 ### PSP
 No new PRs
@@ -96,18 +100,23 @@ No new PRs
 
 ### elf2cfetbl
 17. [PR #36](https://github.com/nasa/elf2cfetbl/pull/36), Fix #33, Resolve print format mismatches on 32-bit host
+> Approved
 
 ### sample_app
 18. [PR #57](https://github.com/nasa/sample_app/pull/57), Fix #56, Update coverage compile/link flag options
+> Approved
 
 #### Fast Tracked
 19. [PR #59](https://github.com/nasa/sample_app/pull/59), Fix #50, Reference skeleton_app in ReadMe
+> Approved
 
 ### sample_lib
 20. [PR #20](https://github.com/nasa/sample_lib/pull/20), Fix #19, Update coverage compile/link flag options
+> Approved
 
 #### Fast Tracked
 21. [PR #18](https://github.com/nasa/sample_lib/pull/18), Fix #17, Fix Doxygen Warnings
+> Approved
 
 ### sch_lab
 No new PRs
@@ -125,6 +134,7 @@ No new PRs
 
 ### cFS Bundle
 22. [#67](https://github.com/nasa/cFS/issues/67), Document deprecation process
+> Deferred to next week
 
 ## Invite list
 
