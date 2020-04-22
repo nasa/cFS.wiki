@@ -28,17 +28,13 @@
 
 - cFS Bundle [PR #70](https://github.com/nasa/cFS/pull/70)
 - cFE [PR #635](https://github.com/nasa/cFE/pull/635)
- - Conflicts:
-  - [PR #578](https://github.com/nasa/cFE/pull/578)
-  - [PR #602](https://github.com/nasa/cFE/pull/602)
+  - Conflicts: [PR #578](https://github.com/nasa/cFE/pull/578), [PR #602](https://github.com/nasa/cFE/pull/602)
 - OSAL [PR #433](https://github.com/nasa/osal/pull/433)
-  - Conflicts:
-    - [PR #415](https://github.com/nasa/osal/pull/415)
+  - Conflicts: [PR #415](https://github.com/nasa/osal/pull/415)
 
 - PSP [PR #155](https://github.com/nasa/PSP/pull/155)
 - cFS-GroundSystem [PR #74](https://github.com/nasa/cFS-GroundSystem/pull/74)
-  - Conflicts:
-    - [PR #73](https://github.com/nasa/cFS-GroundSystem/pull/73)
+  - Conflicts: [PR #73](https://github.com/nasa/cFS-GroundSystem/pull/73)
 
 
 ## Review PRs:
