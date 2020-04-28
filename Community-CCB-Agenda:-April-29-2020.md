@@ -5,9 +5,10 @@
   - This will also force us to Fast Track any trivial challenges
   - Fast track documentation changes? (Straight to `master`?)
 - Trying to limit cross-repository breaking changes. Can we use something like [feature toggles](https://martinfowler.com/articles/feature-toggles.html)?
-- Labels Update: Removed spaces
-  - CCB-YYYYMMDD
-  - IC-YYYYMMDD    
+- Labels Update: Removed spaces in
+  - `CCB-FastTrack`
+  - `CCB-YYYYMMDD`
+  - `IC-YYYYMMDD`
 - Combine Issue and PR sections in agenda?
 
 ### Reminders
@@ -30,11 +31,15 @@
 
 ## In-process Integration Candidate: 2020-04-22
 
-- cFS Bundle [PR #70](https://github.com/nasa/cFS/pull/)
-- cFE [PR #635](https://github.com/nasa/cFE/pull/)
-- OSAL [PR #433](https://github.com/nasa/osal/pull/)
-- PSP [PR #155](https://github.com/nasa/PSP/pull/)
-- cFS-GroundSystem [PR #74](https://github.com/nasa/cFS-GroundSystem/pull/)
+- cFS Bundle PR #TBD
+- [cFE PR #635](https://github.com/nasa/cFE/pull/649)
+  - Conflicts: [cFE PR#624](https://github.com/nasa/cFE/pull/624)
+-  [OSAL PR #440](https://github.com/nasa/osal/pull/440)
+  - Conflicts: [OSAL PR#427](https://github.com/nasa/osal/pull/427)  
+-  [sample_app PR #440](https://github.com/nasa/osal/pull/440)
+-  [sample_lib PR #22](https://github.com/nasa/sample_lib/pull/22)
+-  [elf2cfetbl PR #40](https://github.com/nasa/elf2cfetbl/pull/40)
+
 
 
 ## Review PRs:
