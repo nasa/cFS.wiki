@@ -1,0 +1,134 @@
+## New topics
+
+- Limiting the number of items to discuss at the CCB
+  - It's important to value our time. If we finish the agenda early then we can pick up any extra topics.
+  - This will also force us to Fast Track any trivial challenges
+  - Fast track documentation changes? (Straight to `master`?)
+- Trying to limit cross-repository breaking changes. Can we use something like [feature toggles](https://martinfowler.com/articles/feature-toggles.html)?
+- Labels Update: Removed spaces
+  - CCB-YYYYMMDD
+  - IC-YYYYMMDD    
+- Combine Issue and PR sections in agenda?
+
+### Reminders
+- Use draft pull request feature as default
+- Use code owners feature: https://github.blog/2017-07-06-introducing-code-owners/
+
+### Relevant Links
+- How are you using cFS?: https://form.jotform.com/200561554287052
+- GitHub project board: https://github.com/orgs/nasa/projects/4 (only accessible to cFS team members)
+
+
+## Closed Integration Candidate: 2020-04-15
+
+- cFS Bundle [PR #66](https://github.com/nasa/cFS/pull/)
+- cFE [PR #615](https://github.com/nasa/cFE/pull/)
+- OSAL [PR #417](https://github.com/nasa/osal/pull/)
+- PSP [PR #153](https://github.com/nasa/PSP/pull/)
+
+*Shoutout to Jake and Joe for helping with the conflicts and debugging integration challenges.*
+
+## In-process Integration Candidate: 2020-04-22
+
+- cFS Bundle [PR #70](https://github.com/nasa/cFS/pull/)
+- cFE [PR #635](https://github.com/nasa/cFE/pull/)
+- OSAL [PR #433](https://github.com/nasa/osal/pull/)
+- PSP [PR #155](https://github.com/nasa/PSP/pull/)
+- cFS-GroundSystem [PR #74](https://github.com/nasa/cFS-GroundSystem/pull/)
+
+
+## Review PRs:
+
+### cFE
+
+1. [PR #492](https://github.com/nasa/cFE/pull/492) Unit test macros and example use with SB
+2. [PR #638](https://github.com/nasa/cFE/pull/638) Fix #399, Deprecate decompress
+3. [PR #640](https://github.com/nasa/cFE/pull/640) Fix #637, Remove old CFE_ARINC653-related tests
+4. [PR #642](https://github.com/nasa/cFE/pull/642) Fix #641, string operations on GCC9
+5. [PR #645](https://github.com/nasa/cFE/pull/645) Fix #484, Deprecate shell output command
+
+#### Fast Tracked
+
+### OSAL
+No new PRs
+
+### PSP
+
+[PR #157](https://github.com/nasa/PSP/pull/157) Fix #156, termination on strncpy
+
+### ci_lab
+No new PRs
+
+### elf2cfetbl
+[PR #38](https://github.com/nasa/elf2cfetbl/pull/38) Fix #37, termination on strncpy
+[PR #39](https://github.com/nasa/elf2cfetbl/pull/38) Fix typos
+
+### sample_app
+[PR #61](https://github.com/nasa/sample_app/pull/61) Fix #60, incorrect conversion specifier
+
+### sample_lib
+No new PRs
+
+### sch_lab
+No new PRs
+
+### to_lab
+[PR #31](https://github.com/nasa/to_lab/pull/31)  Fix #30, fixes for doxygen warning
+[PR #35](https://github.com/nasa/to_lab/pull/35) Fix #34, Deprecate shell tlm subscription
+
+### cFS-GroundSystem
+[PR #77](https://github.com/nasa/cFS-GroundSystem/pull/77) Fix #76, warnings on strncpy
+[PR #78](https://github.com/nasa/cFS-GroundSystem/pull/78) Fix typos
+
+### cFS Bundle
+[PR #73](https://github.com/nasa/cFS/pull/73) Fix #72, LGTM build now omits deprecated code
+
+## Issues
+
+### cFE
+[#543](https://github.com/nasa/cFE/issues/523) SB subscription reporting request messages out of family
+[#643](https://github.com/nasa/cFE/issues/643) Add "special" ES shell commands as real commands
+
+## Invite list
+
+* GSFC
+  * Jacob Hageman (cFS Framework Lead)
+  * Jonathan Wilmot (cFS Program Manager)
+  * Alan Cudmore (cFS Architect)
+  * Gerardo Cruz-Ortiz (cFS Management)
+  * Dan Knutsen (cFS Developer)
+  * Jay Czarnecki (Software Process Imp)
+  * Beth Timmons (GSFC Apps)
+  * Dwaine Molock (Project Developer)
+  * Anhelina Yurkova (cFS Test Automation)
+  * Leor Bleier (cFS Developer)
+
+* JSC
+  * Steve Duran	(PSP, OSAL Developer)
+  * Ron Maglothin (Lunar CATALYST Developer)
+  * Allen Brown	(AES Developer)
+  * Thomas Brain (AES Integration)
+  * Tam Ngo	AES Lead			
+  * Carrejo, Daniel	Systems			
+  * Schlesinger, Adam	Avionics and Software			
+  * Thad Flemming
+* ARC
+  * Chris Knight (SBN Developer & Research)
+  * Joseph (Pat) Castle				
+  * Michael Scott				
+  * Craig Pires				
+* LaRC
+  * Chris Thames (Lead/FSW Management)
+  * Noah Ryan (Software Developer)
+* MSFC
+  * Deanna Whitehead
+  * Stefanie Justice
+  * Lisa Vanderaar (Software lead)
+* GRC
+  * Joe Hickey (cFS Developer)
+* IV&V
+  * Matt Grubb (SmallSat baseline, build testing)
+* JHU/APL
+  * Chris Monaco
+* Guest
+  * Dave McComas (GSFC)
