@@ -71,16 +71,20 @@ No new PRs
 ### PSP
 
 8. [PR #157](https://github.com/nasa/PSP/pull/157) Fix #156, termination on strncpy
+> Approved
 
 ### ci_lab
 No new PRs
 
 ### elf2cfetbl
 9. [PR #38](https://github.com/nasa/elf2cfetbl/pull/38) Fix #37, termination on strncpy
+> Approved
 10. [PR #39](https://github.com/nasa/elf2cfetbl/pull/38) Fix typos
+> Approved
 
 ### sample_app
 11. [PR #61](https://github.com/nasa/sample_app/pull/61) Fix #60, incorrect conversion specifier
+> Approved
 
 ### sample_lib
 No new PRs
@@ -90,20 +94,26 @@ No new PRs
 
 ### to_lab
 12. [PR #31](https://github.com/nasa/to_lab/pull/31)  Fix #30, fixes for doxygen warning
+> Approved
 13. [PR #35](https://github.com/nasa/to_lab/pull/35) Fix #34, Deprecate shell tlm subscription
+> Approved
 
 ### cFS-GroundSystem
 14. [PR #77](https://github.com/nasa/cFS-GroundSystem/pull/77) Fix #76, warnings on strncpy
+> Approved
 15. [PR #78](https://github.com/nasa/cFS-GroundSystem/pull/78) Fix typos
+> Approved
 
 ### cFS Bundle
 16. [PR #73](https://github.com/nasa/cFS/pull/73) Fix #72, LGTM build now omits deprecated code
+> Approved
 
 ## Issues
 
 ### cFE
 17. [#543](https://github.com/nasa/cFE/issues/523) SB subscription reporting request messages out of family
 18. [#643](https://github.com/nasa/cFE/issues/643) Add "special" ES shell commands as real commands
+> Approved
 
 ## Invite list
 
