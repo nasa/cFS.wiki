@@ -4,12 +4,14 @@
   - It's important to value our time. If we finish the agenda early then we can pick up any extra topics.
   - This will also force us to Fast Track any trivial challenges
   - Fast track documentation changes? (Straight to `master`?)
+> Will continue to discuss.
 - Trying to limit cross-repository breaking changes. Can we use something like [feature toggles](https://martinfowler.com/articles/feature-toggles.html)?
 - Labels Update: Removed spaces in
   - `CCB-FastTrack`
   - `CCB-YYYYMMDD`
   - `IC-YYYYMMDD`
 - Combine Issue and PR sections in agenda?
+> This is so we can go on a repo-by-repo basis in the CCB. Will organize agenda that way next week.
 
 ### Reminders
 - Use draft pull request feature as default
@@ -47,13 +49,18 @@
 ### cFE
 
 1. [PR #492](https://github.com/nasa/cFE/pull/492) Unit test macros and example use with SB
+> Approved
 2. [PR #638](https://github.com/nasa/cFE/pull/638) Fix #399, Deprecate decompress
+> Approved
 3. [PR #639](https://github.com/nasa/cFE/pull/639) Fix #639, Remove ES_APP_DEBUG functionality
 4. [PR #640](https://github.com/nasa/cFE/pull/640) Fix #637, Remove old CFE_ARINC653-related tests
+> Approved
 5. [PR #642](https://github.com/nasa/cFE/pull/642) Fix #641, string operations on GCC9
+> Approved
 6. [PR #645](https://github.com/nasa/cFE/pull/645) Fix #484, Deprecate shell output command
+> Approved
 7. [PR #647](https://github.com/nasa/cFE/pull/647) Fix #523, SB Subscription report control on separate MID 
-
+> Approved
 
 
 #### Fast Tracked
