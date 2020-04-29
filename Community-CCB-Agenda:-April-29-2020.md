@@ -48,9 +48,13 @@
 
 1. [PR #492](https://github.com/nasa/cFE/pull/492) Unit test macros and example use with SB
 2. [PR #638](https://github.com/nasa/cFE/pull/638) Fix #399, Deprecate decompress
-3. [PR #640](https://github.com/nasa/cFE/pull/640) Fix #637, Remove old CFE_ARINC653-related tests
-4. [PR #642](https://github.com/nasa/cFE/pull/642) Fix #641, string operations on GCC9
-5. [PR #645](https://github.com/nasa/cFE/pull/645) Fix #484, Deprecate shell output command
+3. [PR #639](https://github.com/nasa/cFE/pull/639) Fix #639, Remove ES_APP_DEBUG functionality
+4. [PR #640](https://github.com/nasa/cFE/pull/640) Fix #637, Remove old CFE_ARINC653-related tests
+5. [PR #642](https://github.com/nasa/cFE/pull/642) Fix #641, string operations on GCC9
+6. [PR #645](https://github.com/nasa/cFE/pull/645) Fix #484, Deprecate shell output command
+7. [PR #647](https://github.com/nasa/cFE/pull/647) Fix #523, SB Subscription report control on separate MID 
+
+
 
 #### Fast Tracked
 
@@ -59,17 +63,17 @@ No new PRs
 
 ### PSP
 
-[PR #157](https://github.com/nasa/PSP/pull/157) Fix #156, termination on strncpy
+8. [PR #157](https://github.com/nasa/PSP/pull/157) Fix #156, termination on strncpy
 
 ### ci_lab
 No new PRs
 
 ### elf2cfetbl
-[PR #38](https://github.com/nasa/elf2cfetbl/pull/38) Fix #37, termination on strncpy
-[PR #39](https://github.com/nasa/elf2cfetbl/pull/38) Fix typos
+9. [PR #38](https://github.com/nasa/elf2cfetbl/pull/38) Fix #37, termination on strncpy
+10. [PR #39](https://github.com/nasa/elf2cfetbl/pull/38) Fix typos
 
 ### sample_app
-[PR #61](https://github.com/nasa/sample_app/pull/61) Fix #60, incorrect conversion specifier
+11. [PR #61](https://github.com/nasa/sample_app/pull/61) Fix #60, incorrect conversion specifier
 
 ### sample_lib
 No new PRs
@@ -78,21 +82,21 @@ No new PRs
 No new PRs
 
 ### to_lab
-[PR #31](https://github.com/nasa/to_lab/pull/31)  Fix #30, fixes for doxygen warning
-[PR #35](https://github.com/nasa/to_lab/pull/35) Fix #34, Deprecate shell tlm subscription
+12. [PR #31](https://github.com/nasa/to_lab/pull/31)  Fix #30, fixes for doxygen warning
+13. [PR #35](https://github.com/nasa/to_lab/pull/35) Fix #34, Deprecate shell tlm subscription
 
 ### cFS-GroundSystem
-[PR #77](https://github.com/nasa/cFS-GroundSystem/pull/77) Fix #76, warnings on strncpy
-[PR #78](https://github.com/nasa/cFS-GroundSystem/pull/78) Fix typos
+14. [PR #77](https://github.com/nasa/cFS-GroundSystem/pull/77) Fix #76, warnings on strncpy
+15. [PR #78](https://github.com/nasa/cFS-GroundSystem/pull/78) Fix typos
 
 ### cFS Bundle
-[PR #73](https://github.com/nasa/cFS/pull/73) Fix #72, LGTM build now omits deprecated code
+16. [PR #73](https://github.com/nasa/cFS/pull/73) Fix #72, LGTM build now omits deprecated code
 
 ## Issues
 
 ### cFE
-[#543](https://github.com/nasa/cFE/issues/523) SB subscription reporting request messages out of family
-[#643](https://github.com/nasa/cFE/issues/643) Add "special" ES shell commands as real commands
+17. [#543](https://github.com/nasa/cFE/issues/523) SB subscription reporting request messages out of family
+18. [#643](https://github.com/nasa/cFE/issues/643) Add "special" ES shell commands as real commands
 
 ## Invite list
 
