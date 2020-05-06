@@ -73,8 +73,11 @@ Had to remove Joe's big PR from IC-2020-04-22 due to conflicts. We rebased and m
 > Approved
 
 > ADDED:[PR #671](https://github.com/nasa/cFE/pull/671) Fix #275, ES comment cleanup. Approved.
+
 > ADDED:[PR #674](https://github.com/nasa/cFE/pull/674) Fix #618, stubs must not depend on real msgid implementation #674. Approved.
+
 > ADDED:[PR #677](https://github.com/nasa/cFE/pull/677) Fix #676, reference to deprecated CFE_SPACECRAFT_ID #677. Approved.
+
 > ADDED:[PR #678](https://github.com/nasa/cFE/pull/678)  Fix #666, alignment of CMD/TLM message definitions #678. Approved
 
 ## OSAL
@@ -108,6 +111,7 @@ Had to remove Joe's big PR from IC-2020-04-22 due to conflicts. We rebased and m
 
 13. [PR #54](https://github.com/nasa/sample_app/pull/54) Fix #53, Opaque CFE_SB_MsgId_t values
 > Approved
+
 14. [PR #58](https://github.com/nasa/sample_app/pull/58) Fix #45, Refactor to implement command and utility functions in separate files
 > Approved
 
