@@ -14,30 +14,39 @@
 
 # In-progress Integration Candidate: COMBINED 2020-04-29 and 2020-05-06
 
-- [cFS Bundle PR #TBD](https://github.com/nasa/cFS/pull/83)
+- [cFS Bundle PR #83](https://github.com/nasa/cFS/pull/83)
 - [cFE PR #692](https://github.com/nasa/cFE/pull/692)
+- [osal PR #458](https://github.com/nasa/osal/pull/458)
 - [PSP PR #160](https://github.com/nasa/psp/pull/160)
 - [ci_lab PR #47](https://github.com/nasa/ci_lab/pull/47)
 - [sch_lab PR #39](https://github.com/nasa/sch_lab/pull/39)
 - [sample_app PR #63](https://github.com/nasa/sample_app/pull/63)
-  - Build failures with samole_app unit tests need @ejtimmon to check them out
+
+  - Removed nsaa/sample_app PR# due to build failures and schedule constraints, keeping it in `fix-45` branch and will open new PR.
+
 - [to_lab PR #38](https://github.com/nasa/to_lab/pull/38)
+
 - [elf2cfetbl PR #41](https://github.com/nasa/elf2cfetbl/pull/41)
+
 - [cFS-GroundSystem PR #86](https://github.com/nasa/cFS-GroundSystem/pull/86)
 
 # Review PRs:
 
 ## cFE
 
-[PR #685](https://github.com/nasa/cFE/pull/685) Fix #684, order of CleanupTaskResources
-[PR #686](https://github.com/nasa/cFE/pull/686) Fix #681, Resolve doxygen warnings for tbl
-[PR #688](https://github.com/nasa/cFE/pull/688) Fix #687, validate table handle prior to use
-[PR #699](https://github.com/nasa/cFE/pull/699) Fix #309, Typo in CFE_ES_RestartApp WriteToSysLog
+1. [PR #685](https://github.com/nasa/cFE/pull/685) Fix #684, order of CleanupTaskResources
+
+2. [PR #686](https://github.com/nasa/cFE/pull/686) Fix #681, Resolve doxygen warnings for tbl
+
+3. [PR #688](https://github.com/nasa/cFE/pull/688) Fix #687, validate table handle prior to use
+
+4. [PR #699](https://github.com/nasa/cFE/pull/699) Fix #309, Typo in CFE_ES_RestartApp WriteToSysLog
 
 ## OSAL
 
-[PR #439](https://github.com/nasa/osal/pull/439) Fix #374, Add Object Utility API functional tests
-[PR #448](https://github.com/nasa/osal/pull/448) Fix #235, add check against OS_MAX_QUEUE_DEPTH
+5. [PR #439](https://github.com/nasa/osal/pull/439) Fix #374, Add Object Utility API functional tests 
+
+6. [PR #448](https://github.com/nasa/osal/pull/448) Fix #235, add check against OS_MAX_QUEUE_DEPTH
 
 ## PSP
 
@@ -61,7 +70,7 @@ No new Items
 
 ## to_lab
 
-[PR #37](https://github.com/nasa/to_lab/pull/37) Fix #36, Use OS_MAX_QUEUE_DEPTH rather than 64.
+7. [PR #37](https://github.com/nasa/to_lab/pull/37) Fix #36, Use OS_MAX_QUEUE_DEPTH rather than 64.
 
 ## elf2cfetbl
 
@@ -69,7 +78,7 @@ No new Items
 
 ## cFS-GroundSystem
 
-[PR #85](https://github.com/nasa/cFS-GroundSystem/pull/85) Fix #72 and #71, Upgrades to PyQt 5 and sequence count fix
+8. [PR #85](https://github.com/nasa/cFS-GroundSystem/pull/85) Fix #72 and #71, Upgrades to PyQt 5 and sequence count fix
 
 ## cFS Bundle
 
