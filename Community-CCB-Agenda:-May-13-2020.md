@@ -20,6 +20,7 @@
 - [ci_lab PR #47](https://github.com/nasa/ci_lab/pull/47)
 - [sch_lab PR #39](https://github.com/nasa/sch_lab/pull/39)
 - [sample_app PR #63](https://github.com/nasa/sample_app/pull/63)
+  - Build failures with samole_app unit tests need @ejtimmon to check them out
 - [to_lab PR #38](https://github.com/nasa/to_lab/pull/38)
 - [elf2cfetbl PR #41](https://github.com/nasa/elf2cfetbl/pull/41)
 - [cFS-GroundSystem PR #86](https://github.com/nasa/cFS-GroundSystem/pull/86)
