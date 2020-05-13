@@ -110,7 +110,7 @@ No new Items
 
 ## Additional Items Reviewed
 
-9. [PR #698]
+9. [PR #698] (https://github.com/nasa/cFE/pull/698) Fix #693, Utilize UT macros in sb_UT
 
 # Invite list
 
