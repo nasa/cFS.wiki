@@ -108,6 +108,10 @@ Approved with changes
 
 No new Items
 
+## Additional Items Reviewed
+
+9. [PR #698]
+
 # Invite list
 
 - GSFC
