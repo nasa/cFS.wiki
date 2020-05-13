@@ -112,6 +112,23 @@ No new Items
 
 9. [PR #698] (https://github.com/nasa/cFE/pull/698) Fix #693, Utilize UT macros in sb_UT
 
+Approved
+
+10. [PR #691] (https://github.com/nasa/cFE/pull/691) Fix #679, Alignment warnings in unit test
+
+Needs rebase
+Approved
+
+11. [PR #690] (https://github.com/nasa/cFE/pull/690)  Fix #689, Align all software bus message definitions
+
+Split into 2 PR - 1 for Cmd, 1 for Tlm
+Will need rebase
+Concept Approved
+
+12. [PR #452] (https://github.com/nasa/osal/pull/452) Fix #447, Resolve doxygen warnings
+
+Conditionally Approved pending offline review
+
 # Invite list
 
 - GSFC
