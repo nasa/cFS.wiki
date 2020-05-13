@@ -35,19 +35,20 @@
 ## cFE
 
 1. [PR #685](https://github.com/nasa/cFE/pull/685) Fix #684, order of CleanupTaskResources
-
+   Approved
 2. [PR #686](https://github.com/nasa/cFE/pull/686) Fix #681, Resolve doxygen warnings for tbl
-
+   Approved
 3. [PR #688](https://github.com/nasa/cFE/pull/688) Fix #687, validate table handle prior to use
-
+   Approved
 4. [PR #699](https://github.com/nasa/cFE/pull/699) Fix #309, Typo in CFE_ES_RestartApp WriteToSysLog
-
+   Approved
 ## OSAL
 
 5. [PR #439](https://github.com/nasa/osal/pull/439) Fix #374, Add Object Utility API functional tests 
-
+   Yasir to rebase to current github master
+   Joe/Jake to review offline after rebase
 6. [PR #448](https://github.com/nasa/osal/pull/448) Fix #235, add check against OS_MAX_QUEUE_DEPTH
-
+   Approved
 ## PSP
 
 No new Items
@@ -71,7 +72,7 @@ No new Items
 ## to_lab
 
 7. [PR #37](https://github.com/nasa/to_lab/pull/37) Fix #36, Use OS_MAX_QUEUE_DEPTH rather than 64.
-
+   Approved
 ## elf2cfetbl
 
 No new Items
@@ -79,7 +80,10 @@ No new Items
 ## cFS-GroundSystem
 
 8. [PR #85](https://github.com/nasa/cFS-GroundSystem/pull/85) Fix #72 and #71, Upgrades to PyQt 5 and sequence count fix
-
+   Minor syntax update on line 79 of CommandSystem.py 
+   Double check ignore file
+   Remove commented code
+   Approved with changes
 ## cFS Bundle
 
 No new Items
