@@ -41,7 +41,6 @@
 Need to fix 
 - @lbleir, [cFS Ground System PR #85](https://github.com/nasa/cFS-GroundSystem/pull/85)
 - @jphickey, [cFE PR#691](https://github.com/nasa/cFE/pull/691)
-- @skliper and @jtobias, CI problem in [cfe PR#657](https://github.com/nasa/cFE/pull/673)
 
 
 # Items to Review
