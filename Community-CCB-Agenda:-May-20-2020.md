@@ -46,25 +46,27 @@ Need to fix
 # Items to Review
 
 ## cFE
-1. [PR #708](https://github.com/nasa/cFE/pull/708)  
-2. [PR #709](https://github.com/nasa/cFE/pull/709) 
-
+1. [PR #708](https://github.com/nasa/cFE/pull/708) Fix #707, Resolve highest MsgID of 0xFFFF bug 
+2. [PR #709](https://github.com/nasa/cFE/pull/709) Fix #706, Add location to push CTF scripts and plugins
+3. [Issue #554](https://github.com/nasa/cFE/issues/554) Provide configurable/customizable message abstraction layer
 
 ## OSAL
-
-3. [PR #451](https://github.com/nasa/osal/pull/451) 
-4. [PR #461](https://github.com/nasa/osal/pull/461)
-5. [PR #463](https://github.com/nasa/osal/pull/463) 
-6. [PR #464](https://github.com/nasa/osal/pull/464) 
-7. [PR #465](https://github.com/nasa/osal/pull/465) 
-8. [PR #466](https://github.com/nasa/osal/pull/466)  
-9. [PR #468](https://github.com/nasa/osal/pull/468) 
-10. [PR #469](https://github.com/nasa/osal/pull/469) 
-11. [PR #472](https://github.com/nasa/osal/pull/472)  
+   
+4. [PR #451](https://github.com/nasa/osal/pull/451) Fix #447, Resolve doxygen warnings
+5. [PR #461](https://github.com/nasa/osal/pull/461) Fix #367, 453, 456, 460, Deprecate OS_VolumeTable and other fixes
+6. [PR #463](https://github.com/nasa/osal/pull/463) Fix #454, Better error translation on statvfs()
+7. [PR #464](https://github.com/nasa/osal/pull/464) Fix #455, correct length of device_name in filesys
+8. [PR #465](https://github.com/nasa/osal/pull/465) Fix #457, provide BSP shutdown handler
+9. [PR #466](https://github.com/nasa/osal/pull/466) Fix #459, dynamically create RAM disk devices on RTEMS  
+10. [PR #468](https://github.com/nasa/osal/pull/468) Fix #450, add external source directory for OS/BSP
+11. [PR #469](https://github.com/nasa/osal/pull/469) Fix #293, Expand API for object queries
+12. [PR #472](https://github.com/nasa/osal/pull/472) Fix #470, Binary sem task delete issues 
+13. [PR #475](https://github.com/nasa/osal/pull/475) Fix #474, Add timecb global mutex 
+14. [PR #478](https://github.com/nasa/osal/pull/478) Fix #476, add global lock/unlock wrapper 
 
 ## PSP
 
-12. [PR #163](https://github.com/nasa/PSP/pull/163) Fix #161, remove OS_VolumeTable
+15. [PR #163](https://github.com/nasa/PSP/pull/163) Fix #161, remove OS_VolumeTable
 
 
 ## ci_lab
@@ -93,13 +95,13 @@ No new Items
 
 ## cFS-GroundSystem
 
-13. [PR #87](https://github.com/nasa/cFS-GroundSystem/pull/87) Fix #75, Convert a Guide-Loading-Tables.txt file to markdown
+16. [PR #87](https://github.com/nasa/cFS-GroundSystem/pull/87) Fix #75, Convert a Guide-Loading-Tables.txt file to markdown
 
 
 
 ## cFS Bundle
 
-14. [PR #85](https://github.com/nasa/cFS/pull/85) Fix #84, Add GIT SHA
+17. [PR #85](https://github.com/nasa/cFS/pull/85) Fix #84, Add GIT SHA
 
 
 # Invite list
