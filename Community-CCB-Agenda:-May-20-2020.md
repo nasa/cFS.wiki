@@ -37,9 +37,9 @@
 - [cFE PR #712](https://github.com/nasa/cFE/pull/712)
 - [osal PR #477](https://github.com/nasa/osal/pull/477)
 - [to_lab PR #39](https://github.com/nasa/to_lab/pull/39)
+- [cFS-GroundSystem #90](https://github.com/nasa/cFS-GroundSystem/pull/90)
 
 Need to fix 
-- @lbleir, [cFS Ground System PR #85](https://github.com/nasa/cFS-GroundSystem/pull/85)
 - @jphickey, [cFE PR#691](https://github.com/nasa/cFE/pull/691)
 
 
