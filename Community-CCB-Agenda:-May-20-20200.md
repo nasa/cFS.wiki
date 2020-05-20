@@ -47,25 +47,26 @@ Need to fix
 # Items to Review
 
 ## cFE
+1. [PR #708](https://github.com/nasa/cFE/pull/708)  
+2. [PR #709](https://github.com/nasa/cFE/pull/709) 
 
-[PR #708](https://github.com/nasa/cFE/pull/708)  
-[PR #709](https://github.com/nasa/cFE/pull/709) 
 
 ## OSAL
 
-[PR #451](https://github.com/nasa/osal/pull/451) 
-[PR #461](https://github.com/nasa/osal/pull/461)
-[PR #463](https://github.com/nasa/osal/pull/463) 
-[PR #464](https://github.com/nasa/osal/pull/464) 
-[PR #465](https://github.com/nasa/osal/pull/465) 
-[PR #466](https://github.com/nasa/osal/pull/466)  
-[PR #468](https://github.com/nasa/osal/pull/468) 
-[PR #469](https://github.com/nasa/osal/pull/469) 
-[PR #472](https://github.com/nasa/osal/pull/472)  
+3. [PR #451](https://github.com/nasa/osal/pull/451) 
+4. [PR #461](https://github.com/nasa/osal/pull/461)
+5. [PR #463](https://github.com/nasa/osal/pull/463) 
+6. [PR #464](https://github.com/nasa/osal/pull/464) 
+7. [PR #465](https://github.com/nasa/osal/pull/465) 
+8. [PR #466](https://github.com/nasa/osal/pull/466)  
+9. [PR #468](https://github.com/nasa/osal/pull/468) 
+10. [PR #469](https://github.com/nasa/osal/pull/469) 
+11. [PR #472](https://github.com/nasa/osal/pull/472)  
 
 ## PSP
 
-[PR #163](https://github.com/nasa/PSP/pull/163) Fix #161, remove OS_VolumeTable
+12. [PR #163](https://github.com/nasa/PSP/pull/163) Fix #161, remove OS_VolumeTable
+
 
 ## ci_lab
 
@@ -93,11 +94,14 @@ No new Items
 
 ## cFS-GroundSystem
 
-[PR #87](https://github.com/nasa/cFS-GroundSystem/pull/87) Fix #75, Convert a Guide-Loading-Tables.txt file to markdown
+13. [PR #87](https://github.com/nasa/cFS-GroundSystem/pull/87) Fix #75, Convert a Guide-Loading-Tables.txt file to markdown
+
+
 
 ## cFS Bundle
 
-[PR #85](https://github.com/nasa/cFS/pull/85) Fix #84, Add GIT SHA
+14. [PR #85](https://github.com/nasa/cFS/pull/85) Fix #84, Add GIT SHA
+
 
 # Invite list
 
