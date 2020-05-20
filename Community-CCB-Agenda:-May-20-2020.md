@@ -1,5 +1,8 @@
 # New topics
 
+- IDEA: organize CCB discussion topics based on person who submitted Issue or PR
+  - Let that person control the screen and code review at their own pace
+  - Minimize back and forth between "presenters"
 - IDEA: Keep drafts as multiple commits
   - Work in public early and commit often
   - Make reviews and subsequent changes more transparent. 
