@@ -29,6 +29,8 @@
 
 # In-Progress Integration Candidate: 2020-05-20
 
+**Status: Having some doxygen errors in the userguide and some test errors when OMIT_DEPRECATED=true**
+
 - [cFS Bundle PR #91](https://github.com/nasa/cFS/pull/91)
 - [OSAL PR #482](https://github.com/nasa/osal/pull/482)
 - [PSP PR #166](https://github.com/nasa/PSP/pull/166)
