@@ -42,11 +42,11 @@
 
 - [cFS PR #89](https://github.com/nasa/cFS/pull/89) Fix #88, Only inline empty functions
 - [OSAL PR #483](https://github.com/nasa/osal/pull/483) Hotfix for #374, object utilitys missing functional api tests
-- https://github.com/nasa/tblCRCTool/pull/17 Fix #16, Apply standard code style
--  https://github.com/nasa/sch_lab/pull/40 Fix #30, Apply standard style #40 
-- https://github.com/nasa/sample_lib/pull/23  Fix #15, Apply standard style #23 
-- https://github.com/nasa/to_lab/pull/40  Fix #20, Apply standard code style #40 
-- https://github.com/nasa/elf2cfetbl/pull/42 Fix #32, Apply standard code style #42 
+- [tblCRCTool PR #17](https://github.com/nasa/tblCRCTool/pull/17) Fix #16, Apply standard code style
+- [sch_lab PR #40](https://github.com/nasa/sch_lab/pull/40) Fix #30, Apply standard style 
+- [sample_lib PR #23](https://github.com/nasa/sample_lib/pull/23) Fix #15, Apply standard style 
+- [to_lab #40](https://github.com/nasa/to_lab/pull/40) Fix #20, Apply standard code style 
+- [elf2cfetbl PR #42](https://github.com/nasa/elf2cfetbl/pull/42) Fix #32, Apply standard code style
 
 
 # Items to Review
