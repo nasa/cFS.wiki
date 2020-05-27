@@ -62,9 +62,13 @@
 
 2. [cFE PR #713](https://github.com/nasa/cFE/pull/713) Fix #603, Full context info for EVS event stubs 
 
+   Joe H. to spawn new issue to go through current unit tests and ensure things are not refereed to by name (should not be to many)
+
 3. [sample_app PR #67](https://github.com/nasa/sample_app/pull/67) Fix #66, Add extended context information to event hook 
 
 ## @skliper
+
+Approved
 
 
 4. [cFE #554](https://github.com/nasa/cFE/issues/554) Provide configurable/customizable message abstraction layer 
