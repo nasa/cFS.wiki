@@ -58,6 +58,8 @@
 
 1. [OSAL PR #480] (https://github.com/nasa/osal/pull/480)  Fix #479, add name association to stub arguments 
 
+    Approved
+
 2. [cFE PR #713](https://github.com/nasa/cFE/pull/713) Fix #603, Full context info for EVS event stubs 
 
 3. [sample_app PR #67](https://github.com/nasa/sample_app/pull/67) Fix #66, Add extended context information to event hook 
