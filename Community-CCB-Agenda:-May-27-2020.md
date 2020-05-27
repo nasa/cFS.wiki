@@ -30,7 +30,8 @@
 # In-Progress Integration Candidate: 2020-05-20
 
 - [cFS Bundle PR #91](https://github.com/nasa/cFS/pull/91)
-- [osal PR #482](https://github.com/nasa/osal/pull/482)
+- [OSAL PR #482](https://github.com/nasa/osal/pull/482)
+- [PSP PR #166](https://github.com/nasa/PSP/pull/166)
 - [elf2cfetbl PR ](https://github.com/nasa/osal/pull/)
 - [sch_lab PR ](https://github.com/nasa/sch_lab/pull/)
 - [sample_lib PR ](https://github.com/nasa/sample_lib/pull/)
