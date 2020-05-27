@@ -93,7 +93,7 @@
 
 12. [cFE PR #714](https://github.com/nasa/cFE/pull/714) Fix #704. Added stub for CFE_SB_DeletePipe in ut_sb_stubs.c 
 
-   Approved
+    Approved
 
 # Invite list
 
