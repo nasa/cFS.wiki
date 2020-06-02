@@ -7,7 +7,6 @@
   - Single thread Example <https://github.com/zeit/next.js/discussions/11106>
   
 
-
 ## Reminders
 
 - Use draft pull request feature as default
@@ -58,7 +57,7 @@
 
 1. [OSAL PR #480] (https://github.com/nasa/osal/pull/480)  Fix #479, add name association to stub arguments 
 
-    Approved
+> Approved
 
 2. [cFE PR #713](https://github.com/nasa/cFE/pull/713) Fix #603, Full context info for EVS event stubs 
 
@@ -66,20 +65,19 @@
 
 3. [sample_app PR #67](https://github.com/nasa/sample_app/pull/67) Fix #66, Add extended context information to event hook 
 
-    Approved
+> Approved
 
 ## @skliper
 
 
 4. [cFE #554](https://github.com/nasa/cFE/issues/554) Provide configurable/customizable message abstraction layer 
 
-   People should feel free to review and comment on offline
+> People should feel free to review and comment on offline
 
 5. [cFS-Ground System PR #92](https://github.com/nasa/cFS-GroundSystem/pull/92)  Version 2 support and major update  
 
-   Jake to write a new PR to fix issue #80
-
-   Follow on meeting needed to discuss SBN updates
+> Jake to write a new PR to fix issue #80
+> Follow on meeting needed to discuss SBN updates
 
 6-10. See [Fast Tracks](#fast-tracked-changes)
 
@@ -87,13 +85,13 @@
 
 11. [OSAL PR #481](https://github.com/nasa/osal/pull/481)  Fix #380, Add OS_TimeBase Api Functional Tests 
 
-    Approved
+> Approved
 
 ## @asgibson
 
 12. [cFE PR #714](https://github.com/nasa/cFE/pull/714) Fix #704. Added stub for CFE_SB_DeletePipe in ut_sb_stubs.c 
 
-    Approved
+> Approved
 
 # Invite list
 
