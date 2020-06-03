@@ -4,6 +4,7 @@
 - "conflicts" label: Please remove the label once conflicts are resolved
 - Renamed "ready for CCB" labels as "CCB-READY" and "CCB-IGNORE"
   - Would like a better word for "ignore". Concept is to have all CCB related labels start with "CCB-"
+> Let's change CCB-IGNORE to CCB-NOT-READY
 
 ## Reminders
 
@@ -41,6 +42,7 @@
 ## @jphickey
 
 1. [cFE PR #728](https://github.com/nasa/cFE/pull/728) Fix #724, implement config-based target builds
+> Tam requested to hold on this one until she can share their implementation with Joe. She will set up a Teams mtg for later this week. CCB is continuing with review.
 
 ### Fast Tracked 
 
@@ -49,32 +51,42 @@
    - [sample_app PR #69](https://github.com/nasa/sample_app/pull/69) Fix #68, remove references to CCSDS types
    - [cFE PR #725](https://github.com/nasa/cFE/pull/725) Fix #719, remove refs to ccsds data structures
    - [ci_lab #49](https://github.com/nasa/ci_lab/pull/49) Fix #48, remove references to CCSDS types
+> Approved
 
 ## @CDKnight
 
 3. [OSAL PR #486](https://github.com/nasa/osal/pull/486) Fix #485, Add text to make clear that IDs are non-zero
+> Approved - Chris to open new ticket for osal pattern documentation.
 4. [sample_app #70](https://github.com/nasa/sample_app/issues/70) sample_table.c -- relocate?
+> Recommend fsw/tables as the pattern for example table files. 
 
 ## @lbleier-GSFC
 
 ## Fast Tracked
 
 5. [cFS PR #94](https://github.com/nasa/cFS/pull/94) Fix #92 - Update lgtm.yml to exclude Ui files
+> Leor to look into using GitHub's "release" feature to package UI files.
+
+> In addition: Discussed the idea of a monthly tag-up that focuses on higher level plans and directions. Solid interest in this from the community.
 
 # Invite list
+> [P] = Present today
 
 - GSFC
 
-  - Jacob Hageman (cFS Framework Lead)
+  - Jacob Hageman (cFS Framework Lead)[P]
   - Jonathan Wilmot (cFS Program Manager)
   - Alan Cudmore (cFS Architect)
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer) 
-  - Jay Czarnecki (Software Process Imp) 
+  - Gerardo Cruz-Ortiz (cFS Management)[P]
+  - Dan Knutsen (cFS Developer) [P]
+  - Jay Czarnecki (Software Process Imp) [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation)
-  - Leor Bleier (cFS Developer)
+  - Anhelina Yurkova (cFS Test Automation) [P]
+  - Leor Bleier (cFS Developer)[P]
+  - Olanrewaju Amoo [P]
+  - Yasir Khan [P]
+  - Eric Pollack [P]
 
 - JSC
 
@@ -82,17 +94,17 @@
   - Ron Maglothin (Lunar CATALYST Developer)
   - Allen Brown (AES Developer)
   - Thomas Brain (AES Integration)
-  - Tam Ngo AES Lead
+  - Tam Ngo AES Lead [P]
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Flemming 
 
 - ARC
 
-  - Chris Knight (SBN Developer & Research)
+  - Chris Knight (SBN Developer & Research)[P]
   - Joseph (Pat) Castle
   - Michael Scott
-  - Craig Pires
+  - Craig Pires [P]
 
 - LaRC
 
@@ -102,11 +114,11 @@
 - MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice
+  - Stefanie Justice [P]
   - Lisa Vanderaar (Software lead)
 
 - GRC
-  - Joe Hickey (cFS Developer) 
+  - Joe Hickey (cFS Developer) [P]
 
 - IV&V
 
