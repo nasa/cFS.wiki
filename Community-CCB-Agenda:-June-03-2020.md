@@ -2,15 +2,13 @@
 
 - REMINDER: When using the code review feature remember to "resolve" comments once your concerns are addressed.
 - "conflicts" label: Please remove the label once conflicts are resolved
+- Renamed "ready for CCB" labels as "CCB-READY" and "CCB-IGNORE"
+  - Would like a better word for "ignore". Concept is to have all CCB related labels start with "CCB-"
 
 ## Reminders
 
 - Use draft pull request feature as default
-- Use "Ready for CCB" and "Not Ready" labels proactively
-- Use code owners feature: <https://github.blog/2017-07-06-introducing-code-owners/>
-
-## Relevant Links
-
+- Use "CCB-READY" and "CCB-IGNORE" labels proactively
 - How are you using cFS?: <https://form.jotform.com/200561554287052>
 - GitHub project board: <https://github.com/orgs/nasa/projects/4> (only accessible to cFS team members)
 
