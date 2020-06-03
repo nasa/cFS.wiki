@@ -1,6 +1,8 @@
 # Welcome to the cFS wiki!
 
-# Configuration Control Board
+## Configuration Control Board Meetings
 
-[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-May-27-2020)
+The CCB Meets once a week to discuss pull requests and issues as well as informally code review them. 
+
+[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-June-03-2020)
 
