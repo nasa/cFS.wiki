@@ -1,6 +1,7 @@
 # New topics
 
 - REMINDER: When using the code review feature remember to "resolve" comments once your concerns are addressed.
+- "conflicts" label: Please remove the label once conflicts are resolved
 
 ## Reminders
 
@@ -28,9 +29,13 @@
 
 # In-Progress Integration Candidate: 2020-05-27
 
-- [cFS Bundle PR #](https://github.com/nasa/cFS/pull/)
-- [OSAL PR #](https://github.com/nasa/osal/pull/)
-- [PSP PR #](https://github.com/nasa/PSP/pull/)
+1. [cFS Bundle PR #](https://github.com/nasa/cFS/pull/96)
+2. [cFE PR #729](https://github.com/nasa/cFE/pull/729)
+3. [OSAL PR #487](https://github.com/nasa/osal/pull/487)
+4. [PSP PR #167](https://github.com/nasa/PSP/pull/167)
+5. [sample_ap PR #71](https://github.com/nasa/sample_app/pull/71)
+6. [to_lab PR #44](https://github.com/nasa/to_lab/pull/44)
+7. [cFS-GroundSystem PR #101](https://github.com/nasa/cFS-GroundSystem/pull/101)
 
 
 # Items to Review
@@ -49,13 +54,14 @@
 
 ## @CDKnight
 
-3. [sample_app #70](https://github.com/nasa/sample_app/issues/70) sample_table.c -- relocate?
+3. [OSAL PR #486](https://github.com/nasa/osal/pull/486) Fix #485, Add text to make clear that IDs are non-zero
+4. [sample_app #70](https://github.com/nasa/sample_app/issues/70) sample_table.c -- relocate?
 
 ## @lbleier-GSFC
 
 ## Fast Tracked
 
-4. [cFS PR #94](https://github.com/nasa/cFS/pull/94) Fix #92 - Update lgtm.yml to exclude Ui files
+5. [cFS PR #94](https://github.com/nasa/cFS/pull/94) Fix #92 - Update lgtm.yml to exclude Ui files
 
 # Invite list
 
