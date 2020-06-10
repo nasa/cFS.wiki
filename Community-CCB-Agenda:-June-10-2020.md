@@ -1,4 +1,5 @@
 # New topics
+- Unit Test logs? When inspecting unit test failures in CI it would be helpful to get more details on failed tests.
 
 
 ## Reminders
