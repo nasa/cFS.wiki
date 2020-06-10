@@ -23,6 +23,7 @@
 
 
 **Still have a unit test failure in sample_app.**
+> Discussion: Jake offered to review it shortly after this meeting.
 
 ## Fast Tracked
 [OSAL PR #495](https://github.com/nasa/osal/pull/495) Fix #493, race condition in idmap api test
@@ -42,13 +43,18 @@ IC PRs TBD
 ## @CDKnight
 
 2. [sample_app PR #73](https://github.com/nasa/sample_app/pull/73) Fix #70, Reorg the table file 
+> Approved
 3. [to_lab PR #45](https://github.com/nasa/to_lab/pull/45) Fix #32, Make the TO table a proper table
+> Approved
 
 ## @jphickey
 
 4. [cFE PR #737](https://github.com/nasa/cFE/pull/737)  Fix #734, continue cleanup of SB unit test
+> Approved
 5. [OSAL PR #492](https://github.com/nasa/osal/pull/492) Fix #491, increase UT assert buffer sizes 
+> Approved
 6. [OSAL PR #497](https://github.com/nasa/osal/pull/497) Fix #494, add missing stub functions for OSAL API 
+> Approved
 
 ### Fast Tracked 
 
@@ -57,21 +63,29 @@ IC PRs TBD
 ## @skliper
 
 8. [cFE PR #726](https://github.com/nasa/cFE/pull/726) (WIP) Fix #711, Separate secondary header access functions 
+> More than just the secondary headers now, also header access functions. Jake provided detailed overview.
+Q: Changes to other docs? A: Yes, User's Guide. Approved.
 
 # Invite list
 
 ## GSFC
+> [P] = Present today
 
-  - Jacob Hageman (cFS Framework Lead)
+  - Jacob Hageman (cFS Framework Lead)[P]
   - Jonathan Wilmot (cFS Program Manager)
-  - Alan Cudmore (cFS Architect)
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer) 
-  - Jay Czarnecki (Software Process Imp) 
+  - Alan Cudmore (cFS Architect)[P]
+  - Gerardo Cruz-Ortiz (cFS Management)[P]
+  - Dan Knutsen (cFS Developer) [P]
+  - Jay Czarnecki (Software Process Imp[P]
   - Beth Timmons (GSFC Apps)
-  - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation)
-  - Leor Bleier (cFS Developer)
+  - Dwaine Molock (Project Developer)[P]
+  - Anhelina Yurkova (cFS Test Automation)[P]
+  - Leor Bleier (cFS Developer)[P]
+  - Olanrewaju Amoo [P]
+  - Jandlyn Bentley [P]
+  - Yasir Khan [P]
+  - Eric Pollack [P]
+
 
 ## JSC
 
@@ -79,17 +93,17 @@ IC PRs TBD
   - Ron Maglothin (Lunar CATALYST Developer)
   - Allen Brown (AES Developer)
   - Thomas Brain (AES Integration)
-  - Tam Ngo AES Lead
+  - Tam Ngo AES Lead[P]
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Flemming 
 
 ## ARC
 
-  - Chris Knight (SBN Developer & Research)
+  - Chris Knight (SBN Developer & Research)[P]
   - Joseph (Pat) Castle
   - Michael Scott
-  - Craig Pires
+  - Craig Pires[P]
 
 ## LaRC
 
