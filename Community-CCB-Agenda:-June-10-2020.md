@@ -10,7 +10,7 @@
 - GitHub project board: <https://github.com/orgs/nasa/projects/4> (only accessible to cFS team members)
 
 
-# Completed Integration Candidate: 2020-05-27
+# Pending Integration Candidate: 2020-05-27
 
 1. [cFS Bundle PR #96](https://github.com/nasa/cFS/pull/96)
 2. [cFE PR #729](https://github.com/nasa/cFE/pull/729)
@@ -21,6 +21,9 @@
 7. [to_lab PR #44](https://github.com/nasa/to_lab/pull/44)
 8. [cFS-GroundSystem PR #101](https://github.com/nasa/cFS-GroundSystem/pull/101)
 
+
+**Still have a unit test failure in sample_app.**
+
 ## Fast Tracked
 [OSAL PR #495](https://github.com/nasa/osal/pull/495) Fix #493, race condition in idmap api test
 
@@ -28,13 +31,7 @@
 
 Will probably combine with this week's contributions.
 
-1. [cFS Bundle PR #](https://github.com/nasa/cFS/pull/96)
-2. [cFE PR #729](https://github.com/nasa/cFE/pull/729)
-3. [OSAL PR #487](https://github.com/nasa/osal/pull/487)
-4. [PSP PR #167](https://github.com/nasa/PSP/pull/167)
-5. [sample_ap PR #71](https://github.com/nasa/sample_app/pull/71)
-6. [to_lab PR #44](https://github.com/nasa/to_lab/pull/44)
-7. [cFS-GroundSystem PR #101](https://github.com/nasa/cFS-GroundSystem/pull/101)
+IC PRs TBD
 
 # Items to Review
 
@@ -51,19 +48,19 @@ Will probably combine with this week's contributions.
 
 4. [cFE PR #737](https://github.com/nasa/cFE/pull/737)  Fix #734, continue cleanup of SB unit test
 5. [OSAL PR #492](https://github.com/nasa/osal/pull/492) Fix #491, increase UT assert buffer sizes 
-
+6. [OSAL PR #497](https://github.com/nasa/osal/pull/497) Fix #494, add missing stub functions for OSAL API 
 
 ### Fast Tracked 
 
-6. [OSAL PR #495](https://github.com/nasa/osal/pull/495) Fix #493, race condition in idmap api test (See completed IC above)
+7. [OSAL PR #495](https://github.com/nasa/osal/pull/495) Fix #493, race condition in idmap api test (See completed IC above)
 
 ## @skliper
 
-7?. [cFE PR #726](https://github.com/nasa/cFE/pull/726) (WIP) Fix #711, Separate secondary header access functions 
+8. [cFE PR #726](https://github.com/nasa/cFE/pull/726) (WIP) Fix #711, Separate secondary header access functions 
 
 # Invite list
 
-- GSFC
+## GSFC
 
   - Jacob Hageman (cFS Framework Lead)
   - Jonathan Wilmot (cFS Program Manager)
@@ -76,7 +73,7 @@ Will probably combine with this week's contributions.
   - Anhelina Yurkova (cFS Test Automation)
   - Leor Bleier (cFS Developer)
 
-- JSC
+## JSC
 
   - Steve Duran (PSP, OSAL Developer)
   - Ron Maglothin (Lunar CATALYST Developer)
@@ -87,35 +84,35 @@ Will probably combine with this week's contributions.
   - Schlesinger, Adam Avionics and Software
   - Thad Flemming 
 
-- ARC
+## ARC
 
   - Chris Knight (SBN Developer & Research)
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
 
-- LaRC
+## LaRC
 
   - Chris Thames (Lead/FSW Management)
   - Noah Ryan (Software Developer)
 
-- MSFC
+## MSFC
 
   - Deanna Whitehead
   - Stefanie Justice
   - Lisa Vanderaar (Software lead)
 
-- GRC
+## GRC
   - Joe Hickey (cFS Developer) 
 
-- IV&V
+## IV&V
 
   - Matt Grubb (SmallSat baseline, build testing)
 
-- JHU/APL
+## JHU/APL
 
   - Chris Monaco
 
-- Guest
+## Guests
 
   - Dave McComas (GSFC)
