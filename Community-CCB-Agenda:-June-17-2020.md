@@ -7,6 +7,9 @@
     - PRO: Obvious purpose for branch. Familiar workflow since we did something similar for 6.7
     - CON: Questions about version numbering: "What do we do when we need to fix bugs?"
   - NOTE: We need to have a process for how things get into whatever branch strategy we choose.
+
+> Discussion: Pilot an approach that: 1) uses major/minor/patch identifiers, and 2) uses the git "describe" command for the build identifier (i.e., answers the question "what version of the development branch are you using") (could be done manually or a script that does it automatically on merge). Continue the discussion of implementation details in a splinter meeting.
+
 ## Reminders
 
 - Use draft pull request feature as default
@@ -37,7 +40,8 @@
 7. [to_lab PR #46](https://github.com/nasa/to_lab/pull/46)
 
 ### FAST TRACKED
-- [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size. 
+- [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size.
+> Approved
 - [cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
 
 # Items to Review
@@ -52,10 +56,12 @@ CONGRATULATIONS on First PR!
 ## @lbleier
 
 2. [cFS-GroundSystem PR #100](https://github.com/nasa/cFS-GroundSystem/pull/100)
+> Approved. Leor made reference to the "enumerate" function - more info on that available here: https://docs.python.org/3.8/library/functions.html#enumerate
 
 ## @CDKnight
 
 3. [cFE PR #738](https://github.com/nasa/cFE/pull/738)
+> Approved
 
 ## @jphickey
 
@@ -73,28 +79,31 @@ CONGRATULATIONS on First PR!
 ### FAST TRACKED
 
 11. [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
+> Approved
 
+## @yammajama
+
+12. [OSAL PR #489](https://github.com/nasa/osal/pull/489) Fix #379, Add FileSysAddFixedMap functional API test 
 
 # Invite list
 
 ## GSFC
 > [P] = Present today
 
-  - Jacob Hageman (cFS Framework Lead)
-  - Jonathan Wilmot (cFS Program Manager)
-  - Alan Cudmore (cFS Architect)
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer) 
-  - Jay Czarnecki (Software Process Imp
-  - Beth Timmons (GSFC Apps)
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager) [P]
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer) [P] 
+  - Jay Czarnecki (Software Process Imp [P]
+  - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation)
-  - Leor Bleier (cFS Developer)
-  - Olanrewaju Amoo 
-  - Jandlyn Bentley 
-  - Yasir Khan 
-  - Eric Pollack 
-
+  - Anhelina Yurkova (cFS Test Automation) [P]
+  - Leor Bleier (cFS Developer)[P]
+  - Olanrewaju Amoo [P]
+  - Jandlyn Bentley [P]
+  - Yasir Khan [P] 
+  - Eric Pollack [P] 
 
 ## JSC
 
@@ -105,11 +114,11 @@ CONGRATULATIONS on First PR!
   - Tam Ngo AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Flemming 
+  - Thad Flemming [P]
 
 ## ARC
 
-  - Chris Knight (SBN Developer & Research)
+  - Chris Knight (SBN Developer & Research) [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -126,7 +135,7 @@ CONGRATULATIONS on First PR!
   - Lisa Vanderaar (Software lead)
 
 ## GRC
-  - Joe Hickey (cFS Developer) 
+  - Joe Hickey (cFS Developer) [P] 
 
 ## IV&V
 
