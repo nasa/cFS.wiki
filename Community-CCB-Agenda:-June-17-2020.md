@@ -42,7 +42,7 @@ CONGRATULATIONS on First PR!
 ### FAST TRACKED
 1. [cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
 
-## @lbleir
+## @lbleier
 
 2. [cFS-GroundSystem PR #100](https://github.com/nasa/cFS-GroundSystem/pull/100)
 
