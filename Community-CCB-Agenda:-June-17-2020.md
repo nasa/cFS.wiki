@@ -35,8 +35,9 @@
 
 # Items to Review
 
-## Jandlyn-Bentley-at-nasa
-First PR!
+## @JandlynBentley-at-NASA
+
+CONGRATULATIONS on First PR!
 
 ### FAST TRACKED
 [cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
