@@ -1,0 +1,133 @@
+# New topics
+
+## Reminders
+
+- Use draft pull request feature as default
+- Use "CCB-READY" label proactively
+- If something isn't ready set it to draft status and add "WIP"
+- How are you using cFS?: <https://form.jotform.com/200561554287052>
+- GitHub project board: <https://github.com/orgs/nasa/projects/4> (only accessible to cFS team members)
+
+
+# Completed Integration Candidate: 2020-05-27
+
+1. [cFS Bundle PR #96](https://github.com/nasa/cFS/pull/96)
+2. [cFE PR #729](https://github.com/nasa/cFE/pull/729)
+3. [OSAL PR #487](https://github.com/nasa/osal/pull/487)
+4. [PSP PR #167](https://github.com/nasa/PSP/pull/167)
+5. [ci_lab PR #50](https://github.com/nasa/ci_lab/pull/50)
+6. [sample_ap PR #71](https://github.com/nasa/sample_app/pull/71)
+7. [to_lab PR #44](https://github.com/nasa/to_lab/pull/44)
+8. [cFS-GroundSystem PR #101](https://github.com/nasa/cFS-GroundSystem/pull/101)
+
+# In-Progress Integration Candidate: 2020-06-10 
+
+1. [cFS Bundle PR #102](https://github.com/nasa/cFS/pull/102)
+2. [cFE PR #743](https://github.com/nasa/cFE/pull/743)
+3. [OSAL PR #511](https://github.com/nasa/osal/pull/511)
+4. [PSP PR #175](https://github.com/nasa/PSP/pull/175)
+6. [sample_ap PR #76](https://github.com/nasa/sample_app/pull/76)
+7. [to_lab PR #46](https://github.com/nasa/to_lab/pull/46)
+
+### FAST TRACKED
+[PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
+[cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
+
+# Items to Review
+
+## Jandlyn-Bentley-at-nasa
+First PR!
+
+### FAST TRACKED
+[cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
+
+## @lbleir
+
+[cFS-GroundSystem PR #100](https://github.com/nasa/cFS-GroundSystem/pull/100)
+
+## @CDKnight
+
+[cFE PR #738](https://github.com/nasa/cFE/pull/738)
+
+## @jphickey
+
+[PSP PR #172](https://github.com/nasa/PSP/pull/172)
+
+### OSAL PRs
+[PR #500](https://github.com/nasa/osal/pull/500)
+[PR #503](https://github.com/nasa/osal/pull/503)
+[PR #504](https://github.com/nasa/osal/pull/504)
+[PR #507](https://github.com/nasa/osal/pull/507)
+[PR #508](https://github.com/nasa/osal/pull/508)
+[PR #510](https://github.com/nasa/osal/pull/510)
+
+
+### FAST TRACKED
+
+[PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
+
+
+# Invite list
+
+## GSFC
+> [P] = Present today
+
+  - Jacob Hageman (cFS Framework Lead)
+  - Jonathan Wilmot (cFS Program Manager)
+  - Alan Cudmore (cFS Architect)
+  - Gerardo Cruz-Ortiz (cFS Management)
+  - Dan Knutsen (cFS Developer) 
+  - Jay Czarnecki (Software Process Imp
+  - Beth Timmons (GSFC Apps)
+  - Dwaine Molock (Project Developer)
+  - Anhelina Yurkova (cFS Test Automation)
+  - Leor Bleier (cFS Developer)
+  - Olanrewaju Amoo 
+  - Jandlyn Bentley 
+  - Yasir Khan 
+  - Eric Pollack 
+
+
+## JSC
+
+  - Steve Duran (PSP, OSAL Developer)
+  - Ron Maglothin (Lunar CATALYST Developer)
+  - Allen Brown (AES Developer)
+  - Thomas Brain (AES Integration)
+  - Tam Ngo AES Lead
+  - Carrejo, Daniel Systems
+  - Schlesinger, Adam Avionics and Software
+  - Thad Flemming 
+
+## ARC
+
+  - Chris Knight (SBN Developer & Research)
+  - Joseph (Pat) Castle
+  - Michael Scott
+  - Craig Pires
+
+## LaRC
+
+  - Chris Thames (Lead/FSW Management)
+  - Noah Ryan (Software Developer)
+
+## MSFC
+
+  - Deanna Whitehead
+  - Stefanie Justice
+  - Lisa Vanderaar (Software lead)
+
+## GRC
+  - Joe Hickey (cFS Developer) 
+
+## IV&V
+
+  - Matt Grubb (SmallSat baseline, build testing)
+
+## JHU/APL
+
+  - Chris Monaco
+
+## Guests
+
+  - Dave McComas (GSFC)
