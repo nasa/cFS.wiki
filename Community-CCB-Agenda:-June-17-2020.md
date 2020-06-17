@@ -30,8 +30,8 @@
 7. [to_lab PR #46](https://github.com/nasa/to_lab/pull/46)
 
 ### FAST TRACKED
-[PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size. 
-[cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
+- [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size. 
+- [cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
 
 # Items to Review
 
