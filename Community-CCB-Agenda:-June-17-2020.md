@@ -66,14 +66,21 @@ CONGRATULATIONS on First PR!
 ## @jphickey
 
 4. [PSP PR #172](https://github.com/nasa/PSP/pull/172) Fix #169, make separate targets for PSP
+>
 
 ### OSAL PRs
 5. [PR #500](https://github.com/nasa/osal/pull/500) Fix #499, store all arguments in generic-linux BSP. 
-6. [PR #503](https://github.com/nasa/osal/pull/503) Fix #502, Add extra assert macros  
-7. [PR #504](https://github.com/nasa/osal/pull/504) Fix #501, add PIC library for ut assert. 
-8. [PR #507](https://github.com/nasa/osal/pull/507) Fix #505, warnings in time base API test.   
-9. [PR #508](https://github.com/nasa/osal/pull/508) Fix #506, enforce nonzero stack size. 
-10. [PR #510](https://github.com/nasa/osal/pull/510) Fix #509, Remove uintmax_t usage. 
+> Approved
+6. [PR #503](https://github.com/nasa/osal/pull/503) Fix #502, Add extra assert macros
+> Approved for Fast Track (so team can start using immediately.  
+7. [PR #504](https://github.com/nasa/osal/pull/504) Fix #501, add PIC library for ut assert.
+> Approved 
+8. [PR #507](https://github.com/nasa/osal/pull/507) Fix #505, warnings in time base API test.
+> Approved   
+9. [PR #508](https://github.com/nasa/osal/pull/508) Fix #506, enforce nonzero stack size.
+> Approved 
+10. [PR #510](https://github.com/nasa/osal/pull/510) Fix #509, Remove uintmax_t usage.
+> Approved 
 
 
 ### FAST TRACKED
