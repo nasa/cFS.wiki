@@ -40,32 +40,32 @@
 CONGRATULATIONS on First PR!
 
 ### FAST TRACKED
-[cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
+1. [cFS PR #100](https://github.com/nasa/cFS/pull/100) Fix #68, Add a reference to skeleton_app in README.md
 
 ## @lbleir
 
-[cFS-GroundSystem PR #100](https://github.com/nasa/cFS-GroundSystem/pull/100)
+2. [cFS-GroundSystem PR #100](https://github.com/nasa/cFS-GroundSystem/pull/100)
 
 ## @CDKnight
 
-[cFE PR #738](https://github.com/nasa/cFE/pull/738)
+3. [cFE PR #738](https://github.com/nasa/cFE/pull/738)
 
 ## @jphickey
 
-[PSP PR #172](https://github.com/nasa/PSP/pull/172) Fix #169, make separate targets for PSP
+4. [PSP PR #172](https://github.com/nasa/PSP/pull/172) Fix #169, make separate targets for PSP
 
 ### OSAL PRs
-[PR #500](https://github.com/nasa/osal/pull/500) Fix #499, store all arguments in generic-linux BSP. 
-[PR #503](https://github.com/nasa/osal/pull/503) Fix #502, Add extra assert macros  
-[PR #504](https://github.com/nasa/osal/pull/504) Fix #501, add PIC library for ut assert. 
-[PR #507](https://github.com/nasa/osal/pull/507) Fix #505, warnings in time base API test.   
-[PR #508](https://github.com/nasa/osal/pull/508) Fix #506, enforce nonzero stack size. 
-[PR #510](https://github.com/nasa/osal/pull/510) Fix #509, Remove uintmax_t usage. 
+5. [PR #500](https://github.com/nasa/osal/pull/500) Fix #499, store all arguments in generic-linux BSP. 
+6. [PR #503](https://github.com/nasa/osal/pull/503) Fix #502, Add extra assert macros  
+7. [PR #504](https://github.com/nasa/osal/pull/504) Fix #501, add PIC library for ut assert. 
+8. [PR #507](https://github.com/nasa/osal/pull/507) Fix #505, warnings in time base API test.   
+9. [PR #508](https://github.com/nasa/osal/pull/508) Fix #506, enforce nonzero stack size. 
+10. [PR #510](https://github.com/nasa/osal/pull/510) Fix #509, Remove uintmax_t usage. 
 
 
 ### FAST TRACKED
 
-[PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
+11. [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
 
 
 # Invite list
