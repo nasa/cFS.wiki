@@ -74,9 +74,6 @@ CONGRATULATIONS on First PR!
 
 11. [PSP PR #173](https://github.com/nasa/PSP/pull/173) Fix #170, set exception context size
 
-## @yammajama
-
-12. [OSAL PR #489](https://github.com/nasa/osal/pull/489) Fix #379, Add FileSysAddFixedMap functional API test 
 
 # Invite list
 
