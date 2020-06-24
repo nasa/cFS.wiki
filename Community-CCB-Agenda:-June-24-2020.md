@@ -62,24 +62,26 @@ Combines 13 PRs!
 
 9. [osal PR #523](https://github.com/nasa/osal/pull/523) Fix #522 - SocketOpen stub should set sock_id
 
+10. [elf2cfetbl PR #46](https://github.com/nasa/elf2cfetbl/pull/46) fix #45 - null terminates src/dst filenames
+
 ## @jphickey
 
-10. [cFE PR #751](https://github.com/nasa/cFE/pull/751) Fix #522 - SocketOpen stub should set sock_id
+11. [cFE PR #751](https://github.com/nasa/cFE/pull/751) Fix #522 - SocketOpen stub should set sock_id
 
 ### FAST TRACKED
 
-11. [osal PR #518](https://github.com/nasa/osal/pull/518) Fix #516, Use absolute timeout for timedlock calls
+12. [osal PR #518](https://github.com/nasa/osal/pull/518) Fix #516, Use absolute timeout for timedlock calls
 
 
 ## @yammajama
 
-12. [osal PR #490](https://github.com/nasa/osal/pull/490) Fix #196, Fix timer-test to be able to use OS_MAX_TIMERS value
+13. [osal PR #490](https://github.com/nasa/osal/pull/490) Fix #196, Fix timer-test to be able to use OS_MAX_TIMERS value
 
 ## @JandlynBentley-at-NASA
 
 ### FAST TRACKED
-13. [cFE PR #742](https://github.com/nasa/cFE/pull/742) Fix #604, Added cFE User's Guide Reference to README.md
-14. [cFS PR #99](https://github.com/nasa/cFS/pull/99) Fix #63, Added the references (links) to the cFE and OSAL user guides from the…
+14. [cFE PR #742](https://github.com/nasa/cFE/pull/742) Fix #604, Added cFE User's Guide Reference to README.md
+15. [cFS PR #99](https://github.com/nasa/cFS/pull/99) Fix #63, Added the references (links) to the cFE and OSAL user guides from the…
 
 # Invite list
 
@@ -99,7 +101,8 @@ Combines 13 PRs!
   - Olanrewaju Amoo 
   - Jandlyn Bentley 
   - Yasir Khan  
-  - Eric Pollack  
+  - Eric Pollack 
+  - Jandlyn Bentley 
 
 ## JSC
 
