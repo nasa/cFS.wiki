@@ -69,7 +69,7 @@ Combines 13 PRs!
 
 ## @jphickey
 
-11. [cFE PR #751](https://github.com/nasa/cFE/pull/751) Fix #522 - SocketOpen stub should set sock_id
+11. [cFE PR #751](https://github.com/nasa/cFE/pull/751) Fix #746, CMake mission dependency cleanup
 
 ### FAST TRACKED
 
