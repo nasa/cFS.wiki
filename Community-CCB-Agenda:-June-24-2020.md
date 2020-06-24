@@ -1,7 +1,10 @@
 # Discussion topics
 - 6.8 Process Update: After IC-20200617 we will create MAJOR.MINOR.X branches (ie. cFE 6.8.x) in each repository. 
+  - The first tagged release will be the next MINOR number and zero for the PATCH (ie. cFE 6.8.0). We are also in the process of choosing a numbering system for development builds based on git tags and git describe.  We will stop using the patch entry for development builds.
+    - Why?? Realign with [semantic versioning](https://semver.org) and clear out confusion of version compatibility with our users.
   - Development will continue on the "main" branch. Patches will be cherry picked or merged into the 6.8.x branch then tagged.
-  - We are also looking into new naming convention for the "Bundle". The preferred construct is something similar to Ubuntu's or OSX's concept of a NOUN as a version name combined with a YEAR.MONTH for the number. For the NOUN portion we thought about names of [constellations](https://en.wikipedia.org/wiki/IAU_designated_constellations) or [stars](https://en.wikipedia.org/wiki/List_of_proper_names_of_stars).
+  - We are also investigsting a new naming convention for the cFS bundle. The preferred construct is something similar to Ubuntu's or OSX's concept of a NOUN as a version name combined with a YEAR.MONTH for the number. For the NOUN portion we thought about names of [constellations](https://en.wikipedia.org/wiki/IAU_designated_constellations) or [stars](https://en.wikipedia.org/wiki/List_of_proper_names_of_stars).
+
 - External entities in CCB: there's been a flurry of conversations on the mailing list about stakeholder involvement. This is a tricky topic.
 
 ## Reminders
