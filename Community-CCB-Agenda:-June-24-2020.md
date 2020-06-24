@@ -48,6 +48,8 @@ Combines 13 PRs!
 
 1. [cFE #748 by @agibson](https://github.com/nasa/cFE/pull/748) Fix #747, Update CFE_SB_TimeStampMsg to save the message pointer argument
 
+Approved
+
 ### FAST TRACKED
 2. [osal PR #524](https://github.com/nasa/osal/pull/524) Fix #520, Update license and README for Apache 2.0, also updated quickstart
 3. [osal PR #517](https://github.com/nasa/osal/pull/517) Release processing 5.0.0
