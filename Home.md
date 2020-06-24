@@ -8,5 +8,5 @@ You can access our documentation at https://github.com/nasa/cFS/tree/gh-pages
 
 The CCB Meets once a week to discuss pull requests and issues as well as informally code review them. 
 
-[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-June-17-2020)
+[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-June-24-2020)
 
