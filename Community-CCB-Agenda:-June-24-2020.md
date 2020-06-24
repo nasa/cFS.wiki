@@ -52,26 +52,54 @@ Approved
 
 ### FAST TRACKED
 2. [osal PR #524](https://github.com/nasa/osal/pull/524) Fix #520, Update license and README for Apache 2.0, also updated quickstart
+
+Approved
+
 3. [osal PR #517](https://github.com/nasa/osal/pull/517) Release processing 5.0.0
+
+Approved
+
 4. [cFS-GroundSystem PR #106](https://github.com/nasa/cFS-GroundSystem/pull/106) Fix #104, Short term build fix for implicit endian functions 
+
+Approved
+
 5. [cFE PR #755](https://github.com/nasa/cFE/pull/755) Fix #754, Remove obsolete license
+
+Approved
+
 6. [cFS PR #103 by @evanfitzgerald ](https://github.com/nasa/cFS/pull/103) Update PyQt4 to PyQt5 in README
+
+Approved
+
 
 ## @lbleier
 
 7. [cFS-GroundSystem PR#96](https://github.com/nasa/cFS-GroundSystem/pull/96)  Fix #46 Recommended lgtm python issues
 
+Approved
+
+
 ## @CDKnight
 
 8. [cFE PR #750](https://github.com/nasa/cFE/pull/750) Fix #745 - getlastsenderid now returns appid
 
+Closed - Tag up TBD to discuss path forward/intended use case
+
 9. [osal PR #523](https://github.com/nasa/osal/pull/523) Fix #522 - SocketOpen stub should set sock_id
 
+Approved
+
 10. [elf2cfetbl PR #46](https://github.com/nasa/elf2cfetbl/pull/46) fix #45 - null terminates src/dst filenames
+
+Approved
+
 
 ## @jphickey
 
 11. [cFE PR #751](https://github.com/nasa/cFE/pull/751) Fix #746, CMake mission dependency cleanup
+
+Approved
+
 
 ### FAST TRACKED
 
@@ -82,11 +110,20 @@ Approved
 
 13. [osal PR #490](https://github.com/nasa/osal/pull/490) Fix #196, Fix timer-test to be able to use OS_MAX_TIMERS value
 
+Approved
+
+
 ## @JandlynBentley-at-NASA
 
 ### FAST TRACKED
 14. [cFE PR #742](https://github.com/nasa/cFE/pull/742) Fix #604, Added cFE User's Guide Reference to README.md
+
+TBD - Jandlyn to incorporate changes discussed at post meeting tag up
+
 15. [cFS PR #99](https://github.com/nasa/cFS/pull/99) Fix #63, Added the references (links) to the cFE and OSAL user guides from the…
+
+TBD - Jandlyn to incorporate changes discussed at post meeting tag up
+
 
 # Invite list
 
