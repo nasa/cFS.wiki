@@ -105,6 +105,8 @@ Approved
 
 12. [osal PR #518](https://github.com/nasa/osal/pull/518) Fix #516, Use absolute timeout for timedlock calls
 
+Approved
+
 
 ## @yammajama
 
