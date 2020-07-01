@@ -7,7 +7,7 @@
 3. [cFS-GroundSystem PR #107](https://github.com/nasa/cFS-GroundSystem/pull/107)
 
 
-# In-Progress
+# In-Progress Integration Candidte: 2020-06-24
 
 Combines 7 PRs!
 
