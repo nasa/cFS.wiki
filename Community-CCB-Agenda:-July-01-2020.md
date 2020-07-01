@@ -23,23 +23,35 @@ Combines 7 PRs!
 
 ## @jphickey
 
-https://github.com/nasa/osal/pull/528
+[PR #528](https://github.com/nasa/osal/pull/528) - Fix #525, ensure POSIX stack size meets requirements
+> Fixes bug found after IC 2020-06-17. APPROVED 
 
-https://github.com/nasa/cFE/pull/763
+[PR #527](https://github.com/nasa/osal/pull/527) Fix #526, scrub OSAL stubs
+> APPROVED
 
-https://github.com/nasa/osal/pull/527
+
+[PR #763](https://github.com/nasa/cFE/pull/763) Fix #762, scrub of all CFE UT stub functions 
+> APPROVED
 
 
 ## @lbleir-GSFC
-
-https://github.com/nasa/cFS-GroundSystem/pull/108
-
+[PR #108](https://github.com/nasa/cFS-GroundSystem/pull/108) Enhancement #103, Custom header mechanism 
+> Replace "enhancement" with a valid linking word: [Linking a pull request to an issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)
+> Are there people using the GroundSystem in other platforms?
+> Do we really need ZMQ? We might want to avoid forcing a user to install more packages. Can we use memorymap for inter-process communication?
+> APPROVED
 
 ## @CDKnightNASA
-https://github.com/nasa/cFE/pull/764
+[PR #764](https://github.com/nasa/cFE/pull/764) fix #759 - removes GetLastSenderId() 
+> Remove and replace with a well thought-out API
+> Need to address the true requirements
+> Need to have a design discussion 
+> Don't touch the ticket and open a new one for documenting the problem with GetLastSenderId
 
 ## Fast Track
 https://github.com/nasa/to_lab/pull/48
+> Do we want to use typedefs for all of our types?
+> APPROVED
 
 # Discussion topics
 
