@@ -99,6 +99,11 @@ We're still working out the details but the current idea is that this number wil
 
 GitHub recently shone a spotlight on this though it has been discussed for a while. This shows solidarity with our Black, Indigenous, and People of Color (BIOPOC) developers, users, and community members. This **will not** solve racism. It is however, important to consider the unconscious and conscious effects that our technological nomenclature can have. I hope this change will drive conversation and I encourage everyone to reach out to me (@astrogeco), your management team, or your diversity and inclusion contacts to learn more about the different ways we can make tech more approachable for everyone. This will make some of us uncomfortable and that's ok.  
 
+### Resources 
+1. [dev.to - Replacing master with main in Github](https://dev.to/afrodevgirl/replacing-master-with-main-in-github-2fjf)
+2. [Internet Engineering Task Force (ietf.org) - Terminology, Power and Oppressive Language](https://tools.ietf.org/id/draft-knodel-terminology-00.html)
+3. [ZDNet - GitHub to Replace Master with Alternative Term to Avoid Slavery References](https://www.zdnet.com/article/github-to-replace-master-with-alternative-term-to-avoid-slavery-references/)
+
 
 # Invite list
 
