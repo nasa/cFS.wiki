@@ -32,10 +32,9 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 
 ## @jphickey
 
-[osal PR #539](https://github.com/nasa/osal/pull/539) Fix #538, correct loop variable for coverage install
-[osal PR #541](https://github.com/nasa/osal/pull/541) Fix #540, add event callback framework
+1. [osal PR #539](https://github.com/nasa/osal/pull/539) Fix #538, correct loop variable for coverage install
+2. [osal PR #541](https://github.com/nasa/osal/pull/541) Fix #540, add event callback framework
 
-[cFE PR #776](https://github.com/nasa/cFE/pull/776) Fix #265, implement cmake name based targets #776
 
 ### Fast Tracked
 
@@ -44,11 +43,11 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 
 ## @skliper
 
-[cFE ##777](https://github.com/nasa/cFE/issues/777) Deprecate SB elements relative to msg module adaption 
+3. [cFE ##777](https://github.com/nasa/cFE/issues/777) Deprecate SB elements relative to msg module adaption 
 
 ## @CDKnight
 
-[cFE PR #772](https://github.com/nasa/cFE/pull/776) CFE_SB_GetLastSenderId() future deprecation note 
+4. [cFE PR #772](https://github.com/nasa/cFE/pull/776) CFE_SB_GetLastSenderId() future deprecation note 
 
 ## @astrogeco
 
