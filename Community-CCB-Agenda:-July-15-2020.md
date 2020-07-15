@@ -16,6 +16,7 @@ Combines 18 PRs!
 2. [cFE PR #768](https://github.com/nasa/cFE/pull/768) Fix #752, use OS_READ_ONLY, not O_RDONLY 
 
 3. [cFE PR #771](https://github.com/nasa/cFE/pull/771) Resolve #770, Add baseline and build number to version.h
+> Approved
 
 4. [elf2cfetbl #49](https://github.com/nasa/elf2cfetbl/pull/49)  Fix #48, string table identification. #49 
 
@@ -52,7 +53,8 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 
 ## @CDKnight
 
-4. [cFE PR #772](https://github.com/nasa/cFE/pull/776) CFE_SB_GetLastSenderId() future deprecation note 
+4. [cFE PR #772](https://github.com/nasa/cFE/pull/772/files) CFE_SB_GetLastSenderId() future deprecation note
+> Corrected the URL above in the meeting. After discussion, decided to deprecate in the next release.
 
 ## @astrogeco
 
@@ -62,10 +64,10 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 [cFE PR #771](https://github.com/nasa/cFE/pull/771) Resolve #770, add baseline and buildnumber to version.h 
 [osal PR #536](https://github.com/nasa/osal/pull/536) Resolve #531, Add baseline and build number
 [psp PR #178](https://github.com/nasa/PSP/pull/178) Resolve #177, Add baseline and build to version.h 
-
+> Approved
 
 # Other Discussion topics
-
+> touched on these topics at end of mtg. Send any comments to Gerardo; we will discuss at next CBB meting.
 - Upcoming cFS Codenames
   - [Bootes](https://en.wikipedia.org/wiki/Bo%C3%B6tes): cFE 6.8, etc.
   - [Caelum](https://en.wikipedia.org/wiki/Caelum): It's pointy and useful! Tag your new PRs with the `cFS-Caelum` and assign it to the corresponding repository's milestone.
