@@ -33,17 +33,22 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 ## @jphickey
 
 1. [osal PR #539](https://github.com/nasa/osal/pull/539) Fix #538, correct loop variable for coverage install
+> Approved
 2. [osal PR #541](https://github.com/nasa/osal/pull/541) Fix #540, add event callback framework
+> Approved - not for release 6.8, but for a subsequent release
 
 
 ### Fast Tracked
 
 [cFE PR #773](https://github.com/nasa/cFE/pull/773) Fix #710, Specify ProcessorID in targets.cmake
+> Approved
 [cFE PR #775](https://github.com/nasa/cFE/pull/775) Fix #774,  do not generate empty include file
+> Approved
 
 ## @skliper
 
 3. [cFE ##777](https://github.com/nasa/cFE/issues/777) Deprecate SB elements relative to msg module adaption 
+> After discussion, decided to continue with a splinter meeting on this one - see ticket (add yr name if interested)
 
 ## @CDKnight
 
@@ -77,21 +82,22 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 ## GSFC
 >  [P] = Present today
   
-  - Jacob Hageman (cFS Framework Lead) 
-  - Jonathan Wilmot (cFS Program Manager) 
-  - Alan Cudmore (cFS Architect) 
-  - Gerardo Cruz-Ortiz (cFS Management) 
-  - Dan Knutsen (cFS Developer)  
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager) [P] 
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer)[P]  
   - Jay Czarnecki (Software Process Imp 
-  - Beth Timmons (GSFC Apps) 
+  - Beth Timmons (GSFC Apps) [P] 
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation) 
+  - Anhelina Yurkova (cFS Test Automation) [P]
   - Leor Bleier (cFS Developer)
-  - Olanrewaju Amoo 
+  - Olanrewaju Amoo [P]
   - Jandlyn Bentley 
-  - Yasir Khan  
-  - Eric Pollack 
-  - Jandlyn Bentley 
+  - Yasir Khan [P]
+  - Eric Pollack [P] 
+  - Jandlyn Bentley [P]
+  - Garrett Faucher [P]
 
 ## JSC
 
@@ -102,11 +108,11 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
   - Tam Ngo AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Flemming 
+  - Thad Flemming [P]
 
 ## ARC
 
-  - Chris Knight (SBN Developer & Research) 
+  - Chris Knight (SBN Developer & Research) [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -119,15 +125,15 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice
+  - Stefanie Justice [P]
   - Lisa Vanderaar (Software lead)
 
 ## GRC
-  - Joe Hickey (cFS Developer)  
+  - Joe Hickey (cFS Developer) [P] 
 
 ## IV&V
 
-  - Matt Grubb (SmallSat baseline, build testing)
+  - Matt Grubb (SmallSat baseline, build testing)[P]
 
 ## JHU/APL
 
