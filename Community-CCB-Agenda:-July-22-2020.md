@@ -1,5 +1,7 @@
 # Discussion topics
 
+> The topic below was discussed 12:00-12:30. Community would like to also receive status report on changes to v7.0. A monthly review or written report for stakeholders should summarize the changes/fixes made in the pervious period. Status could be written; steering and priorities discussions should be in a meeting. Consider a theme for each month, where tickets on a particular topic are bundled.
+
 - CCB Cadence Change Proposal: There is a desire to make this as useful as possible for everyone involved. Thanks to @skliper for the ideas
   - Daily-ish: Developers and stakeholders review and comment on pull requests on GitHub
   - Weeky-ish+: Developer-focused meeting for targeted live code review and design discussions. Invite stakeholders as necessary.
@@ -13,7 +15,7 @@
   - Focused on breaking changes for Gateway
   - What other features should go into it?
   - Should we put new things into the D-Constellation? 
-
+> From Jake: supporting the header customization; removing the deprecated code to make it a clean certification product; rearrange command and telemetry packets to support consistent layout of commands and telemetry; continue functional test updates including high quality functional testing of APIs; continue documentation cleanup and completion; possibly convert cFE config options; continue to address any discovered bugs.
 ## In-Progress Integration Candidate: 2020-06-24
 
 We're almost there! Discovered a new bug in the cFS-GroundSystem which @lbleir-GSFC promptly resolved
@@ -53,21 +55,22 @@ Walk through the board and identify anything that needs to be closed out for cFS
 ## GSFC
 >  [P] = Present today
   
-  - Jacob Hageman (cFS Framework Lead) 
+  - Jacob Hageman (cFS Framework Lead) [P]
   - Jonathan Wilmot (cFS Program Manager) 
-  - Alan Cudmore (cFS Architect) 
-  - Gerardo Cruz-Ortiz (cFS Management) 
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
   - Dan Knutsen (cFS Developer)  
-  - Jay Czarnecki (Software Process Imp 
-  - Beth Timmons (GSFC Apps) 
-  - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation) 
+  - Jay Czarnecki (Software Process Imp) [P] 
+  - Beth Timmons (GSFC Apps) [P]
+  - Dwaine Molock (Project Developer) [P]
+  - Anhelina Yurkova (cFS Test Automation) [P]
   - Leor Bleier (cFS Developer)
-  - Olanrewaju Amoo 
-  - Jandlyn Bentley 
-  - Yasir Khan  
-  - Eric Pollack 
-  - Jandlyn Bentley 
+  - Olanrewaju Amoo [P]
+  - Jandlyn Bentley [P]
+  - Yasir Khan [P]
+  - Eric Pollack [P]
+  - Jandlyn Bentley
+  - Garrett Faucher [P] 
 
 ## JSC
 
@@ -82,7 +85,7 @@ Walk through the board and identify anything that needs to be closed out for cFS
 
 ## ARC
 
-  - Chris Knight (SBN Developer & Research) 
+  - Chris Knight (SBN Developer & Research) [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -95,7 +98,7 @@ Walk through the board and identify anything that needs to be closed out for cFS
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice
+  - Stefanie Justice [P]
   - Lisa Vanderaar (Software lead)
 
 ## GRC
