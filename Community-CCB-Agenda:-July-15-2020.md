@@ -48,7 +48,7 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 
 ## @skliper
 
-3. [cFE ##777](https://github.com/nasa/cFE/issues/777) Deprecate SB elements relative to msg module adaption 
+3. [cFE #777](https://github.com/nasa/cFE/issues/777) Deprecate SB elements relative to msg module adaption 
 > After discussion, decided to continue with a splinter meeting on this one - see ticket (add yr name if interested)
 
 ## @CDKnight
@@ -60,10 +60,10 @@ See [2020-07-01 agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-July-01-2020) or [c
 
 ### Fast Tracked
 
-[elf2cfetbl PR #51](https://github.com/nasa/elf2cfetbl/pull/51) Resolve #50, Add baseline and build number to version.h
-[cFE PR #771](https://github.com/nasa/cFE/pull/771) Resolve #770, add baseline and buildnumber to version.h 
-[osal PR #536](https://github.com/nasa/osal/pull/536) Resolve #531, Add baseline and build number
-[psp PR #178](https://github.com/nasa/PSP/pull/178) Resolve #177, Add baseline and build to version.h 
+[elf2cfetbl PR #51](https://github.com/nasa/elf2cfetbl/pull/51) Resolve #50, Add baseline and build number to version.h  
+[cFE PR #771](https://github.com/nasa/cFE/pull/771) Resolve #770, add baseline and buildnumber to version.h   
+[osal PR #536](https://github.com/nasa/osal/pull/536) Resolve #531, Add baseline and build number  
+[psp PR #178](https://github.com/nasa/PSP/pull/178) Resolve #177, Add baseline and build to version.h   
 > Approved
 
 # Other Discussion topics
