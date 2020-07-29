@@ -23,31 +23,27 @@ FINALLY merged!
 
 ## @skliper
 
-[cFS #117](https://github.com/nasa/cFS/pull/117) Fix #116, Add UT failures to CI log, *Fast-Tracked*
-[cFS #118](https://github.com/nasa/cFS/pull/118) Fix #92, LGTM exclude generated files *Fast-Tracked*
-
-
-[cFS-GroundSystem #117](https://github.com/nasa/cFS-GroundSystem/pull/117) Fix #99, Guide format fix *Fast-Tracked*
-[cFS-GroundSystem #119](https://github.com/nasa/cFS-GroundSystem/pull/119) Fix #118, Resolve LGTM warnings, *Fast-Tracked*
-
-[sample_app #82](https://github.com/nasa/sample_app/pull/82) Fix #81, Install unit test, *Fast-Tracked*
-
-[sample_lib #27](https://github.com/nasa/sample_lib/pull/27) Fix #26, Install unit test, *Fast-Tracked*
-
-[sch_lab #45](https://github.com/nasa/sch_lab/pull/45) Fix #44, Update table comments/instructions, *Fast-Tracked*
-
-[to_lab #51](https://github.com/nasa/to_lab/pull/51) Fix #50, Mark end of valid MsgId subscription, *Fast-Tracked*
+1. [cFS #117](https://github.com/nasa/cFS/pull/117) Fix #116, Add UT failures to CI log, *Fast-Tracked*
+2. [cFS #118](https://github.com/nasa/cFS/pull/118) Fix #92, LGTM exclude generated files *Fast-Tracked*
+3. [cFS-GroundSystem #117](https://github.com/nasa/cFS-GroundSystem/pull/117) Fix #99, Guide format fix *Fast-Tracked*
+4. [cFS-GroundSystem #119](https://github.com/nasa/cFS-GroundSystem/pull/119) Fix #118, Resolve LGTM warnings, *Fast-Tracked*
+5. [sample_app #82](https://github.com/nasa/sample_app/pull/82) Fix #81, Install unit test, *Fast-Tracked*
+6. [sample_lib #27](https://github.com/nasa/sample_lib/pull/27) Fix #26, Install unit test, *Fast-Tracked*
+7. [sch_lab #45](https://github.com/nasa/sch_lab/pull/45) Fix #44, Update table comments/instructions, *Fast-Tracked*
+8. [to_lab #51](https://github.com/nasa/to_lab/pull/51) Fix #50, Mark end of valid MsgId subscription, *Fast-Tracked*
 
 
 ## @jphickey 
 
-[cFE #786](https://github.com/nasa/cFE/pull/786) Fix #785, update vxworks 6.9 example toolchain, *Fast-Tracked*
+9. [cFE #786](https://github.com/nasa/cFE/pull/786) Fix #785, update vxworks 6.9 example toolchain, *Fast-Tracked*
 
-[cFE #779](https://github.com/nasa/cFE/pull/779) Fix #778, add cfe assert and example lib 
+10. [cFE #779](https://github.com/nasa/cFE/pull/779) Fix #778, add cfe assert and example lib 
 
 ## @CDKNIGHT
 
-[cFE #783](https://github.com/nasa/cFE/issues/783) ES - command to load a new application, commands to load/unload/reload libraries 
+11. [cFE #784](https://github.com/nasa/cFE/pull/784) fix #759 - deprecates GetLastSenderId()
+
+12. [cFE #783](https://github.com/nasa/cFE/issues/783) ES - command to load a new application, commands to load/unload/reload libraries 
 
 # Invite list
 
