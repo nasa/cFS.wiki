@@ -45,7 +45,9 @@ FINALLY merged!
 
 [cFE #779](https://github.com/nasa/cFE/pull/779) Fix #778, add cfe assert and example lib 
 
+## @CDKNIGHT
 
+[cFE #783](https://github.com/nasa/cFE/issues/783) ES - command to load a new application, commands to load/unload/reload libraries 
 
 # Invite list
 
