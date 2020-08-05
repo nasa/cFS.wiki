@@ -2,11 +2,12 @@
 
 1. [cFS PR #119](https://github.com/nasa/cFS/pull/119)
 2. [cFE PR #792](https://github.com/nasa/cFE/pull/792)
-3. [sample_app PR #86](https://github.com/nasa/sample_app/pull/86)
-4. [sample_lib PR #29](https://github.com/nasa/sample_lib/pull/29)
-5. [sch_lab PR #47](https://github.com/nasa/sch_lab/pull/47)
-6. [to_lab PR #52](https://github.com/nasa/to_lab/pull/52)
-7. [cFS-GroundSystem PR #120](https://github.com/nasa/cFS-GroundSystem/pull/120)
+3. [sample_app PR #86](https://github.com/nasa/sample_app/pull/85)
+4. [sample_lib PR #29](https://github.com/nasa/sample_lib/pull/28)
+5. [sch_lab PR #47](https://github.com/nasa/sch_lab/pull/48)
+6. [to_lab PR #52](https://github.com/nasa/to_lab/pull/53)
+7. [PSP PR #184](https://github.com/nasa/to_lab/pull/184)
+8. [cFS-GroundSystem PR #120](https://github.com/nasa/cFS-GroundSystem/pull/120)
 
 # Tickets for Discussion
 
