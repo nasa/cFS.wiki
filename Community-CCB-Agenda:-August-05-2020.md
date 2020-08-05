@@ -12,25 +12,31 @@
 
 ## @skliper
 
-1. [cFS PR #789](https://github.com/nasa/cFE/pull/789) Fix #787, #587, Update requirements - *FastTracked*
+1. [cFE PR #789](https://github.com/nasa/cFE/pull/789) Fix #787, #587, Update requirements - *FastTracked*
+
+> Approved
 
 2. [cFE #28](https://github.com/nasa/cFE/issues/28) API for querying libraries (like CFE ES QueryApp)
 
+> Implement OSAL-like ids so there's no aliasing. Especially when memsetting to zero. 
+
+3. [cFE #520](https://github.com/nasa/cFE/issues/520) assert() in main-line code *Revisiting*
+
+> Use asserts on anything that can cause a crash like null pointers. Having consistent handling is a good thing. This can be configurable; projects can then redefine the assert based on their risk posture.
+
+4. [cFE #663](https://github.com/nasa/cFE/issues/663) Mismatched Variable Types in Data Structures 
+
 ## @yammajamma
 
-3.[OSAL PR #549](https://github.com/nasa/osal/pull/549) Fix #373, Add OSAL network APIs missing functional tests and Fix #378 OS_TimedRead and OS_TimedWrite missing functional tests
+5.[OSAL PR #549](https://github.com/nasa/osal/pull/549) Fix #373, Add OSAL network APIs missing functional tests and Fix #378 OS_TimedRead and OS_TimedWrite missing functional tests
 
 ## @jphickey
 
-4. [OSAL PR #554](https://github.com/nasa/osal/pull/554) Fix #550, add function groups to ut assert
+6. [OSAL PR #554](https://github.com/nasa/osal/pull/554) Fix #550, add function groups to ut assert
 
-## @dknutsen 
 
-5. [cFE #663](https://github.com/nasa/cFE/issues/663) Mismatched Variable Types in Data Structures 
 
-## @CDKnight
 
-6. [cFE #520](https://github.com/nasa/cFE/issues/520) assert() in main-line code *Revisiting*
 
 # Invite list
 
