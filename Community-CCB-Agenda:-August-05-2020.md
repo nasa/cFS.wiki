@@ -6,7 +6,7 @@
 4. [sample_lib PR #29](https://github.com/nasa/sample_lib/pull/28)
 5. [sch_lab PR #47](https://github.com/nasa/sch_lab/pull/48)
 6. [to_lab PR #52](https://github.com/nasa/to_lab/pull/53)
-7. [PSP PR #184](https://github.com/nasa/to_lab/pull/184)
+7. [PSP PR #184](https://github.com/nasa/psp/pull/184)
 8. [cFS-GroundSystem PR #120](https://github.com/nasa/cFS-GroundSystem/pull/120)
 
 # Tickets for Discussion
