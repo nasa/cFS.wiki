@@ -23,16 +23,21 @@
 3. [cFE #520](https://github.com/nasa/cFE/issues/520) assert() in main-line code *Revisiting*
 
 > Use asserts on anything that can cause a crash like null pointers. Having consistent handling is a good thing. This can be configurable; projects can then redefine the assert based on their risk posture.
+> Need to be careful with "giving the wrong argument" to a cFE function. A wrong argument shouldn't crash cFE. See https://github.com/nasa/cFE/issues/520#issuecomment-669292170
 
 4. [cFE #663](https://github.com/nasa/cFE/issues/663) Mismatched Variable Types in Data Structures 
+> cFE should avoid directly touching memory addresses to be consistent across platforms. This is especially important for mixed 32 and 64 bit systems. 
 
 ## @yammajamma
 
-5.[OSAL PR #549](https://github.com/nasa/osal/pull/549) Fix #373, Add OSAL network APIs missing functional tests and Fix #378 OS_TimedRead and OS_TimedWrite missing functional tests
+5. [OSAL PR #549](https://github.com/nasa/osal/pull/549) Fix #373, Add OSAL network APIs missing functional tests and Fix #378 OS_TimedRead and OS_TimedWrite missing functional tests
+> Needs some cleanup but Approved
 
 ## @jphickey
 
 6. [OSAL PR #554](https://github.com/nasa/osal/pull/554) Fix #550, add function groups to ut assert
+
+> Approved
 
 
 
