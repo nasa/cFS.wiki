@@ -1,5 +1,7 @@
 # Announcements
 
+- cFS Bootes Release Candidate 1 [Tagged](https://github.com/nasa/cFS/releases)!
+ - Still need to finish creating Bootes branches for each submodule 
 
 ## Integration Candidate
 
