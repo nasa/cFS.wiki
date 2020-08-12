@@ -10,15 +10,22 @@
 
 ## @yammajamma
 [osal PR #489](https://github.com/nasa/osal/pull/489) Fix #379, Add FileSysAddFixedMap functional API test
+> Approved.
 
 ## @jphickey
 [osal #556](https://github.com/nasa/osal/issues/556) Deprecate OS_open and OS_creat
+> Approved, pending weigh-in from Alan C., with suggested approach (deprecate, expose OS_OpenCreate). Jonathan W. will also review.
 
 ## @skliper
 
 - [cFE PR #726](https://github.com/nasa/cFE/pull/726) Fix #711, Separate secondary header access functions - *Previously discussed in CCB-20200610*
+> Approved.
+- Header version/implementation selection logic update #796 (https://github.com/nasa/cFE/issues/796)
+> Discussed. Suggestion - possibly squash based on types of changes ... or can do after review. Will re-visit.
 - [cFE PR #799](https://github.com/nasa/cFE/pull/799) - Fix #798, Remove OS_Milli2Ticks document reference (deprecated)
+> Approved
 - [osal issue #104](https://github.com/nasa/osal/issues/104) - vxworks osapi.c OS_Milli2Ticks() problems
+> Return immediately an error and check for error cases internally
 
 # Invite list
 
@@ -26,20 +33,20 @@
 
 ## GSFC
 
-  - Jacob Hageman (cFS Framework Lead)
-  - Jonathan Wilmot (cFS Program Manager)
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager) [P]
   - Alan Cudmore (cFS Architect)
   - Gerardo Cruz-Ortiz (cFS Management)
   - Dan Knutsen (cFS Developer)  
-  - Jay Czarnecki (Software Process Imp
+  - Jay Czarnecki (Software Process Imp) [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation)
+  - Anhelina Yurkova (cFS Test Automation) [P]
   - Leor Bleier (cFS Developer)
-  - Olanrewaju Amoo
+  - Olanrewaju Amoo[P]
   - Jandlyn Bentley
-  - Yasir Khan  
-  - Eric Pollack
+  - Yasir Khan [P]
+  - Eric Pollack [P]
 
 ## JSC
 
@@ -47,7 +54,7 @@
   - Ron Maglothin (Lunar CATALYST Developer)
   - Allen Brown (AES Developer)
   - Thomas Brain (AES Integration)
-  - Tam Ngo AES Lead
+  - Tam Ngo AES Lead [P]
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Flemming
@@ -71,7 +78,7 @@
   - Lisa Vanderaar (Software lead)
 
 ## GRC
-  - Joe Hickey (cFS Developer)  
+  - Joe Hickey (cFS Developer) [P]  
 
 ## IV&V
 
