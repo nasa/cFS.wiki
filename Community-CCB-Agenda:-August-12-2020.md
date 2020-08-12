@@ -16,9 +16,9 @@
 
 ## @skliper
 
-[cFE PR #726](https://github.com/nasa/cFE/pull/726) Fix #711, Separate secondary header access functions - *Previously discussed in CCB-20200610*
-
-
+- [cFE PR #726](https://github.com/nasa/cFE/pull/726) Fix #711, Separate secondary header access functions - *Previously discussed in CCB-20200610*
+- [cFE PR #799](https://github.com/nasa/cFE/pull/799) - Fix #798, Remove OS_Milli2Ticks document reference (deprecated)
+- [osal issue #104](https://github.com/nasa/osal/issues/104) - vxworks osapi.c OS_Milli2Ticks() problems
 
 # Invite list
 
