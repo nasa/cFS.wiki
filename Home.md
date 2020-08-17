@@ -23,7 +23,7 @@ You can find all of the framework components below.
 * [TBL CRC ool](https://github.com/nasa/tblCRCTool)
 * [ELF to cFE TBL tool](https://github.com/nasa/elf2cfetbl)
 
-## Documentation
+### Documentation
 
 You can access our documentation at https://github.com/nasa/cFS/tree/gh-pages
 
@@ -36,3 +36,7 @@ The configuration control board (CCB) meets once a week to discuss pull requests
 We also keep an archive of previous agendas. 
 
 - [CCB Annotated Agenda Archive](/nasa/cFS/wiki/Community-CCB-Agenda-Archive)
+
+The CCB process is detailed at the link below
+
+- [The-cFS-CCB-Process](https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process)
