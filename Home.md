@@ -4,24 +4,24 @@ You can find all of the framework components below.
 
 ### The cFS Core
 
-[cFS Bundle](https://github.com/nasa/cFS)
-[core Flight Executive(cFE)]https://github.com/nasa/cFE
-[Operating System Abstraction Layer](https://github.com/nasa/osal)
-[Platform Support Package](https://github.com/nasa/PSP)
+* [cFS Bundle](https://github.com/nasa/cFS)    
+* [core Flight Executive(cFE)](https://github.com/nasa/cFE) 
+* [Operating System Abstraction Layer](https://github.com/nasa/osal) 
+* [Platform Support Package](https://github.com/nasa/PSP) 
 
 ### Sample Applications
 
-[ci Lab](https://github.com/nasa/ci_lab)
-[TO Lab](https://github.com/nasa/to_lab)
-[SCH Lab](https://github.com/nasa/sch_lab)
-[Sample Lib](https://github.com/nasa/sample_lib)
-[Sample App](https://github.com/nasa/sample_app)
+* [ci Lab](https://github.com/nasa/ci_lab) 
+* [TO Lab](https://github.com/nasa/to_lab) 
+* [SCH Lab](https://github.com/nasa/sch_lab) 
+* [Sample Lib](https://github.com/nasa/sample_lib) 
+* [Sample App](https://github.com/nasa/sample_app)  
 
 ### Tools
 
-[cFS Ground System](https://github.com/nasa/cFS-GroundSystem)
-[TBL CRC ool](https://github.com/nasa/tblCRCTool)
-[ELF to cFE TBL tool](https://github.com/nasa/elf2cfetbl)
+* [cFS Ground System](https://github.com/nasa/cFS-GroundSystem)
+* [TBL CRC ool](https://github.com/nasa/tblCRCTool)
+* [ELF to cFE TBL tool](https://github.com/nasa/elf2cfetbl)
 
 ## Documentation
 
