@@ -1,6 +1,6 @@
 # Welcome to the cFS wiki!
 
-You can find all of the framework components below. This wiki details how cFS is run and managed from a management perspective. For detailed technical information and documentation see the repositories below.
+This wiki details how cFS is run and managed from a management perspective. For detailed technical information and documentation see the repositories below.
 
 ### The cFS Core
 
