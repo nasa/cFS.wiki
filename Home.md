@@ -29,6 +29,10 @@ You can access our documentation at https://github.com/nasa/cFS/tree/gh-pages
 
 ## Configuration Control Board Meetings
 
-The CCB Meets once a week to discuss pull requests and issues as well as informally code review them.
+The configuration control board (CCB) meets once a week to discuss pull requests, issues, and other discussion topics of interest to stakeholders. The CCB publishes the weekly agenda at the page below
 
-[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-August-12-2020)
+- [Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-August-12-2020)
+
+We also keep an archive of previous agendas. 
+
+- [CCB Annotated Agenda Archive](/nasa/cFS/wiki/Community-CCB-Agenda-Archive)
