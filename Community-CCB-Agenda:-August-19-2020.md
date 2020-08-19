@@ -3,6 +3,10 @@
 - cFS Bootes ".x" branches for components created!
   - No ".x" branch at the bundle level. We need to discuss version numbers to go along with the codenames.
 - Welcome to our new team member working on cFS' security challenges: @ArielSAdamsNASA
+- Shout out to @yammajamma who will be helping us with CCB management. 
+  - We should have a cadre of people who can help us with this so let @astrogeco know if you're interested in learning about the process
+- Added details on the "CCB Process" to the [Wiki's home page](https://github.com/nasa/cFS/wiki)
+
 
 ## Integration Candidate
 
