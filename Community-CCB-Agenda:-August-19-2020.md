@@ -6,7 +6,7 @@
 - Shout out to @yammajamma who will be helping us with CCB management. 
   - We should have a cadre of people who can help us with this so let @astrogeco know if you're interested in learning about the process
 - Added details on the "CCB Process" and repository information to the [Wiki's home page](https://github.com/nasa/cFS/wiki)
-  - Created a new page with a detailed explanation of the CCB Process <https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process>
+  - Created a new page with a detailed explanation of the [CCB Process](https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process)
 
 
 ## Integration Candidate
