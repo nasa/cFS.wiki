@@ -1,0 +1,111 @@
+# Announcements
+
+- cFS Bootes ".x" branches for components created!
+  - No ".x" branch at the bundle level. We need to discuss version numbers to go along with the codenames.
+- Welcome to our new team member working on cFS' security challenges: @ArielSAdamsNASA
+
+## Integration Candidate
+
+IC 2020-08-12:
+- cFS Bundle <https://github.com/nasa/cFS/pull/127>
+  - cFE <https://github.com/nasa/cfe/pull/816>
+  - OSAL <https://github.com/nasa/osal/pull/563>
+
+# Tickets for Discussion
+
+## @CDKnight
+
+1. [sch_lab PR #50](https://github.com/nasa/sch_lab/pull/50) Fix #49, reorg schedule table to conform with std
+
+## @jphickey
+
+2. [osal PR #566](https://github.com/nasa/osal/pull/566) Fix #565, propagate return code from `OS_TaskRegister_Impl()`
+
+3. [osal PR #567](https://github.com/nasa/osal/pull/567) Fix #564, consolidate delete finalization code
+
+4. [osal PR #558](https://github.com/nasa/osal/pull/558) Fix #557, remove OS_ObjectIdMap/Unmap prototype and stub
+
+5. [osal #559](https://github.com/nasa/osal/issues/559) UT_SetForceFail is a misnomer (from @agibson)
+
+6. [osal PR #562](https://github.com/nasa/osal/pull/562) Fix #561, remove all deprecated code
+
+7. [cFE PR #776](https://github.com/nasa/cFE/pull/776) Fix #265, implement cmake name based targets
+
+8. [cFE PR #817](https://github.com/nasa/cFE/pull/817) Fix #815, remove all deprecated code
+
+9. [to_lab PR #55](https://github.com/nasa/to_lab/pull/55) Fix #54, remove reference to CFE_ES_SHELL_TLM
+
+
+## @skliper
+
+10. [cFE PR #801](https://github.com/nasa/cFE/pull/801) Fix #795, Remove legacy time header format support
+
+11. [cFE PR #726](https://github.com/nasa/cFE/pull/726) Fix #711, Separate secondary header access functions [*Revisiting to close out comment*](https://github.com/nasa/cFE/pull/726#issuecomment-676246219)
+
+12. [cFE PR #819](https://github.com/nasa/cFE/pull/819) Fix #794, Add msg stubs and update SB UT
+
+
+# Invite list
+
+>  [P] = Present today
+
+## GSFC
+
+  - Jacob Hageman (cFS Framework Lead)
+  - Jonathan Wilmot (cFS Program Manager)
+  - Alan Cudmore (cFS Architect)
+  - Gerardo Cruz-Ortiz (cFS Management)
+  - Dan Knutsen (cFS Developer)  
+  - Jay Czarnecki (Software Process Imp
+  - Beth Timmons (GSFC Apps)
+  - Dwaine Molock (Project Developer)
+  - Anhelina Yurkova (cFS Test Automation)
+  - Leor Bleier (cFS Developer)
+  - Olanrewaju Amoo
+  - Jandlyn Bentley
+  - Yasir Khan  
+  - Eric Pollack
+
+## JSC
+
+  - Steve Duran (PSP, OSAL Developer)
+  - Ron Maglothin (Lunar CATALYST Developer)
+  - Allen Brown (AES Developer)
+  - Thomas Brain (AES Integration)
+  - Tam Ngo AES Lead
+  - Carrejo, Daniel Systems
+  - Schlesinger, Adam Avionics and Software
+  - Thad Flemming
+
+## ARC
+
+  - Chris Knight (SBN Developer & Research)
+  - Joseph (Pat) Castle
+  - Michael Scott
+  - Craig Pires
+
+## LaRC
+
+  - Chris Thames (Lead/FSW Management)
+  - Noah Ryan (Software Developer)
+
+## MSFC
+
+  - Deanna Whitehead
+  - Stefanie Justice
+  - Lisa Vanderaar (Software lead)
+
+## GRC
+  - Joe Hickey (cFS Developer)  
+
+## IV&V
+
+  - Matt Grubb (SmallSat baseline, build testing)
+
+## JHU/APL
+
+  - Chris Monaco
+
+## Guests
+
+  - Dave McComas (GSFC)
