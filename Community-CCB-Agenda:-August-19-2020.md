@@ -22,20 +22,25 @@ IC 2020-08-12:
 ## @CDKnight
 
 1. [sch_lab PR #50](https://github.com/nasa/sch_lab/pull/50) Fix #49, reorg schedule table to conform with std
+> Approved
 
 ## @jphickey
 
 2. [osal PR #566](https://github.com/nasa/osal/pull/566) Fix #565, propagate return code from `OS_TaskRegister_Impl()`
+> Approved
 
 3. [osal PR #567](https://github.com/nasa/osal/pull/567) Fix #564, consolidate delete finalization code
+> Approved
 
 4. [osal PR #558](https://github.com/nasa/osal/pull/558) Fix #557, remove OS_ObjectIdMap/Unmap prototype and stub
 
 5. [osal #559](https://github.com/nasa/osal/issues/559) UT_SetForceFail is a misnomer (from @agibson)
 
 6. [osal PR #562](https://github.com/nasa/osal/pull/562) Fix #561, remove all deprecated code
+> Discussed the goal of having the 7.0 release be the release that is "clean" of deprecated code. Will continue to discuss the approach and timeline (e.g., a 6.9 release)
 
 8. [osal PR #568](https://github.com/nasa/osal/pull/568) Fix #555, provide typedef for OSAL ID
+> Just pushed before the meeting.
 
 9. [cFE PR #776](https://github.com/nasa/cFE/pull/776) Fix #265, implement cmake name based targets
 
@@ -60,20 +65,23 @@ IC 2020-08-12:
 
 ## NASA-GSFC
 
-  - Jacob Hageman (cFS Framework Lead)
-  - Jonathan Wilmot (cFS Program Manager)
-  - Alan Cudmore (cFS Architect)
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer)  
-  - Jay Czarnecki (Software Process Imp
-  - Beth Timmons (GSFC Apps)
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager) [P]
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer) [P]  
+  - Jay Czarnecki (Software Process Imp [P]
+  - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation)
+  - Anhelina Yurkova (cFS Test Automation) [P]
   - Leor Bleier (cFS Developer)
-  - Olanrewaju Amoo
+  - Olanrewaju Amoo [P]
   - Jandlyn Bentley
-  - Yasir Khan  
-  - Eric Pollack
+  - Yasir Khan [P]  
+  - Eric Pollack [P]
+  - Ariel Adams [P]
+  - Steven Seeger [P]
+  - Rhonda Whitelocke (Code 372) [P]
 
 ## NASA-JSC
 
@@ -84,11 +92,11 @@ IC 2020-08-12:
   - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Flemming
+  - Thad Flemming [P]
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher
+  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -105,11 +113,11 @@ IC 2020-08-12:
   - Lisa Vanderaar, Software lead
 
 ## GRC
-  - Joe Hickey(@jphickey), cFS Developer
+  - Joe Hickey(@jphickey), cFS Developer [P]
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing
+  - Matt Grub, SmallSat baseline and build testing [P]
 
 ## JHU-APL
 
