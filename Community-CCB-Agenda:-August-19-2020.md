@@ -5,7 +5,8 @@
 - Welcome to our new team member working on cFS' security challenges: @ArielSAdamsNASA
 - Shout out to @yammajamma who will be helping us with CCB management. 
   - We should have a cadre of people who can help us with this so let @astrogeco know if you're interested in learning about the process
-- Added details on the "CCB Process" to the [Wiki's home page](https://github.com/nasa/cFS/wiki)
+- Added details on the "CCB Process" and repository information to the [Wiki's home page](https://github.com/nasa/cFS/wiki)
+  - Created a new page with a detailed explanation of the CCB Process <https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process>
 
 
 ## Integration Candidate
@@ -53,7 +54,7 @@ IC 2020-08-12:
 
 >  [P] = Present today
 
-## GSFC
+## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead)
   - Jonathan Wilmot (cFS Program Manager)
@@ -70,46 +71,46 @@ IC 2020-08-12:
   - Yasir Khan  
   - Eric Pollack
 
-## JSC
+## NASA-JSC
 
-  - Steve Duran (PSP, OSAL Developer)
-  - Ron Maglothin (Lunar CATALYST Developer)
-  - Allen Brown (AES Developer)
-  - Thomas Brain (AES Integration)
-  - Tam Ngo AES Lead
+  - Steve Duran, PSP and OSAL Developer
+  - Ron Maglothin, Lunar CATALYST Developer
+  - Allen Brown, AES Developer
+  - Thomas Brain, AES Integration
+  - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Flemming
 
-## ARC
+## NASA-ARC
 
-  - Chris Knight (SBN Developer & Research)
+  - Chris Knight(@CDKnight), SBN Developer & Researcher
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
 
 ## LaRC
 
-  - Chris Thames (Lead/FSW Management)
-  - Noah Ryan (Software Developer)
+  - Chris Thames, Lead/FSW Management
+  - Noah Ryan, Software Developer
 
 ## MSFC
 
   - Deanna Whitehead
   - Stefanie Justice
-  - Lisa Vanderaar (Software lead)
+  - Lisa Vanderaar, Software lead
 
 ## GRC
-  - Joe Hickey (cFS Developer)  
+  - Joe Hickey(@jphickey), cFS Developer
 
 ## IV&V
 
-  - Matt Grubb (SmallSat baseline, build testing)
+  - Matt Grub, SmallSat baseline and build testing
 
-## JHU/APL
+## JHU-APL
 
   - Chris Monaco
 
 ## Guests
 
-  - Dave McComas (GSFC)
+  - Dave McComas, NASA-GSFC Emeritus
