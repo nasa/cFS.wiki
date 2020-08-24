@@ -19,6 +19,22 @@ An issue marked as "CCB-READY" usually requires design-focused discussions with 
 
 ## What happens to issues and pull requests after CCB Review?
 
+Once a pull request has been discussed at the CCB it can be either approved, marked for changes, or assigned for discussion. 
+
+### Approved Pull requests 
+
+Pull request that are approved at a CCB are included in the next integration candidate cycle. The cFS bundle and each of its components has an `integration-candidate` branch that serves as a testing ground where things get merged before putting them on the `main` branch. The pull request flow happens on a weekly cadence as indicated in the diagram below.
+
+![cFS Pull Request Flow]()
+
+### Pull requests marked with changes or for discussion
+
+Sometimes the CCB determines that a submitted pull request is not ready or warrants more discussion. In these cases the pull request can be 
+- marked with specific changes for the author to implement,  
+- closed and reopened with a new or different approach,
+- split up into multiple pull requests to accelerate implementation of approved components, 
+- tagged for review by specific subject matter experts, often the architects, or
+- tagged with a  "splinter" label indicating that an in-depth, synchronous discussion needs to happen
 
 ## Preparing for the CCB as a cFS Maintainer
 
