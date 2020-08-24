@@ -1,7 +1,7 @@
-The cFS Configuration Control Board (CCB) reviews proposed design changes on a weekly cadence. This is done by evaluating open issues and pull 
-request that are marked with "CCB" prefixed labels. 
+The cFS Configuration Control Board (CCB) reviews proposed design changes on a weekly cadence. This is done by evaluating open issues and pull
+request that are marked with "CCB" prefixed labels.
 
-Specifically, we ask that pull request (PR) and issue authors mark their submissions with the labels "CCB-READY" or "CCB-FASTTRACK" when they are ready to discuss the item. 
+Specifically, we ask that pull request (PR) and issue authors mark their submissions with the labels "CCB-READY" or "CCB-FASTTRACK" when they are ready to discuss the item.
 
 ## Reviewing Pull Requests
 
@@ -19,35 +19,35 @@ An issue marked as "CCB-READY" usually requires design-focused discussions with 
 
 ## What happens to issues and pull requests after CCB Review?
 
-Once a pull request has been discussed at the CCB it can be either approved, marked for changes, or assigned for discussion. 
+Once a pull request has been discussed at the CCB it can be either approved, marked for changes, or assigned for discussion.
 
-### Approved Pull requests 
+### Approved Pull requests
 
 Pull request that are approved at a CCB are included in the next integration candidate cycle. The cFS bundle and each of its components has an `integration-candidate` branch that serves as a testing ground where things get merged before putting them on the `main` branch. The pull request flow happens on a weekly cadence as indicated in the diagram below.
 
-![cFS Pull Request Flow]()
+![cFS Pull Request Flow](/nasa/cFS/wiki/cFSPullRequestFlow.png)
 
 ### Pull requests marked with changes or for discussion
 
-Sometimes the CCB determines that a submitted pull request is not ready or warrants more discussion. In these cases the pull request can be 
+Sometimes the CCB determines that a submitted pull request is not ready or warrants more discussion. In these cases the pull request can be
 - marked with specific changes for the author to implement,  
 - closed and reopened with a new or different approach,
-- split up into multiple pull requests to accelerate implementation of approved components, 
+- split up into multiple pull requests to accelerate implementation of approved components,
 - tagged for review by specific subject matter experts, often the architects, or
 - tagged with a  "splinter" label indicating that an in-depth, synchronous discussion needs to happen
 
 ## Preparing for the CCB as a cFS Maintainer
 
-cFS maintainers use the [cFS framework Kanban Board](https://github.com/orgs/nasa/projects/4) (internal-only) to place issues and pull requests from across the cFS framework's repositories into the appropriate status column. 
+cFS maintainers use the [cFS framework Kanban Board](https://github.com/orgs/nasa/projects/4) (internal-only) to place issues and pull requests from across the cFS framework's repositories into the appropriate status column.
 
-### Adding issues and pull requests to the upcoming CCB's agenda. 
+### Adding issues and pull requests to the upcoming CCB's agenda.
 
-We use the "Ready for CCB" column of the cfs-framework GitHub project as a queue for the next set of issues and pull requests to discuss. Adding new items to the CCB queue often requires searching for new pull requests and issues and adding them to the "cfs-framework" GitHub project. 
+We use the "Ready for CCB" column of the cfs-framework GitHub project as a queue for the next set of issues and pull requests to discuss. Adding new items to the CCB queue often requires searching for new pull requests and issues and adding them to the "cfs-framework" GitHub project.
 
 #### Useful search keys
 
 The following GitHub search keys are useful for finding new pull requests and issues for discussion at the CCB:  
-`label:CCB_READY``label:CCB_FASTRACK` `is:new` `is:pr`  `is:open` 
+`label:CCB_READY``label:CCB_FASTRACK` `is:new` `is:pr`  `is:open`
 
 #### Preparing the Agenda and adding a new entry to the Wiki
 
@@ -65,4 +65,3 @@ The other columns in the Kanban board represent an issue's life cycle:
 `Discussed in CCB` - Issues and pull requests that have just been discussed in the CCB
 `Integration Candidate` - Pull Requests that are ready to be merged into the integration candidate
 `Done` - Closed Issues or Pull Requests
-
