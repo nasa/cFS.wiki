@@ -25,7 +25,7 @@ Once a pull request has been discussed at the CCB it can be either approved, mar
 
 Pull request that are approved at a CCB are included in the next integration candidate cycle. The cFS bundle and each of its components has an `integration-candidate` branch that serves as a testing ground where things get merged before putting them on the `main` branch. The pull request flow happens on a weekly cadence as indicated in the diagram below.
 
-![cFS Pull Request Flow](/nasa/cFS/wiki/cFSPullRequestFlow.png)
+![cFS Pull Request Flow](/nasa/cFS/wiki/cFS-pull-request-flow.svg)
 
 ### Pull requests marked with changes or for discussion
 
