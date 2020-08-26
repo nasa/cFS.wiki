@@ -23,20 +23,28 @@ IC 2020-08-19:
 ## @skliper
 
 1. [cFE PR #834](https://github.com/nasa/cFE/pull/834) Fix #818, Return message address from CFE_SB_SendMsg stub
+> Approved
 
 2. [cFE PR #799](https://github.com/nasa/cFE/pull/799) Fix #798, Remove OS_Milli2Ticks document reference (deprecated)
+> This had been Approved at 8/12/20 CCB
 
 3. [cFE PR #842](https://github.com/nasa/cFE/pull/842) Fix #836, Replace CFE_MISSION_SPACECRAFT_ID with CFE_PSP_GetSpacecraftId()
+> Approved
 
 4. [osal PR #579](https://github.com/nasa/osal/pull/579) Fix #537, Fail tests on startup and tear down failures
+> Approved
 
 5. [OSAL #104](https://github.com/nasa/osal/issues/104) vxworks osapi.c OS_Milli2Ticks() problems
+> Had been addressed at 8/12/20 CCB.
 
 6. [sample_app PR #90](https://github.com/nasa/sample_app/pull/90) Fix #89, Remove CFE_SB_InitMsg use in coverage test
+> Approved
 
 7. [PSP #189](https://github.com/nasa/PSP/pull/189) Fix #165, Add CFE_PSP_GetProcessorName *FastTracked*
+> Approved
 
 8. [elf2cfetbl PR #55](https://github.com/nasa/elf2cfetbl/pull/55) Fix #54, Restrict destination file permissions *FastTracked*
+> Approved
 
 ### FastTracked
 
@@ -75,13 +83,13 @@ IC 2020-08-19:
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager) [P]
+  - Jonathan Wilmot (cFS Program Manager)
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer) [P]  
+  - Dan Knutsen (cFS Developer) 
   - Jay Czarnecki (Software Process Imp [P]
-  - Beth Timmons (GSFC Apps) [P]
-  - Dwaine Molock (Project Developer)
+  - Beth Timmons (GSFC Apps)
+  - Dwaine Molock (Project Developer) [P]
   - Anhelina Yurkova (cFS Test Automation) [P]
   - Leor Bleier (cFS Developer)
   - Olanrewaju Amoo [P]
@@ -101,14 +109,14 @@ IC 2020-08-19:
   - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Flemming [P]
+  - Thad Flemming
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
+  - Chris Knight(@CDKnight), SBN Developer & Researcher
   - Joseph (Pat) Castle
   - Michael Scott
-  - Craig Pires
+  - Craig Pires [P]
 
 ## LaRC
 
