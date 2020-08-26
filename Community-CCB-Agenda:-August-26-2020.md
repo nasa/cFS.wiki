@@ -6,7 +6,6 @@
 
 - Started the Subject Matter experts [list](https://github.com/nasa/cFS/wiki/cFS-Subject-Matter-Experts)!
 
-
 ## Integration Candidate
 
 Thanks to @yamajamma for helping to set these up!
@@ -46,7 +45,9 @@ IC 2020-08-19:
 8. [elf2cfetbl PR #55](https://github.com/nasa/elf2cfetbl/pull/55) Fix #54, Restrict destination file permissions *FastTracked*
 > Approved
 
+
 ### FastTracked
+> summarized these
 
 [cFE PR #832](https://github.com/nasa/cFE/pull/832) Fix #831, Resolve int size mismatch in loop comparison
 
@@ -70,10 +71,8 @@ IC 2020-08-19:
 
 [elf2cfetbl PR #61](https://github.com/nasa/elf2cfetbl/pull/61) Fix #60, Deconflict global and local parameters
 
-
-
-
-
+> Additional: Marked this pull request as Ready for Review (was approved at last CCB):
+> https://github.com/nasa/osal/pull/568
 
 
 # Invite list
@@ -83,10 +82,10 @@ IC 2020-08-19:
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager)
+  - Jonathan Wilmot (cFS Program Manager) [P]
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer) 
+  - Dan Knutsen (cFS Developer) [P]
   - Jay Czarnecki (Software Process Imp [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer) [P]
