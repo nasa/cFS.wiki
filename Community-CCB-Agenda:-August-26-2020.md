@@ -4,6 +4,8 @@
   - Should we move this into the repository instead of the wiki?
   - Let us know if you're interested in learning how to be a maintainer. The more maintainers we have the faster we can go from pull requests to `main`.
 
+- Started the Subject Matter experts [list](https://github.com/nasa/cFS/wiki/cFS-Subject-Matter-Experts)!
+
 
 ## Integration Candidate
 
