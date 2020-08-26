@@ -1,6 +1,6 @@
 # Announcements
 
-- Checkout the new CCB Process guide at [CCB Process](https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process) and give us your thoughts and advice.
+- Checkout the new [CCB Process Guide](https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process) and give us your thoughts and advice.
   - Should we move this into the repository instead of the wiki?
   - Let us know if you're interested in learning how to be a maintainer. The more maintainers we have the faster we can go from pull requests to `main`.
 
