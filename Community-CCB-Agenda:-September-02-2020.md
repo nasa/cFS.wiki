@@ -26,29 +26,29 @@ IC 2020-08-26:
 
 ## @CDKnight
 
-1. [cFS Bundle #95](https://github.com/nasa/cFS/issues/95) CI - build multiple targets
+1. [cFS Bundle #95](https://github.com/nasa/cFS/issues/95), CI - build multiple targets
 
-2. [cFS-GroundSystem PR #129](https://github.com/nasa/cFS-GroundSystem/pull/129) Fix #128, strncpy should result in null term
+2. [cFS-GroundSystem PR #129](https://github.com/nasa/cFS-GroundSystem/pull/129), Fix #128, strncpy should result in null term
 
 
 ## @jphickey
 
-3. [cFE PR #857](https://github.com/nasa/cFE/pull/857#pullrequestreview-480862868) Fix #823, avoid infinite loop in CDS registry find
+3. [cFE PR #857](https://github.com/nasa/cFE/pull/857#pullrequestreview-480862868), Fix #823, avoid infinite loop in CDS registry find
 
 
 ## @skliper
 
-4. [cFE PR #45](https://github.com/nasa/cFE/issues/45) CFE_TIME_GetTime() should not return a structure
+4. [cFE PR #45](https://github.com/nasa/cFE/issues/45), CFE_TIME_GetTime() should not return a structure
 
-5. [cFE PR #852](https://github.com/nasa/cFE/pull/852) Fix #851, Pass aligned message into CFE_MSG_ComputeCheckSum
+5. [cFE PR #852](https://github.com/nasa/cFE/pull/852), Fix #851, Pass aligned message into CFE_MSG_ComputeCheckSum
 
-6. [cFS-GroundSystem PR #130](https://github.com/nasa/cFS-GroundSystem/pull/130) Fix #93, Refactor and resolve cast align warning
+6. [cFS-GroundSystem PR #130](https://github.com/nasa/cFS-GroundSystem/pull/130), Fix #93, Refactor and resolve cast align warning
 
-7. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132)  Fix #131 - updated CHeaderParser.py to address specific issues
+7. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132),  Fix #131 - updated CHeaderParser.py to address specific issues
 
 ### FastTracked
 
-[osal PR #583](https://github.com/nasa/osal/pull/583) Fix #581, Use OS_MAX_TIMEBASES for max timer create unit test
+[osal PR #583](https://github.com/nasa/osal/pull/583), Fix #581, Use OS_MAX_TIMEBASES for max timer create unit test
 
 
 # Invite list
