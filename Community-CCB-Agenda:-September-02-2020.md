@@ -8,6 +8,8 @@
 
 - Need a python person to add to the [Subject Matter Expert list](https://github.com/nasa/cFS/wiki/cFS-Subject-Matter-Experts).
 
+- Caelum issue status: OSAL - 7 open issues, 3 code, cFE - 43 open issues, 10 code
+
 
 ## Integration Candidate
 
