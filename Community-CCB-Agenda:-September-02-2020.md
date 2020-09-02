@@ -42,7 +42,7 @@ IC 2020-08-26:
 
 ## @skliper
 
-4. [cFE PR #45](https://github.com/nasa/cFE/issues/45), CFE_TIME_GetTime() should not return a structure
+4. [cFE #45](https://github.com/nasa/cFE/issues/45), CFE_TIME_GetTime() should not return a structure
 > Approved
 
 5. [cFE PR #852](https://github.com/nasa/cFE/pull/852), Fix #851, Pass aligned message into CFE_MSG_ComputeCheckSum
