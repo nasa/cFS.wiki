@@ -1,5 +1,8 @@
 # Announcements
 
+- Trying to socialize using the codename instead of the cFE number when talking about the framework. 
+- Splinter later today about deprecation strategy for Caelum
+
 ## Integration Candidate
 
 IC 2020-09-02:
