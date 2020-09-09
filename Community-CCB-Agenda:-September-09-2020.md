@@ -10,38 +10,37 @@ IC 2020-09-02:
 
 # Tickets for Discussion
 
-## @skliper
-1. [cfe #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
-
 ## @CDKnight
 
-2. [cfe #865](https://github.com/nasa/cFE/pull/865), Fix #862 - unsub of a message ID that is already unsubbed.
+1. [cfe #865](https://github.com/nasa/cFE/pull/865), Fix #862 - unsub of a message ID that is already unsubbed.
 
 ## @jphickey
 
-3. [osal #594](https://github.com/nasa/osal/pull/594), The C library type is signed, and this makes the result check work as intended.
+2. [osal #594](https://github.com/nasa/osal/pull/594), The C library type is signed, and this makes the result check work as intended.
 
-4. [osal #595](https://github.com/nasa/osal/pull/595), Fix #589, promote OS_ObjectIdToArrayIndex to public API #595.
+3. [osal #595](https://github.com/nasa/osal/pull/595), Fix #589, promote OS_ObjectIdToArrayIndex to public API #595.
 
-5. [cfe #868](https://github.com/nasa/cFE/pull/868), Fix #858, use osal id typedef.
+4. [cfe #868](https://github.com/nasa/cFE/pull/868), Fix #858, use osal id typedef.
 
-6. [cfe #871](https://github.com/nasa/cFE/pull/871), Fix #870, generic counter table management.
+5. [cfe #871](https://github.com/nasa/cFE/pull/871), Fix #870, generic counter table management.
 
 
 ## @lbleier-GSFC
 
-7. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132), Fix #131, updated CHeaderParser.py to address specific issues.
+6. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132), Fix #131, updated CHeaderParser.py to address specific issues.
 
 ## @klystron78 
 
-8. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
+7. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
-9. [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
+8. [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
 
 
 ### FastTracked
 
 [cfe PR #864](https://github.com/nasa/cFE/pull/864), Fix #863, Add debug message from SendEvents
+
+[cfe #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
 
 
 # Invite list
