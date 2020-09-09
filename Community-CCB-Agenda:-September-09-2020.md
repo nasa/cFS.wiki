@@ -40,7 +40,7 @@ IC 2020-09-02:
 
 [cfe PR #864](https://github.com/nasa/cFE/pull/864), Fix #863, Add debug message from SendEvents
 
-[cfe #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
+[cfe PR #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
 
 
 # Invite list
