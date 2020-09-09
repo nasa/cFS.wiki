@@ -12,11 +12,23 @@ IC 2020-09-02:
 
 ## @CDKnight
 
-1. [cfe #865](https://github.com/nasa/cFE/pull/865), fix #862 - unsub of a message ID that is already unsubbed
+1. [cfe #865](https://github.com/nasa/cFE/pull/865), Fix #862 - unsub of a message ID that is already unsubbed.
 
 ## @jphickey
 
 2. [osal #594](https://github.com/nasa/osal/pull/594), The C library type is signed, and this makes the result check work as intended.
+
+3. [osal #595](https://github.com/nasa/osal/pull/595), Fix #589, promote OS_ObjectIdToArrayIndex to public API #595.
+
+4. [cfe #868](https://github.com/nasa/cFE/pull/868), Fix #858, use osal id typedef.
+
+## @lbleier-GSFC
+
+5. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132), Fix #131, updated CHeaderParser.py to address specific issues.
+
+## @klystron78 
+
+6. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
 
 ### FastTracked
