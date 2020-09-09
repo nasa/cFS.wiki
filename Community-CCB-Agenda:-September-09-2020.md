@@ -28,22 +28,22 @@ IC 2020-09-02:
 5. [cfe #871](https://github.com/nasa/cFE/pull/871), Fix #870, generic counter table management.
 
 
-## @lbleier-GSFC
+## @skliper
 
-6. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132), Fix #131, updated CHeaderParser.py to address specific issues.
+6. [cFS-GroundSystem #132](https://github.com/nasa/cFS-GroundSystem/pull/132), Fix #131, updated CHeaderParser.py to address specific issues. *submitted by @lbleier-GSFC*
+
+###  FastTracked
+
+[cfe PR #864](https://github.com/nasa/cFE/pull/864), Fix #863, Add debug message from SendEvents
+
+[cfe PR #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
+
 
 ## @klystron78 
 
 7. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
 8. [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
-
-
-### FastTracked
-
-[cfe PR #864](https://github.com/nasa/cFE/pull/864), Fix #863, Add debug message from SendEvents
-
-[cfe PR #872](https://github.com/nasa/cFE/pull/872), Fix #846, Deconflict CFE_ES_LIB_ALREADY_LOADED and CFE_ES_ERR_SYS_LOG_TRUNCATED.
 
 
 # Invite list
