@@ -1,6 +1,6 @@
-[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-September-02-2020)
+[Latest CCB Agenda](/nasa/cFS/wiki/Community-CCB-Agenda:-September-09-2020)
 
-[Previous CCB Meeting Notes](/nasa/cFS/wiki/Community-CCB-Agenda:-August-26-2020)
+[Previous CCB Meeting Notes](/nasa/cFS/wiki/Community-CCB-Agenda:-September-02-2020)
 
 ***
 
