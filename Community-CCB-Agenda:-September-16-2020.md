@@ -22,6 +22,12 @@ IC 2020-09-09:
 
 4. [cfe #887](https://github.com/nasa/cFE/issues/887), Fix #886, library table id management.
 
+## @astrogeco
+
+5. [cfe #853](https://github.com/nasa/cFE/issues/853), Fix #830, Set Revision to 99 for development build.
+
+6. [osal #585](https://github.com/nasa/osal/issues/585), Fix #584, Set Revision to 99 for development builds.
+
 ## @klystron78 
 
  [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
