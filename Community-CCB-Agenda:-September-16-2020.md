@@ -43,9 +43,6 @@ IC 2020-09-09:
 
 7. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
-8. [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
-
-
 ###  FastTracked
 
 [cfe PR #883](https://github.com/nasa/cFE/pull/883), Fix #882, Returned processor ID to default to unbreak toolchain.
