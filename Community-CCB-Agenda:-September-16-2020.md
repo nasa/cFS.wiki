@@ -21,14 +21,6 @@ IC 2020-09-09:
 
 # Tickets for Discussion
 
-## @skliper
-
-1. [cfe #877](https://github.com/nasa/cFE/issues/877), CFE_MISSION_REV defined in 2 locations. 
-
-2. [cfe #880](https://github.com/nasa/cFE/issues/880), Fix #796, Remove dependency on CCSDS version define.
-
-3. [cfe #885](https://github.com/nasa/cFE/issues/885), Fix #827, Remove old name and id defines.
-
 ## @jphickey
 
 4. [cfe #887](https://github.com/nasa/cFE/issues/887), Fix #886, library table id management.
