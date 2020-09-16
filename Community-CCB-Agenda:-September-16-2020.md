@@ -23,21 +23,21 @@ IC 2020-09-09:
 
 ## @jphickey
 
-4. [cfe #887](https://github.com/nasa/cFE/issues/887), Fix #886, library table id management.
+1. [cfe #887](https://github.com/nasa/cFE/issues/887), Fix #886, library table id management.
 
 ## @astrogeco
 
-5. [cfe #853](https://github.com/nasa/cFE/issues/853), Fix #830, Set Revision to 99 for development build.
+2. [cfe #853](https://github.com/nasa/cFE/issues/853), Fix #830, Set Revision to 99 for development build.
 
-6. [osal #585](https://github.com/nasa/osal/issues/585), Fix #584, Set Revision to 99 for development builds.
+3. [osal #585](https://github.com/nasa/osal/issues/585), Fix #584, Set Revision to 99 for development builds.
 
 ## @CDKnightNASA
 
-7. [cfe #889](https://github.com/nasa/cFE/pull/889), typedef for status return values.
+4. [cfe #889](https://github.com/nasa/cFE/pull/889), typedef for status return values.
 
 ## @klystron78 
 
-8. [osal #599](https://github.com/nasa/osal/pull/599), added vxworks7 support .
+5. [osal #599](https://github.com/nasa/osal/pull/599), added vxworks7 support .
 
 ###  FastTracked
 
