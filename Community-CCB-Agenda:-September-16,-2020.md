@@ -30,9 +30,9 @@ IC 2020-09-09:
 
 ## @klystron78 
 
- [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
+7. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
- [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
+8. [osal #591](https://github.com/nasa/osal/pull/592), Vxworks7.
 
 
 ###  FastTracked
