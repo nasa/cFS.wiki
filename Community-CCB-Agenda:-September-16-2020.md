@@ -1,5 +1,16 @@
 # Announcements
 
+Mostly process stuff: 
+- Labeling Issues instead of Pull Requests (except for CCB markings)? 
+- "enhancement" label: should this only refer to things that change the "public" API? For example, backwards-compatible changes?
+  - Maybe we can have a new-API label or "API-enhancement" or something along those lines? 
+- New labels! 
+  - breaking
+  - cFE-ES, cFE-EVS, etc. (haven't finished making them yet)
+- "CCB-READY", draft pull requests, GitHub reviews etc. 
+  - What's working?
+  - What's could be better?
+
 ## Integration Candidate
 
 IC 2020-09-09:
