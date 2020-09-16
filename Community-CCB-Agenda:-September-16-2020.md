@@ -45,7 +45,7 @@ IC 2020-09-09:
 
 ## @klystron78 
 
-8. [osal #193](https://github.com/nasa/osal/pull/599), added vxworks7 support .
+8. [osal #599](https://github.com/nasa/osal/pull/599), added vxworks7 support .
 
 ###  FastTracked
 
