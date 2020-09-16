@@ -2,8 +2,8 @@ Always reset the integration-candidate before starting a new cycle:
 
 1. Checkout main branch
 2. Pull on the main branch to confirm that your local `main` matches the remote
-3. git branch -D `integration-candidate` Delete your local integration-candidate. BE CAREFUL
-4. git checkout integration-candidate. This should be in line with `main`
+3. `git branch -D integration-candidate` Delete your local integration-candidate. BE CAREFUL
+4. `git checkout integration-candidate`. This should be in line with `main`
 5. git log and inspect that main, integration-candidate, AND remote/main are all in line
 6. git branch -u origin/integration-candidate 
 7. git status to check that integration-candidates are connected and possibly have diverged. 
