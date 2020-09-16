@@ -39,9 +39,13 @@ IC 2020-09-09:
 
 6. [osal #585](https://github.com/nasa/osal/issues/585), Fix #584, Set Revision to 99 for development builds.
 
+## @CDKnightNASA
+
+7. [cfe #888](https://github.com/nasa/cFE/issues/888), typedef for status return values.
+
 ## @klystron78 
 
-7. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
+8. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
 
 ###  FastTracked
 
