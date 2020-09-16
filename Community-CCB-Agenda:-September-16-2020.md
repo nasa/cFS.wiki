@@ -41,7 +41,7 @@ IC 2020-09-09:
 
 ## @CDKnightNASA
 
-7. [cfe #888](https://github.com/nasa/cFE/issues/888), typedef for status return values.
+7. [cfe #889](https://github.com/nasa/cFE/pull/889), typedef for status return values.
 
 ## @klystron78 
 
