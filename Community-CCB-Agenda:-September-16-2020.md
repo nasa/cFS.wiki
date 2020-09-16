@@ -45,7 +45,7 @@ IC 2020-09-09:
 
 ## @klystron78 
 
-8. [PSP #193](https://github.com/nasa/PSP/pull/193), Vxworks7.
+8. [osal #193](https://github.com/nasa/osal/pull/599), added vxworks7 support .
 
 ###  FastTracked
 
