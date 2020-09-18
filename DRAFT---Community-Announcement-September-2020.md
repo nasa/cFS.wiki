@@ -1,6 +1,6 @@
 Hello cFS community!
 
-It has been a busy summer for the cFS team. In May, cFS won NASA's [software of the year award](https://www.nasa.gov/offices/oct/nasa-announces-2020-invention-and-software-of-the-year-awards.html). We are grateful to everyone who submitted letters of endorsement and who responded to our cFS user's "census". 
+It has been a busy summer for the cFS team. In May, cFS won NASA's [software of the year award](https://www.nasa.gov/offices/oct/nasa-announces-2020-invention-and-software-of-the-year-awards.html). We are grateful to everyone who submitted letters of endorsement and who responded to our cFS [user survey](https://form.jotform.com/200561554287052). 
 
 **Thank you** for helping to spread cFS throughout the aerospace community, from flagship missions to smallsats, hobby projects, and beyond!
 
