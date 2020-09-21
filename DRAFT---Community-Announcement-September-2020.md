@@ -7,24 +7,24 @@ It has been a busy summer for the cFS team. In May, cFS won NASA's [software of 
 
 ## cFS Version Updates 
 
-Around July, cFS-Aquila, "the eagle", containing cFE 6.7, was officially released under the Apache 2.0 License see the version description [here](https://github.com/nasa/cFS/blob/v6.7.0a/VDD-Aquila.md>). In response to community feedback, we've started referring to new cFS framework releases by a constellation name organized in alphabetical order. We hope this will reduce confusion about cross-component compatibility.
+Around July, we officially released cFS-Aquila, "the eagle", which includes cFE 6.7. Aquila **updates the OSAL license** to Apache 2.0 you can see the rest of the changes in the [version description document](https://github.com/nasa/cFS/blob/v6.7.0a/VDD-Aquila.md>). 
 
-Up next is cFS-Bootes, "the herdsman". Bootes contains cFE 6.8 and we just tagged the first release candidate in August. Bootes contains mostly bug fixes and cleanup items and the test and release process is well underway.
+In response to community feedback, we've started referring to new cFS framework releases by a constellation name organized in alphabetical order. We hope this will reduce confusion about cross-component compatibility. Up next is cFS-Bootes, "the herdsman". Bootes contains cFE 6.8 and we tagged the first [release candidate](https://github.com/nasa/cFS/releases/tag/bootes-rc1) in August. Bootes contains mostly bug fixes and the test and release process is well underway.
 
 ### cFS Caelum Coming Soon!
 
-**The big news is cFS-Caelum**, "the chisel", which will contain breaking changes! You can see the planned features for Caelum [here](https://github.com/nasa/cFS#major-future-work). Some notable upgrades and changes are:
+**The big news is cFS-Caelum**, "the chisel", which contains breaking changes! Some notable [upgrades and changes](https://github.com/nasa/cFS#major-future-work) for Caelum are 
 
-- Automated build verification tests of framework requirements
-- Updated traceability, APIs/ICDs in documentation
-- Framework for customization of core services (see nasa/cFE#726)
-- Improve consistency of alignment and padding across Command and Telemetry structures
-- Library query and reporting and Executive Services resource management (see nasa/cFE#28, nasa/cFE#797)
+- Automated build verification tests of framework requirements,
+- Updated traceability, APIs/ICDs in documentation,
+- Framework for customization of core services (see nasa/cFE#726),
+- Improve consistency of alignment and padding across Command and Telemetry structures, and
+- Library query and reporting and Executive Services resource management (see nasa/cFE#28, nasa/cFE#797).
 
 Since Caelum is a major release, expect to see rapid changes if you are following the "main" branch. We will be removing deprecated code and there is potential for changes in APIs, commands, telemetry, directory structure, etc. The focus of this release is to provide a "certifiable" framework, with a clean, consistent, and portable code base. We expect to tag a release candidate for Caelum around December 2020.
 
 ## Community Engagement and Transparency 
 
-We've gotten your feedback about communication, documentation, and other challenges and want to say: **We Agree!** The cFS team is working to improve everyone's experience with cFS while also maintaining a quality software platform. We won't move as fast as we'd like and we will make some mistakes but your feedback, advice, and encouragement are valued and helpful. Our community is leading the way on how open-source  aersopace software can be succesfull!
+We've gotten your feedback about communication, documentation, and other challenges and want to say: **We Agree!** The cFS team is working to improve everyone's experience with cFS while also maintaining a quality software platform. We won't move as fast as we'd like and we will make some mistakes but your feedback, advice, and encouragement are valued and helpful. Our community is leading the way on how open-source  aerospace software can be successful!
 
 <!-- Working on finishing this below --> <!-- The cFS team is working to improve have scheduled a virtual cFS Community Outreach event on XXX, YY, 2020 and will be soliciting questions and community inputs in advance, with an opportunity for discussion and follow-up at the event. -->
