@@ -19,9 +19,11 @@ IC 2020-09-16:
 
 ## @skliper
 
-1. [cFE PR #877](https://github.com/nasa/cFE/pull/877), CFE_MISSION_REV defined in 2 locations.
-2. [cFE PR #880](https://github.com/nasa/cFE/pull/880), Remove dependency on CCSDS version define.
-3. [cFE PR #885](https://github.com/nasa/cFE/pull/885), Remove old name and id defines.
+1. [cFE #877](https://github.com/nasa/cFE/pull/877), CFE_MISSION_REV defined in 2 locations.
+2. [cFE #885](https://github.com/nasa/cFE/pull/885), Remove old name and id defines.
+3. [cFE #877](https://github.com/nasa/cFE/issues/877), CFE_MISSION_REV defined in 2 locations. 
+4. [cFE #880](https://github.com/nasa/cFE/issues/880), Fix #796, Remove dependency on CCSDS version define.
+5. [cFE #885](https://github.com/nasa/cFE/issues/885), Fix #827, Remove old name and id defines.
 
 
 
