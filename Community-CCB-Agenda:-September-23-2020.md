@@ -1,8 +1,7 @@
 # Announcements
 
-
-
-
+- Check out the draft for the community status [email](https://github.com/nasa/cFS/wiki/DRAFT---Community-Announcement-September-2020)
+- "Maintaining software lessons" presentation tomorrow at the NASA software engineering face-to-face meeting. Submit any pearls of wisdom on the chat
 
 ## Integration Candidate
 
