@@ -7,7 +7,7 @@
 ## Integration Candidate
 
 IC 2020-09-16:
-- cFS Bundle <>
+- cFS Bundle <https://github.com/nasa/cFS/pull/140>
 - cFE <https://github.com/nasa/cFE/pull/891>
 - osal <https://github.com/nasa/osal/pull/600>
 - psp <https://github.com/nasa/psp/pull/196>  
@@ -20,16 +20,24 @@ IC 2020-09-16:
 ## @skliper
 
 1. [cFE #877](https://github.com/nasa/cFE/pull/877), CFE_MISSION_REV defined in 2 locations.
-2. [cFE #885](https://github.com/nasa/cFE/pull/885), Remove old name and id defines.
-3. [cFE #877](https://github.com/nasa/cFE/issues/877), CFE_MISSION_REV defined in 2 locations. 
-4. [cFE #880](https://github.com/nasa/cFE/issues/880), Fix #796, Remove dependency on CCSDS version define.
-5. [cFE #885](https://github.com/nasa/cFE/issues/885), Fix #827, Remove old name and id defines.
+2. [cFE #880](https://github.com/nasa/cFE/issues/880), Fix #796, Remove dependency on CCSDS version define.
+3. [cFE #885](https://github.com/nasa/cFE/pull/885), Remove old name and id defines.
+4. [cFE #896](https://github.com/nasa/cFE/issues/896), Fix #894, add resource ID type.
+5. [cFE #902](https://github.com/nasa/cFE/issues/902), Fix #900, Replace UT_Text with UtPrintf.
+6. [osal #603](https://github.com/nasa/osal/issues/603), Fix #104, Remove OS_Tick2Micros and internalize OS_Milli2Ticks.
+
+## @jphickey
+7. [cFE #895](https://github.com/nasa/cFE/issues/895), Fix #893, replace calls to OS_open and OS_creat.
+8. [osal #541](https://github.com/nasa/osal/issues/541), Fix #540, add event callback framework.
 
 
 
 ### FastTracked
+[cFE #892](https://github.com/nasa/cfe/pull/892), CFE_ES_CalculateCRC default stub behavior.
 
-[cfe PR #892](https://github.com/nasa/cfe/pull/892), CFE_ES_CalculateCRC default stub behavior.
+[cFE #899](https://github.com/nasa/cFE/issues/899), Fix #705, Use cFE defines to size arrays.
+
+
 
 
 # Invite list
