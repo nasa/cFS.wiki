@@ -25,12 +25,13 @@ IC 2020-09-16:
 2. [cFE #880](https://github.com/nasa/cFE/issues/880), Fix #796, Remove dependency on CCSDS version define.
 3. [cFE #885](https://github.com/nasa/cFE/pull/885), Remove old name and id defines.
 4. [cFE #902](https://github.com/nasa/cFE/issues/902), Fix #900, Replace UT_Text with UtPrintf.
-5. [osal #603](https://github.com/nasa/osal/issues/603), Fix #104, Remove OS_Tick2Micros and internalize OS_Milli2Ticks.
+5. [cFE #905](https://github.com/nasa/cFE/issues/905), Fix #903, Add CFE_SB_GetUserData padding check.
+6. [osal #603](https://github.com/nasa/osal/issues/603), Fix #104, Remove OS_Tick2Micros and internalize OS_Milli2Ticks.
 
 ## @jphickey
-6. [cFE #895](https://github.com/nasa/cFE/issues/895), Fix #893, replace calls to OS_open and OS_creat.
-7. [cFE #896](https://github.com/nasa/cFE/issues/896), Fix #894, add resource ID type.
-8. [osal #541](https://github.com/nasa/osal/issues/541), Fix #540, add event callback framework.
+7. [cFE #895](https://github.com/nasa/cFE/issues/895), Fix #893, replace calls to OS_open and OS_creat.
+8. [cFE #896](https://github.com/nasa/cFE/issues/896), Fix #894, add resource ID type.
+9. [osal #541](https://github.com/nasa/osal/issues/541), Fix #540, add event callback framework.
 
 
 
