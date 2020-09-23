@@ -33,9 +33,9 @@ IC 2020-09-16:
 
 
 ### FastTracked
-[cFE #892](https://github.com/nasa/cfe/pull/892), CFE_ES_CalculateCRC default stub behavior.
+[cFE #892](https://github.com/nasa/cfe/pull/892), CFE_ES_CalculateCRC default stub behavior. _@skliper_
 
-[cFE #899](https://github.com/nasa/cFE/issues/899), Fix #705, Use cFE defines to size arrays.
+[cFE #899](https://github.com/nasa/cFE/issues/899), Fix #705, Use cFE defines to size arrays. _@skliper_
 
 
 
