@@ -37,7 +37,11 @@ IC 2020-09-16:
 
 [cFE #899](https://github.com/nasa/cFE/issues/899), Fix #705, Use cFE defines to size arrays. _@skliper_
 
+[cFE #907](https://github.com/nasa/cFE/issues/907), Fix #906, Update variable checks in read_targetconfig. _@jphickey_
+
 [osal #605](https://github.com/nasa/osal/issues/605), Fix #604, Add ut_assert address equal macro. _@skliper_
+
+
 
 
 
