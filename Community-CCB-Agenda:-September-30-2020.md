@@ -27,7 +27,7 @@ IC 2020-09-29:
 
 [cFE PR #917](https://github.com/nasa/cFE/pull/917) Fix #651, Use resource ID for memory pools
 
-
+[cFE #913](https://github.com/nasa/cFE/issues/913) Provide separate type for each resource category
 
 # Invite list
 
