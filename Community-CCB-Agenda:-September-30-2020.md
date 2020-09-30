@@ -9,7 +9,7 @@ IC 2020-09-29:
 - cFS Bundle <https://github.com/nasa/cFS/pull/144>
 - cFE <https://github.com/nasa/cFE/pull/916>
 
-# Tickets for Discussion
+# Items for Discussion
 
 ## @CDKnightNASA
 
@@ -20,7 +20,10 @@ IC 2020-09-29:
 
 [cFE PR #899](https://github.com/nasa/cFE/pull/899) Fix #705, Use cFE defines to size arrays
 
+[cFE PR #920](https://github.com/nasa/cFE/pull/920) Fix #918, Add send message with status API #920
+
 ## @jphickey
+
 [cFE PR #541](https://github.com/nasa/osal/pull/541) Fix #540, add event callback framework
 
 [cFE PR #898](https://github.com/nasa/cFE/pull/898) Fix #897, EVS unregistered AppID
