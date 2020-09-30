@@ -11,6 +11,11 @@ IC 2020-09-23:
 
 # Tickets for Discussion
 
+## @CDKnight
+
+[cFE PR #919](https://github.com/nasa/cFE/pull/919) fix #888 - return status typedef
+
+
 ## @skliper
 
 [cFE PR #899](https://github.com/nasa/cFE/pull/899) Fix #705, Use cFE defines to size arrays
