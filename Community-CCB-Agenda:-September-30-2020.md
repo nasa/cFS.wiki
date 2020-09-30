@@ -5,7 +5,7 @@
 
 ## Integration Candidate
 
-IC 2020-09-23:
+IC 2020-09-29:
 - cFS Bundle <https://github.com/nasa/cFS/pull/144>
 - cFE <https://github.com/nasa/cFE/pull/916>
 
