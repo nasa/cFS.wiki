@@ -11,7 +11,7 @@ IC 2020-09-29:
 
 # Tickets for Discussion
 
-## @CDKnight
+## @CDKnightNASA
 
 [cFE PR #919](https://github.com/nasa/cFE/pull/919) fix #888 - return status typedef
 
