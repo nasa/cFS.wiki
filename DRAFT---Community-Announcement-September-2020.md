@@ -11,6 +11,10 @@ Around July, we officially released cFS-Aquila, "the eagle", which includes cFE 
 
 In response to community feedback, we've started referring to new cFS framework releases by a constellation name organized in alphabetical order. We hope this will reduce confusion about cross-component compatibility. Up next is cFS-Bootes, "the herdsman". Bootes contains cFE 6.8 and we tagged the first [release candidate](https://github.com/nasa/cFS/releases/tag/bootes-rc1) in August. Bootes contains mostly bug fixes and the test and release process is well underway.
 
+### cFS-GSFC Applications
+
+The GSFC-managed cFS applications are being updated for compatibility with cFS-Bootes. Additionally, [Data Storage](github.com/nasa/ds), [Housekeeping](github.com/nasa/hk), and [Health and Safety](github.com/nasa/hs) have updated licenses to Apache 2.0. Expect to see more updates as we get closer to the next cFS release. 
+
 ### cFS Caelum Coming Soon!
 
 **The big news is cFS-Caelum**, "the chisel", which contains breaking changes! Some notable [upgrades and changes](https://github.com/nasa/cFS#major-future-work) for Caelum are 
