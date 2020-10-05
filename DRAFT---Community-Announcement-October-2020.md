@@ -21,14 +21,18 @@ In response to community feedback, we've started referring to new cFS framework 
 - Improve consistency of alignment and padding across Command and Telemetry structures, and
 - Library query and reporting and Executive Services resource management (see nasa/cFE#28, nasa/cFE#797).
 
-Since Caelum is a major release, expect to see rapid changes if you are following the "main" branch. We will be removing deprecated code and there is potential for changes in APIs, commands, telemetry, directory structure, etc. The focus of this release is to provide a "certifiable" framework, with a clean, consistent, and portable code base. We expect to tag a release candidate for Caelum around December 2020.
+Since Caelum is a major release, expect to see rapid and breaking changes if you are following the "main" branch. We will be removing deprecated code and there is potential for changes in APIs, commands, telemetry, directory structure, etc. The focus of this release is to provide a "certifiable" framework, with a clean, consistent, and portable code base. We expect to tag a release candidate for Caelum around December 2020.
 
 ## cFS-GSFC Applications
 
-Although they are a separate effort, some of the NASA-GSFC cFS applications are being updated for compatibility with cFS-Bootes. Additionally, [Data Storage](github.com/nasa/ds), [File Manager](github.com/nasa/fm), [Health and Safety](github.com/nasa/hs), [Housekeeping](github.com/nasa/hk), and [Memory Dwell](github.com/nasa/md) have updated licenses to Apache 2.0. Expect to see more updates as we get closer to the next cFS release.
+Although they are a separate effort, the NASA-GSFC cFS applications are being updated for compatibility with cFS-Bootes. Additionally, [Data Storage](github.com/nasa/ds), [File Manager](github.com/nasa/fm), [Health and Safety](github.com/nasa/hs), [Housekeeping](github.com/nasa/hk), and [Memory Dwell](github.com/nasa/md) have updated licenses to Apache 2.0. Expect to see more updates as we get closer to the next cFS release.
 
 ## Community Engagement and Transparency 
 
-We've gotten your feedback about communication, documentation, and other challenges and want to say: **We Agree!** The cFS team is working to improve everyone's experience with cFS while also maintaining a quality software platform. We won't move as fast as we'd like and we will make some mistakes but your feedback, advice, and encouragement are valued and helpful. Our community is leading the way on how open-source  aerospace software can be successful!
+We've gotten your feedback about communication, documentation, and other challenges and want to say: **We Agree!** The team is working to improve everyone's experience with cFS while also maintaining a quality software platform. We won't move as fast as we'd like and we will make some mistakes but your feedback, advice, and encouragement are valued and helpful. Our community is leading the way on how open-source  aerospace software can be successful!
 
-<!-- Working on finishing this below --> <!-- The cFS team is working to improve have scheduled a virtual cFS Community Outreach event on XXX, YY, 2020 and will be soliciting questions and community inputs in advance, with an opportunity for discussion and follow-up at the event. -->
+We aim to keep sending regular updates and eventually host a virtual community "townhall". In the meantime, feel free to follow our development and report feature requests and bugs and follow along our weekly code changes on [GitHub](https://github.com/nasa/cFS/wiki), keep the conversation going on the mailing list at <cfs-commmunity@lists.nasa.gov>, or reach out to the program management team at <cfs-program@lists.nasa.gov>.
+
+
+**Thank for your support**,  
+*The NASA core Flight System Team*
