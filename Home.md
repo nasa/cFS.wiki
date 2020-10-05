@@ -27,6 +27,10 @@ This wiki details how cFS is run and managed from a management perspective. For 
 
 You can access our documentation at https://github.com/nasa/cFS/tree/gh-pages
 
+## Community
+
+The latest community announcement was sent in October 2020. You can read more about the next cFS version, App updates, and the future of our community [here](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020).
+
 ## Configuration Control Board Meetings
 
 The configuration control board (CCB) meets once a week to discuss pull requests, issues, and other discussion topics of interest to stakeholders. The CCB publishes the weekly agenda. You can find the link to the "Latest CCB Agenda" on the [sidebar](https://github.com/nasa/cFS/wiki/_Sidebar/). We also keep an [archive](/nasa/cFS/wiki/Community-CCB-Agenda-Archive) of previous agendas.
