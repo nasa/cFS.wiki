@@ -1,6 +1,15 @@
-[Latest CCB Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-September-30-2020)
+[Latest Community Annonucement](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020)
 
-[Annotated Agenda for Previous Week's Meeting](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-September-23-2020)
+[Upcoming Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-September-30-2020)
+
+[Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-September-23-2020)
+
+***
+
+Join the [mailing list](https://lists.nasa.gov/mailman/listinfo/cfs-community)!
+
+Contact the cFS team:  
+<cfs-program@lists.nasa.gov>
 
 ***
 
