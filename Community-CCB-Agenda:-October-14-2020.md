@@ -21,6 +21,8 @@ IC 2020-10-13:
 
 2. [cFE PR #946](https://github.com/nasa/cFE/pull/946) Fix #943 and Fix #924, improve resource ID management  
 
+3. [PSP PR #207](https://github.com/nasa/PSP/pull/207) Fix #111, do not assume a specific core name
+
 ### Fast Tracked
 [cFE PR #941](https://github.com/nasa/cFE/pull/941) Fix #940, Add module suffix and core name to configdata, *Merged into IC-20201013*
 
