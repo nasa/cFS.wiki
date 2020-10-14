@@ -17,9 +17,9 @@ IC 2020-10-13:
 
 ## @jphickey
 
-[cFE #945](https://github.com/nasa/cFE/issues/945) CFE_PLATFORM_ES_PERF_MAX_IDS not fully deprecated, *Submitted by pchapates*
+1. [cFE #945](https://github.com/nasa/cFE/issues/945) CFE_PLATFORM_ES_PERF_MAX_IDS not fully deprecated, *Submitted by pchapates*
 
-[cFE PR #946](https://github.com/nasa/cFE/pull/946) Fix #943 and Fix #924, improve resource ID management  
+2. [cFE PR #946](https://github.com/nasa/cFE/pull/946) Fix #943 and Fix #924, improve resource ID management  
 
 ### Fast Tracked
 [cFE PR #941](https://github.com/nasa/cFE/pull/941) Fix #940, Add module suffix and core name to configdata, *Merged into IC-20201013*
@@ -27,7 +27,7 @@ IC 2020-10-13:
 
 ## @skliper
 
-[cFE PR #947](https://github.com/nasa/cFE/pull/947) (WIP) Fix #928 - Modularize software bus routing
+3. [cFE PR #947](https://github.com/nasa/cFE/pull/947) (WIP) Fix #928 - Modularize software bus routing
 
 
 
