@@ -23,7 +23,8 @@ IC 2020-10-20:
 
 ## @skliper
 
-[cFE PR #947](https://github.com/nasa/cFE/pull/947) (WIP) Fix #928 - Modularize software bus routing #947 *Previously discussed in CCB-20201014*
+[cFE PR #947](https://github.com/nasa/cFE/pull/947) Fix #928 and #929 - Modularize software bus routing, add msg map hash *Previously discussed in CCB-20201014*
+[osal PR #626](https://github.com/nasa/osal/pull/626) Fix #625, Apply standard formatting
 
 
 
