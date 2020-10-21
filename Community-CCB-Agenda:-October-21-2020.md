@@ -13,19 +13,19 @@ IC 2020-10-20:
 
 ## @dmknutsen
 
-[cFE #951](https://github.com/nasa/cFE/issues/951) cES1503 requirement failure
+1. [cFE #951](https://github.com/nasa/cFE/issues/951) cES1503 requirement failure
 
 ## @jphickey
 
-[cFE #958](https://github.com/nasa/cFE/issues/958) Potential for missed log messages between dump + clear commands #958
+2. [cFE #958](https://github.com/nasa/cFE/issues/958) Potential for missed log messages between dump + clear commands #958
 
-[cFE PR #960](https://github.com/nasa/cFE/pull/960) Fix #28, provide library API
+3. [cFE PR #960](https://github.com/nasa/cFE/pull/960) Fix #28, provide library API
 
 ## @skliper
 
-[cFE PR #947](https://github.com/nasa/cFE/pull/947) Fix #928 and #929 - Modularize software bus routing, add msg map hash *Previously discussed in CCB-20201014*
-[osal PR #626](https://github.com/nasa/osal/pull/626) Fix #625, Apply standard formatting
+4. [osal PR #626](https://github.com/nasa/osal/pull/626) Fix #625, Apply standard formatting
 
+5. [cFE PR #947](https://github.com/nasa/cFE/pull/947) Fix #928 and #929 - Modularize software bus routing, add msg map hash *Previously discussed in CCB-20201014*  
 
 
 # Invite list
