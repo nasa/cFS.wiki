@@ -19,6 +19,8 @@ IC 2020-10-20:
 
 [cFE #958](https://github.com/nasa/cFE/issues/958) Potential for missed log messages between dump + clear commands #958
 
+[cFE PR #960](https://github.com/nasa/cFE/pull/960) Fix #28, provide library API
+
 ## @skliper
 
 [cFE PR #947](https://github.com/nasa/cFE/pull/947) (WIP) Fix #928 - Modularize software bus routing #947 *Previously discussed in CCB-20201014*
