@@ -25,7 +25,8 @@ IC 2020-10-20:
 
 4. [osal PR #626](https://github.com/nasa/osal/pull/626) Fix #625, Apply standard formatting
 
-5. [cFE PR #947](https://github.com/nasa/cFE/pull/947) Fix #928 and #929 - Modularize software bus routing, add msg map hash *Previously discussed in CCB-20201014*  
+5. [cFE PR #947](https://github.com/nasa/cFE/pull/947) Fix #928 and #929 - Modularize software bus routing, add msg map hash  
+*Previously planned discussion in CCB-20201014*  
 
 
 # Invite list
