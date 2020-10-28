@@ -35,6 +35,7 @@ IC 2020-10-27:
 > One small change noted (also discuss in tomorrow's meeting with Walt). Approved.
 
 > ADDED CCB_READY tag in meeting:
+
 [PSP #212] (https://github.com/nasa/PSP/pull/212) Fix #199, set kernel task name for OSAL tasks #212
 > Minor revision noted. Approved.
 
