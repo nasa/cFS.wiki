@@ -13,34 +13,45 @@ IC 2020-10-27:
 
 ## @jphickey
 
-[cFE #958](https://github.com/nasa/cFE/issues/958) Fix #967, Update startup script names
-
-[cFE PR #971](https://github.com/nasa/cFE/pull/971) Fix #970, strncpy warning
-[cFE PR #968](https://github.com/nasa/cFE/pull/968) Fix #33, Standardize to SAMPLE_LIB_ namespace prefix
-[cFE PR #964](https://github.com/nasa/cFE/pull/964) Fix #909, reorganize ES public API + msg definitions
-
 [osal PR #634](https://github.com/nasa/osal/pull/634) Fix #623, add debug messages for mutex double locks
-
+> Approved
 [sample_app PR #100](https://github.com/nasa/sample_app/pull/100) Fix #77, Standardize to SAMPLE_APP_ namespace prefix
+> Approved
 [sample_lib PR #34](https://github.com/nasa/sample_lib/pull/34) Fix #33, Standardize to SAMPLE_LIB_ namespace prefix
+> Approved
+[cFE PR #971](https://github.com/nasa/cFE/pull/971) Fix #970, strncpy warning
+> Approved
+[cFE PR #968](https://github.com/nasa/cFE/pull/968) Fix #33, Standardize to SAMPLE_LIB_ namespace prefix
+> Approved
+[cFE #958](https://github.com/nasa/cFE/issues/958) Fix #967, Update startup script names.
+> Approved
+[cFE PR #964](https://github.com/nasa/cFE/pull/964) Fix #909, reorganize ES public API + msg definitions
+> One small change noted (also discuss in tomorrow's meeting with Walt). Approved.
 
+> ADDED CCB_READY tag in meeting:
+[PSP #212] (https://github.com/nasa/PSP/pull/212) Fix #199, set kernel task name for OSAL tasks #212
+> Minor revision noted. Approved.
 
+> Discussed:
+[cFE #965] (https://github.com/nasa/cFE/issues/965) Avoid OSAL IDs in messages/data files #965
+Move forward with evaluating this approach.
 
 ## @skliper
 
-[cFE PR #972](https://github.com/nasa/cFE/issues/972) Refactor directory structure so it makes sense again (fsw contains non-fsw)
-
 [OSAL PR #633](https://github.com/nasa/osal/pull/633) Fix #327 and #333, Squash LGTM warnings
-
-## @agibson
-
-[OSAL PR #629](https://github.com/nasa/osal/pull/629)  Updated UtAssert macros to use dynamic string formatting
+> Approved.
+[cFE PR #972](https://github.com/nasa/cFE/issues/972) Refactor directory structure so it makes sense again (fsw contains non-fsw)
+> Approved.
 
 ## @johnphamngc
 
 [cFE #973](https://github.com/nasa/cFE/issues/973) CFE_MSG_InitMsg does not always set secondary header bit #973
+> Discussed and agreed to remove the flag outright. Approved
 
+## @agibson
 
+[OSAL PR #629](https://github.com/nasa/osal/pull/629)  Updated UtAssert macros to use dynamic string formatting
+> Approved.
 
 # Invite list
 
@@ -52,18 +63,20 @@ IC 2020-10-27:
   - Jonathan Wilmot (cFS Program Manager)
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer) [P]
+  - Dan Knutsen (cFS Developer)
   - Jay Czarnecki (Software Process Imp)  [P]
-  - Beth Timmons (GSFC Apps) [P]
+  - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo  [P]
+  - Olanrewaju Amoo [P]
   - Jandlyn Bentley
-  - Yasir Khan [P]  
-  - Eric Pollack
-  - Ariel Adams [P]
+  - Yasir Khan 
+  - Eric Pollack [P]
+  - Ariel Adams
   - Steven Seeger [P]
-  - Rhonda Whitelocke (Code 372) [P]
+  - Alex Campbell [P]
+  - Alan Gibson [P]
+  - Rhonda Whitelocke (Code 372)
   - Elaine Gunter (Code 372) [P]
 
 ## NASA-JSC
@@ -75,15 +88,15 @@ IC 2020-10-27:
   - Tam Ngo, AES Lead [P]
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Fleming [P]
-  - Jonatahn Brandenburg [P]
+  - Thad Fleming
+  - Jonatahn Brandenburg
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
+  - Chris Knight(@CDKnight), SBN Developer & Researcher
   - Joseph (Pat) Castle
   - Michael Scott
-  - Craig Pires [P]
+  - Craig Pires
 
 ## LaRC
 
