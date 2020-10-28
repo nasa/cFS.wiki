@@ -34,14 +34,11 @@ IC 2020-10-27:
 [cFE PR #964](https://github.com/nasa/cFE/pull/964) Fix #909, reorganize ES public API + msg definitions
 > One small change noted (also discuss in tomorrow's meeting with Walt). Approved.
 
-> ADDED CCB_READY tag in meeting:
-
 [PSP #212] (https://github.com/nasa/PSP/pull/212) Fix #199, set kernel task name for OSAL tasks #212
-> Minor revision noted. Approved.
+> ADDED CCB_READY tag in meeting. Minor revision noted. Approved.
 
-> Discussed:
 [cFE #965] (https://github.com/nasa/cFE/issues/965) Avoid OSAL IDs in messages/data files #965
-Move forward with evaluating this approach.
+> Discussed: Move forward with evaluating this approach.
 
 ## @skliper
 
