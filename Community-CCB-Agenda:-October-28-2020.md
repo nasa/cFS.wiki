@@ -1,7 +1,7 @@
 # Announcements
 
 - Welcome to our new team member Alex Campbell!
-- FSW Workshop Coming up in February, Abstract due in January <http://flightsoftware.jhuapl.edu/>
+- FSW Workshop Coming up in February, Abstract due on **January 1st** <http://flightsoftware.jhuapl.edu/>
 
 ## Integration Candidate
 
