@@ -15,16 +15,22 @@ IC 2020-10-27:
 
 [osal PR #634](https://github.com/nasa/osal/pull/634) Fix #623, add debug messages for mutex double locks
 > Approved
+
 [sample_app PR #100](https://github.com/nasa/sample_app/pull/100) Fix #77, Standardize to SAMPLE_APP_ namespace prefix
 > Approved
+
 [sample_lib PR #34](https://github.com/nasa/sample_lib/pull/34) Fix #33, Standardize to SAMPLE_LIB_ namespace prefix
 > Approved
+
 [cFE PR #971](https://github.com/nasa/cFE/pull/971) Fix #970, strncpy warning
 > Approved
+
 [cFE PR #968](https://github.com/nasa/cFE/pull/968) Fix #33, Standardize to SAMPLE_LIB_ namespace prefix
 > Approved
+
 [cFE #958](https://github.com/nasa/cFE/issues/958) Fix #967, Update startup script names.
 > Approved
+
 [cFE PR #964](https://github.com/nasa/cFE/pull/964) Fix #909, reorganize ES public API + msg definitions
 > One small change noted (also discuss in tomorrow's meeting with Walt). Approved.
 
@@ -40,6 +46,7 @@ Move forward with evaluating this approach.
 
 [OSAL PR #633](https://github.com/nasa/osal/pull/633) Fix #327 and #333, Squash LGTM warnings
 > Approved.
+
 [cFE PR #972](https://github.com/nasa/cFE/issues/972) Refactor directory structure so it makes sense again (fsw contains non-fsw)
 > Approved.
 
