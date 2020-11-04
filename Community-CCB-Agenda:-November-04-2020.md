@@ -49,7 +49,12 @@ IC 2020-11-03:
 ### @skliper
 
 8. [cFE PR #980](https://github.com/nasa/cFE/pull/980) Fix #973, CFE_MSG_Init clear option removed
+> Approved.
 
+9. https://github.com/nasa/cFE/issues/777
+Deprecate SB elements relative to msg module adaption #777
+
+(https://github.com/nasa/ci_lab/pull/58/files) Fix #57, Use MSG APIs #58
 
 # Invite list
 
