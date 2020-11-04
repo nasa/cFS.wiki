@@ -17,6 +17,7 @@ IC 2020-11-03:
 ### @dknutsen
 
 1. [cFE #952](https://github.com/nasa/cFE/issues/952) Requirement cES1008 Failure
+> Likely limited glibc implementation in POSIX. Approved.
 
 ### @zanzaben
 
@@ -28,16 +29,19 @@ IC 2020-11-03:
 
 ### @jphickey
 
+4. [OSAL PR #638](https://github.com/nasa/osal/pull/638) Fix #637, fix OS_ModuleUnload flags
+> Approved.
 
-4. [OSAL PR #638](https://github.com/nasa/osal/pull/638) Fix #637, fix OS_ModuleUnload for static modules
+5. [OSAL PR #641] (https://github.com/nasa/osal/issues/641) Fix #641, Add OS_ModuleLoad flags to indicate symbol table visibility #641
+
 
 #### Fast Tracked
 
-[cFE PR #990](https://github.com/nasa/cFE/pull/990) *Merged into IC-20201103* Fix #988, add casts on printf calls
+6. [cFE PR #990](https://github.com/nasa/cFE/pull/990) *Merged into IC-20201103* Fix #988, add casts on printf calls
 
 ### @skliper
 
-6. [cFE PR #980](https://github.com/nasa/cFE/pull/980) Fix #973, CFE_MSG_Init clear option removed
+7. [cFE PR #980](https://github.com/nasa/cFE/pull/980) Fix #973, CFE_MSG_Init clear option removed
 
 
 # Invite list
@@ -46,25 +50,25 @@ IC 2020-11-03:
 
 ## NASA-GSFC
 
-  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jacob Hageman (cFS Framework Lead) [PP]
   - Jonathan Wilmot (cFS Program Manager)
-  - Alan Cudmore (cFS Architect) [P]
-  - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer)
-  - Jay Czarnecki (Software Process Imp)  [P]
-  - Beth Timmons (GSFC Apps)
+  - Alan Cudmore (cFS Architect) [PP]
+  - Gerardo Cruz-Ortiz (cFS Management) [PP]
+  - Dan Knutsen (cFS Developer)  [PP]
+  - Jay Czarnecki (Software Process Imp)  [PP]
+  - Beth Timmons (GSFC Apps)  [PP]
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo [P]
+  - Anhelina Yurkova (cFS Test Automation) [PP]
+  - Olanrewaju Amoo [PP]
   - Jandlyn Bentley
   - Yasir Khan
-  - Eric Pollack [P]
-  - Ariel Adams
-  - Steven Seeger [P]
-  - Alex Campbell [P]
+  - Eric Pollack [PP]
+  - Ariel Adams  [PP]
+  - Steven Seeger [PP]
+  - Alex Campbell [PP]
   - Alan Gibson [P]
   - Rhonda Whitelocke (Code 372)
-  - Elaine Gunter (Code 372) [P]
+  - Elaine Gunter (Code 372) [PP]
 
 ## NASA-JSC
 
@@ -72,7 +76,7 @@ IC 2020-11-03:
   - Ron Maglothin, Lunar CATALYST Developer
   - Allen Brown, AES Developer
   - Thomas Brain, AES Integration
-  - Tam Ngo, AES Lead [P]
+  - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Fleming
@@ -80,7 +84,7 @@ IC 2020-11-03:
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher
+  - Chris Knight(@CDKnight), SBN Developer & Researcher  [PP]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -93,15 +97,15 @@ IC 2020-11-03:
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice [P]
+  - Stefanie Justice
   - Lisa Vanderaar, Software lead
 
 ## GRC
-  - Joe Hickey(@jphickey), cFS Developer [P]
+  - Joe Hickey(@jphickey), cFS Developer [PP]
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing [P]
+  - Matt Grub, SmallSat baseline and build testing
 
 ## JHU-APL
 
