@@ -22,6 +22,7 @@ IC 2020-11-03:
 ### @zanzaben
 
 2. [cFE PR #984](https://github.com/nasa/cFE/pull/984) Fix #983, Updated the CFE_MISSION_TIME_DEF_LEAPS to 37 seconds
+> Approved
 
 ### @CDKnight
 
