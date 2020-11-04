@@ -27,6 +27,7 @@ IC 2020-11-03:
 ### @CDKnight
 
 3. [cFE PR #867](https://github.com/nasa/cFE/pull/867) Fix #788, Simplified CFE_EVS_SendEvent macros
+> Approved
 
 ### @jphickey
 
@@ -53,8 +54,11 @@ IC 2020-11-03:
 
 9. https://github.com/nasa/cFE/issues/777
 Deprecate SB elements relative to msg module adaption #777
-
 (https://github.com/nasa/ci_lab/pull/58/files) Fix #57, Use MSG APIs #58
+(https://github.com/nasa/sample_app/pull/104) Fix #103, Use MSG APIs #104
+(https://github.com/nasa/to_lab/pull/64) Fix #63, Use MSG APIs #64
+(https://github.com/nasa/cFE/pull/998) Fix #777 deprecate sb #998
+> Will follow up with a splinter mtg
 
 # Invite list
 
@@ -62,25 +66,25 @@ Deprecate SB elements relative to msg module adaption #777
 
 ## NASA-GSFC
 
-  - Jacob Hageman (cFS Framework Lead) [PP]
+  - Jacob Hageman (cFS Framework Lead) [P]
   - Jonathan Wilmot (cFS Program Manager)
-  - Alan Cudmore (cFS Architect) [PP]
-  - Gerardo Cruz-Ortiz (cFS Management) [PP]
-  - Dan Knutsen (cFS Developer)  [PP]
-  - Jay Czarnecki (Software Process Imp)  [PP]
-  - Beth Timmons (GSFC Apps)  [PP]
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer)  [P]
+  - Jay Czarnecki (Software Process Imp)  [P]
+  - Beth Timmons (GSFC Apps)  [P]
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation) [PP]
-  - Olanrewaju Amoo [PP]
+  - Anhelina Yurkova (cFS Test Automation) [P]
+  - Olanrewaju Amoo [P]
   - Jandlyn Bentley
   - Yasir Khan
-  - Eric Pollack [PP]
-  - Ariel Adams  [PP]
-  - Steven Seeger [PP]
-  - Alex Campbell [PP]
-  - Alan Gibson [P]
+  - Eric Pollack [P]
+  - Ariel Adams  [P]
+  - Steven Seeger [P]
+  - Alex Campbell [P]
+  - Alan Gibson
   - Rhonda Whitelocke (Code 372)
-  - Elaine Gunter (Code 372) [PP]
+  - Elaine Gunter (Code 372) [P]
 
 ## NASA-JSC
 
@@ -96,7 +100,7 @@ Deprecate SB elements relative to msg module adaption #777
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher  [PP]
+  - Chris Knight(@CDKnight), SBN Developer & Researcher  [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -113,11 +117,11 @@ Deprecate SB elements relative to msg module adaption #777
   - Lisa Vanderaar, Software lead
 
 ## GRC
-  - Joe Hickey(@jphickey), cFS Developer [PP]
+  - Joe Hickey(@jphickey), cFS Developer [P]
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing
+  - Matt Grub, SmallSat baseline and build testing. [P]
 
 ## JHU-APL
 
