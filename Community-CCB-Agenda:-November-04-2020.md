@@ -29,11 +29,17 @@ IC 2020-11-03:
 
 ### @jphickey
 
-4. [OSAL PR #638](https://github.com/nasa/osal/pull/638) Fix #637, fix OS_ModuleUnload flags
+4. [OSAL PR #643](https://github.com/nasa/osal/pull/643) Fix #641, add OS_ModuleLoad flags #643
+> Choice: (1) add flags parameter (which is a breaking change), or (2) make backward compatible with for example a wrapper API. Decided on (1). Approved.
+
+5. [OSAL PR #638](https://github.com/nasa/osal/pull/638) Fix #637, fix OS_ModuleUnload for static modules #638
 > Approved.
 
-5. [OSAL PR #641] (https://github.com/nasa/osal/issues/641) Fix #641, Add OS_ModuleLoad flags to indicate symbol table visibility #641
+6. [OSAL PR #641](https://github.com/nasa/osal/issues/641) Fix #641, Add OS_ModuleLoad flags to indicate symbol table visibility #641
+> Approved.
 
+7. [cFE PR #987](https://github.com/nasa/cFE/pull/987/files) Fix #835, build tables for static apps #987
+> Approved.
 
 #### Fast Tracked
 
@@ -41,7 +47,7 @@ IC 2020-11-03:
 
 ### @skliper
 
-7. [cFE PR #980](https://github.com/nasa/cFE/pull/980) Fix #973, CFE_MSG_Init clear option removed
+8. [cFE PR #980](https://github.com/nasa/cFE/pull/980) Fix #973, CFE_MSG_Init clear option removed
 
 
 # Invite list
