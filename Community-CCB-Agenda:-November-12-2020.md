@@ -1,0 +1,119 @@
+## Announcements
+
+- FSW Workshop Coming up in February, Abstract due on **January 1st** <http://flightsoftware.jhuapl.edu/>
+- Mailing List closing down on January 31st 2021
+
+## Integration Candidate
+
+IC 2020-11-10:
+- cFS Bundle <https://github.com/nasa/cFS/pull/156>
+- cFE <https://github.com/nasa/cFE/pull/1008>
+- OSAL <https://github.com/nasa/osal/pull/652>
+- sample_app <https://github.com/nasa/sample_app/pull/108>
+- ci_lab <https://github.com/nasa/ci_lab/pull/60>
+- to_lab <https://github.com/nasa/to_lab/pull/60>
+
+
+- FYI: Ran out of "minutes" on Travis CI
+
+## Items for Discussion
+
+### @zanzaben
+
+
+[cFE PR #1007](https://github.com/nasa/cFE/pull/1007)
+[PSP PR #215](https://github.com/nasa/PSP/pull/215)
+[sample_app PR #107](https://github.com/nasa/sample_app/pull/107)
+[sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37)
+
+[osal PR #653](https://github.com/nasa/osal/pull/653)
+[osal PR #646](https://github.com/nasa/osal/pull/646)
+
+[osal #650](https://github.com/nasa/osal/issues/650)
+
+
+
+### @jphickey
+
+
+[cFE PR #690](https://github.com/nasa/cFE/pull/690)
+
+#### Fast Tracked
+
+[cFE PR #1000](https://github.com/nasa/cFE/pull/1000)
+
+### @skliper
+
+[sch_lab PR #55](https://github.com/nasa/sch_lab/pull/55)
+
+
+# Invite list
+
+>  [P] = Present today
+
+## NASA-GSFC
+
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager)
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer)
+  - Jay Czarnecki (Software Process Imp)  [P]
+  - Beth Timmons (GSFC Apps)
+  - Dwaine Molock (Project Developer)
+  - Anhelina Yurkova (cFS Test Automation) [P]
+  - Olanrewaju Amoo [P]
+  - Jandlyn Bentley
+  - Yasir Khan
+  - Eric Pollack [P]
+  - Ariel Adams
+  - Steven Seeger [P]
+  - Alex Campbell [P]
+  - Alan Gibson [P]
+  - Rhonda Whitelocke (Code 372)
+  - Elaine Gunter (Code 372) [P]
+
+## NASA-JSC
+
+  - Steve Duran, PSP and OSAL Developer
+  - Ron Maglothin, Lunar CATALYST Developer
+  - Allen Brown, AES Developer
+  - Thomas Brain, AES Integration
+  - Tam Ngo, AES Lead [P]
+  - Carrejo, Daniel Systems
+  - Schlesinger, Adam Avionics and Software
+  - Thad Fleming
+  - Jonatahn Brandenburg
+
+## NASA-ARC
+
+  - Chris Knight(@CDKnight), SBN Developer & Researcher
+  - Joseph (Pat) Castle
+  - Michael Scott
+  - Craig Pires
+
+## LaRC
+
+  - Chris Thames, Lead/FSW Management
+  - Noah Ryan, Software Developer
+
+## MSFC
+
+  - Deanna Whitehead
+  - Stefanie Justice [P]
+  - Lisa Vanderaar, Software lead
+
+## GRC
+  - Joe Hickey(@jphickey), cFS Developer [P]
+
+## IV&V
+
+  - Matt Grub, SmallSat baseline and build testing [P]
+
+## JHU-APL
+
+  - Chris Monaco
+
+## Guests
+
+  - Dave McComas, NASA-GSFC Emeritus
