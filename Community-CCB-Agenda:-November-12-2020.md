@@ -15,9 +15,6 @@ IC 2020-11-10:
 - ci_lab <https://github.com/nasa/ci_lab/pull/60>
 - to_lab <https://github.com/nasa/to_lab/pull/60>
 
-
-
-
 ## Items for Discussion
 
 ### @zanzaben
@@ -40,19 +37,28 @@ IC 2020-11-10:
 [sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37) Fix #36, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
 
-
 ### @jphickey
 
 [cFE PR #690](https://github.com/nasa/cFE/pull/690) Fix #689, Align all software bus message definitions
 > This depends on PR #1009 https://github.com/nasa/cFE/issues/1009
 
-#### Fast Tracked
+[osal PR #654](https://github.com/nasa/osal/pull/654) Fix #635, Reduce use of uint32, add more OSAL typedefs #654
+> Approved
 
-[cFE PR #1000](https://github.com/nasa/cFE/pull/1000) Fix #999, Add flags parameter to module load
 
 ### @skliper
 
 [sch_lab PR #55](https://github.com/nasa/sch_lab/pull/55) Fix #54, Use MSG APIs
+> Approved
+
+[cFE PR #1011] (https://github.com/nasa/cfe/pull/1011) Fix #1010, CFE_ES_RegisterCDSEx stub update #1011
+> Approved (with fix)
+
+
+#### Fast Tracked
+
+[cFE PR #1000](https://github.com/nasa/cFE/pull/1000) Fix #999, Add flags parameter to module load
+
 
 
 # Invite list
