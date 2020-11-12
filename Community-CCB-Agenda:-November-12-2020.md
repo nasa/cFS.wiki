@@ -23,10 +23,13 @@ IC 2020-11-10:
 ### @zanzaben
 
 [osal PR #646](https://github.com/nasa/osal/pull/646) Fix #559, Rename set force fail
-> Comments: 1) Four commits and a merge in this PR - squash down to a single commit and write a new commit message for it. Approved.
+> Comments: Four commits and a merge in this PR - squash down to a single commit and write a new commit message for it. Approved.
 
 [osal PR #653] (https://github.com/nasa/osal/pull/653)Fix #586, Add one shot timer #653
-> Approved.
+> Comment: Make timer smaller. Approved.
+
+[osal #650](https://github.com/nasa/osal/issues/650) OS_chmod is requiring read access
+> Comment (from ticket): No easy way to fix this in POSIX, DOS-FS does not use this so we don't know what happens: Add an ifdef and use O_PATH if it exists. Approved.
 
 [cFE PR #1007](https://github.com/nasa/cFE/pull/1007) Fix #1006, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
@@ -36,13 +39,12 @@ IC 2020-11-10:
 
 [sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37) Fix #36, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
-[osal #650](https://github.com/nasa/osal/issues/650) OS_chmod is requiring read access
-
 
 
 ### @jphickey
 
 [cFE PR #690](https://github.com/nasa/cFE/pull/690) Fix #689, Align all software bus message definitions
+> This depends on PR #1009 https://github.com/nasa/cFE/issues/1009
 
 #### Fast Tracked
 
