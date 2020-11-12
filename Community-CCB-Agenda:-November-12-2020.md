@@ -30,7 +30,7 @@ IC 2020-11-10:
 
 [sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37) Fix #36, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
-[osal PR #653](https://github.com/nasa/osal/pull/653) Fix #214, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
+[osal PR #653](https://github.com/nasa/osal/pull/653) Fix #586, Add one shot timer
 
 [osal PR #646](https://github.com/nasa/osal/pull/646) Fix #559, Rename set force fail
 
