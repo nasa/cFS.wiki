@@ -22,6 +22,12 @@ IC 2020-11-10:
 
 ### @zanzaben
 
+[osal PR #646](https://github.com/nasa/osal/pull/646) Fix #559, Rename set force fail
+> Comments: 1) Four commits and a merge in this PR - squash down to a single commit and write a new commit message for it. Approved.
+
+[osal PR #653] (https://github.com/nasa/osal/pull/653)Fix #586, Add one shot timer #653
+> Approved.
+
 [cFE PR #1007](https://github.com/nasa/cFE/pull/1007) Fix #1006, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
 [PSP PR #215](https://github.com/nasa/PSP/pull/215) Fix #214, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
@@ -29,10 +35,6 @@ IC 2020-11-10:
 [sample_app PR #107](https://github.com/nasa/sample_app/pull/107) Fix #106, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
 [sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37) Fix #36, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
-
-[osal PR #653](https://github.com/nasa/osal/pull/653) Fix #586, Add one shot timer
-
-[osal PR #646](https://github.com/nasa/osal/pull/646) Fix #559, Rename set force fail
 
 [osal #650](https://github.com/nasa/osal/issues/650) OS_chmod is requiring read access
 
@@ -61,19 +63,19 @@ IC 2020-11-10:
   - Jonathan Wilmot (cFS Program Manager)
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer)
+  - Dan Knutsen (cFS Developer) [P]
   - Jay Czarnecki (Software Process Imp)  [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
   - Olanrewaju Amoo [P]
+  - Steven Seeger
   - Jandlyn Bentley
   - Yasir Khan
   - Eric Pollack [P]
-  - Ariel Adams
-  - Steven Seeger [P]
+  - Ariel Adams [P]
   - Alex Campbell [P]
-  - Alan Gibson [P]
+  - Alan Gibson
   - Rhonda Whitelocke (Code 372)
   - Elaine Gunter (Code 372) [P]
 
@@ -83,7 +85,7 @@ IC 2020-11-10:
   - Ron Maglothin, Lunar CATALYST Developer
   - Allen Brown, AES Developer
   - Thomas Brain, AES Integration
-  - Tam Ngo, AES Lead [P]
+  - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
   - Thad Fleming
@@ -91,7 +93,7 @@ IC 2020-11-10:
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher
+  - Chris Knight(@CDKnight), SBN Developer & Researcher  [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -104,7 +106,7 @@ IC 2020-11-10:
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice [P]
+  - Stefanie Justice
   - Lisa Vanderaar, Software lead
 
 ## GRC
@@ -112,7 +114,7 @@ IC 2020-11-10:
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing [P]
+  - Matt Grub, SmallSat baseline and build testing
 
 ## JHU-APL
 
