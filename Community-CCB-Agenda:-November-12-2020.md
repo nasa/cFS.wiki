@@ -22,31 +22,33 @@ IC 2020-11-10:
 
 ### @zanzaben
 
+[cFE PR #1007](https://github.com/nasa/cFE/pull/1007) Fix #1006, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
-[cFE PR #1007](https://github.com/nasa/cFE/pull/1007)  
-[PSP PR #215](https://github.com/nasa/PSP/pull/215)  
-[sample_app PR #107](https://github.com/nasa/sample_app/pull/107)  
-[sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37)  
+[PSP PR #215](https://github.com/nasa/PSP/pull/215) Fix #214, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
-[osal PR #653](https://github.com/nasa/osal/pull/653)  
-[osal PR #646](https://github.com/nasa/osal/pull/646)  
+[sample_app PR #107](https://github.com/nasa/sample_app/pull/107) Fix #106, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
 
-[osal #650](https://github.com/nasa/osal/issues/650)  
+[sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37) Fix #36, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
+
+[osal PR #653](https://github.com/nasa/osal/pull/653) Fix #214, Refactor UT_SetForceFail to UT_SetDefaultReturnValue
+
+[osal PR #646](https://github.com/nasa/osal/pull/646) Fix #559, Rename set force fail
+
+[osal #650](https://github.com/nasa/osal/issues/650) OS_chmod is requiring read access
 
 
 
 ### @jphickey
 
-
-[cFE PR #690](https://github.com/nasa/cFE/pull/690)
+[cFE PR #690](https://github.com/nasa/cFE/pull/690) Fix #689, Align all software bus message definitions
 
 #### Fast Tracked
 
-[cFE PR #1000](https://github.com/nasa/cFE/pull/1000)
+[cFE PR #1000](https://github.com/nasa/cFE/pull/1000) Fix #999, Add flags parameter to module load
 
 ### @skliper
 
-[sch_lab PR #55](https://github.com/nasa/sch_lab/pull/55)
+[sch_lab PR #55](https://github.com/nasa/sch_lab/pull/55) Fix #54, Use MSG APIs
 
 
 # Invite list
