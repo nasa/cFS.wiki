@@ -1,7 +1,9 @@
 ## Announcements
 
 - FSW Workshop Coming up in February, Abstract due on **January 1st** <http://flightsoftware.jhuapl.edu/>
+  - Loking for cFS "townhall" ideas
 - Mailing List closing down on January 31st 2021
+- Ran out of "minutes" on Travis CI
 
 ## Integration Candidate
 
@@ -14,7 +16,7 @@ IC 2020-11-10:
 - to_lab <https://github.com/nasa/to_lab/pull/60>
 
 
-- FYI: Ran out of "minutes" on Travis CI
+
 
 ## Items for Discussion
 
