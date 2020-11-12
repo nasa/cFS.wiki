@@ -23,15 +23,15 @@ IC 2020-11-10:
 ### @zanzaben
 
 
-[cFE PR #1007](https://github.com/nasa/cFE/pull/1007)
-[PSP PR #215](https://github.com/nasa/PSP/pull/215)
-[sample_app PR #107](https://github.com/nasa/sample_app/pull/107)
-[sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37)
+[cFE PR #1007](https://github.com/nasa/cFE/pull/1007)  
+[PSP PR #215](https://github.com/nasa/PSP/pull/215)  
+[sample_app PR #107](https://github.com/nasa/sample_app/pull/107)  
+[sample_lib PR #37](https://github.com/nasa/sample_lib/pull/37)  
 
-[osal PR #653](https://github.com/nasa/osal/pull/653)
-[osal PR #646](https://github.com/nasa/osal/pull/646)
+[osal PR #653](https://github.com/nasa/osal/pull/653)  
+[osal PR #646](https://github.com/nasa/osal/pull/646)  
 
-[osal #650](https://github.com/nasa/osal/issues/650)
+[osal #650](https://github.com/nasa/osal/issues/650)  
 
 
 
