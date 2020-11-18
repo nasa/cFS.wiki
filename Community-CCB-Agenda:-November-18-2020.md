@@ -9,6 +9,10 @@ Running behind on this one, will combine with this week's merges.
 
 ## Items for Discussion
 
+### @skliper
+
+[ci_lab PR #63](https://github.com/nasa/ci_lab/pull/63) Fix #62, Apply message alignment pattern
+
 ### @jphickey
 
 [cFE PR #1003](https://github.com/nasa/cFE/pull/1003) Fix #663, more consistent use of data types
@@ -19,13 +23,11 @@ Running behind on this one, will combine with this week's merges.
 
 [cFE PR #1024](https://github.com/nasa/cFE/pull/1024) Fix #1023, correct stub appid parameter
 
-[osal PR #654](https://github.com/nasa/osal/pull/654)
-Fix #635, Reduce use of uint32, add more OSAL typedefs
-
 [osal PR #658](https://github.com/nasa/osal/pull/658)  Fix #663, more consistent use of data types
 
 [PSP PR #219](https://github.com/nasa/PSP/pull/219)  Fix #217, use size_t in PSP stubs
 
+[tblCRCTool PR #23](https://github.com/nasa/tblCRCTool/pull/23) Fix #3, use sizeof() for header sizes. 
 
 #### Fast Tracked
 
