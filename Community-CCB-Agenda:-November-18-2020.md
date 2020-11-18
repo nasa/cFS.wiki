@@ -42,6 +42,7 @@ Added:
 > Approved
 
 > Also discussed: Bootes bug found in testing: https://github.com/nasa/cFE/issues/995
+
 > Also discussed: VxWorks tickets: 
 https://github.com/nasa/PSP/pull/193
 https://github.com/nasa/osal/pull/599
