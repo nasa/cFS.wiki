@@ -54,7 +54,7 @@ Almost ready to merge
 ## @astrogeco
 
 - GitHub Action CI Replacement. No PR yet
-<https://github.com/astrogeco/cFS/runs/>
+<https://github.com/astrogeco/cFS/actions?query=workflow%3ABuild>
 
 
 # Invite list
