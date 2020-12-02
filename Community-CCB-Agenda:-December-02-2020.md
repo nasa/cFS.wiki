@@ -36,6 +36,7 @@ Almost ready to merge
 ### @zanzaben
 
 - [OSAL PR #663](https://github.com/nasa/osal/pull/663) fix #650 OS_chmod uses read or write access
+- [OSAL PR #665](https://github.com/nasa/osal/pull/665) fix #631 add new functional tests for OS_chmod
 
 ### @skliper
 
@@ -46,7 +47,7 @@ Almost ready to merge
 
 ### @jphickey
 
-- [cFE PR #1025](https://github.com/nasa/cFE/pull/1025) Fix #1021, pool buffer type #1025 
+- [cFE PR #1025](https://github.com/nasa/cFE/pull/1025) Fix #1021, pool buffer type #1025
 - [osal PR #666](https://github.com/nasa/osal/pull/666) Fix #648, 649, 664 - refactor all table array access
 
 
