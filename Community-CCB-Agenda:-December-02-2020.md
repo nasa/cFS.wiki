@@ -53,8 +53,9 @@ Almost ready to merge
 
 ## @astrogeco
 
-- GitHub Action CI Replacement. No PR yet
-<https://github.com/astrogeco/cFS/actions?query=workflow%3ABuild>
+- [cFS PR #159](https://github.com/nasa/cFS/pull/159) Migrate CI to GitHub Actions
+  - See <https://github.com/astrogeco/cFS/actions?query=workflow%3ABuild>
+  - Need to open related issue
 
 
 # Invite list
