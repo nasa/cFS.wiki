@@ -24,34 +24,35 @@ Almost ready to merge
 
 ### @acudmore
 
-- https://github.com/nasa/cFE/pull/1031
-- https://github.com/nasa/PSP/pull/220
-- https://github.com/nasa/osal/pull/661
+- [cFE PR #1031](https://github.com/nasa/cFE/pull/1031) Fix #914 - Add toolchain file for RTEMS 5.1/pc-rtems
+- [osal PR #661](https://github.com/nasa/osal/pull/661) Fix #608 - Add RTEMS 5.x support
+- [PSP PR #220](https://github.com/nasa/PSP/pull/220) Fix #197 - updated readme file for pc-rtems PSP and added a new readme file for RTEMS 5
 
 
 ## @klystron78
 
-- https://github.com/nasa/osal/pull/599
+- [OSAL PR #599](https://github.com/nasa/osal/pull/599) added vxworks7 support
 
 ### @zanzaben
 
-- https://github.com/nasa/osal/pull/663
+- [OSAL PR #663](https://github.com/nasa/osal/pull/663) fix #650 OS_chmod uses read or write access
 
 ### @skliper
 
-- https://github.com/nasa/cFE/pull/1015
-- https://github.com/nasa/sample_app/pull/112
-- https://github.com/nasa/sch_lab/pull/57
-- https://github.com/nasa/to_lab/pull/69
+- [cFE PR #1015](https://github.com/nasa/cFE/pull/1015) Fix# 1009, Apply consistent alignment pattern
+- [sample_app PR #112](https://github.com/nasa/sample_app/pull/112) Fix #110, Apply message alignment pattern
+- [sch_lab PR #57](https://github.com/nasa/sch_lab/pull/57) Fix #56, Apply alignment pattern #57
+- [to_lab PR #69](https://github.com/nasa/to_lab/pull/69) Fix #66, Implement message alignment pattern #69
 
 ### @jphickey
 
-- https://github.com/nasa/osal/pull/666
-- https://github.com/nasa/cFE/pull/1025
+- [cFE PR #1025](https://github.com/nasa/cFE/pull/1025) Fix #1021, pool buffer type #1025 
+- [osal PR #666](https://github.com/nasa/osal/pull/666) Fix #648, 649, 664 - refactor all table array access
+
 
 ## @astrogeco
 
-- GitHub Action CI Replacement 
+- GitHub Action CI Replacement
 
 
 # Invite list
