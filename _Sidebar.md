@@ -1,6 +1,6 @@
-[Upcoming Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-November-18-2020)
+[Upcoming Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-December-02-2020)
 
-[Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-November-12-2020)
+[Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-November-18-2020)
 ***
 [Latest Community Announcement](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020)
 ***
