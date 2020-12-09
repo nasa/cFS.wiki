@@ -9,7 +9,7 @@
 
 IC 2020-12-15
 
-- Bundle <
+- Bundle <https://github.com/nasa/cFS/pull/162/>
   - <https://github.com/nasa/cFE/pull/1047>  
   - <https://github.com/nasa/osal/pull/690>  
 
