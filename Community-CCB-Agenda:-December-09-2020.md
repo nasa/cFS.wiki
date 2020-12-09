@@ -27,30 +27,34 @@ Almost ready to merge
 ## @klystron78
 
 - [OSAL PR #599](https://github.com/nasa/osal/pull/599) added vxworks7 support
+> Approved
 
 ### @jphickey
 
 - [osal #660](https://github.com/nasa/osal/issues/660) OSAL does not build cleanly with conversion warnings enabled
-> Will need more discussion of impact, and also include JSC CCB reps in that discussion. Target that for upcoming week or so. Other notes (on ticket):
-> Customer also interested in addressing this
-> We should explicitly specify the flags and not be at the mercy of the compiler
+> Will need more discussion of impact, and also include JSC CCB reps in that discussion. Target that for upcoming week or so. Other notes (on ticket): 
+> Customer also interested in addressing this.
+> We should explicitly specify the flags and not be at the mercy of the compiler.
 > Can we get a count of how many changes we'd have to make?
-> IDEA: add clang tests to continuous integration
-
+> IDEA: add clang tests to continuous integration.
 - [osal PR #671](https://github.com/nasa/osal/pull/671) Fix #670, clean up task definitions in core test
-> 
-
+> Approved
 - [osal PR #675](https://github.com/nasa/osal/pull/675) Fix #410, breakup includes
+> Approved (some style edits noted by Jake)
 - [osal PR #676](https://github.com/nasa/osal/pull/676) Fix #642, synchronous task delete on POSIX
+> Approved
 - [osal PR #678](https://github.com/nasa/osal/pull/678) Fix #673 and #677, update global locks
-
+> Approved. Several points raised in discussion, see ticket.
 - [cFE PR #1043](https://github.com/nasa/cFE/pull/1043) Fix #1042, remove use of osapi-os-loader.h
+> Approved
 - [cFE PR #1038](https://github.com/nasa/cFE/pull/1038) Fix #952, OSAL module flags to permit app reload
+> Approved
 
 ## @astrogeco
 
 - [cFS PR #159](https://github.com/nasa/cFS/pull/159) Fix #161, Migrate to Github Actions
  See what builds look like at <https://github.com/astrogeco/cFS/actions>
+> Approved
 
 
 # Invite list
@@ -63,7 +67,7 @@ Almost ready to merge
   - Jonathan Wilmot (cFS Program Manager
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer)
+  - Dan Knutsen (cFS Developer) [P]
   - Jay Czarnecki (Software Process Imp)  [P]
   - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
@@ -72,7 +76,7 @@ Almost ready to merge
   - Steven Seeger  [P]
   - Jandlyn Bentley
   - Yasir Khan
-  - Eric Pollack 
+  - Eric Pollack  [P]
   - Ariel Adams  [P]
   - Alex Campbell  [P]
   - Alan Gibson
