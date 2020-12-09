@@ -18,9 +18,11 @@ Almost ready to merge
 ### @skliper
 
 - [cFE #1035](https://github.com/nasa/cFE/pull/1035) Fix 1034, Atomic type for SystemState
-
+> Approved
 - [osal PR #674](https://github.com/nasa/osal/pull/674) Fix #290, Remove obsolete printf tests *FastTrack*
+> FastTracked
 - [psp PR #223](https://github.com/nasa/PSP/pull/223) Fix #222, Remove obsolete OS_TaskRegister comment *FastTrack*
+> FastTracked
 
 ## @klystron78
 
@@ -28,9 +30,16 @@ Almost ready to merge
 
 ### @jphickey
 
-- [osal #660](https://github.com/nasa/osal/issue/660) OSAL does not build cleanly with conversion warnings enabled
+- [osal #660](https://github.com/nasa/osal/issues/660) OSAL does not build cleanly with conversion warnings enabled
+> Will need more discussion of impact, and also include JSC CCB reps in that discussion. Target that for upcoming week or so. Other notes (on ticket):
+> Customer also interested in addressing this
+> We should explicitly specify the flags and not be at the mercy of the compiler
+> Can we get a count of how many changes we'd have to make?
+> IDEA: add clang tests to continuous integration
 
 - [osal PR #671](https://github.com/nasa/osal/pull/671) Fix #670, clean up task definitions in core test
+> 
+
 - [osal PR #675](https://github.com/nasa/osal/pull/675) Fix #410, breakup includes
 - [osal PR #676](https://github.com/nasa/osal/pull/676) Fix #642, synchronous task delete on POSIX
 - [osal PR #678](https://github.com/nasa/osal/pull/678) Fix #673 and #677, update global locks
@@ -51,24 +60,24 @@ Almost ready to merge
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager) [P]
+  - Jonathan Wilmot (cFS Program Manager
   - Alan Cudmore (cFS Architect) [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer) [P]
+  - Dan Knutsen (cFS Developer)
   - Jay Czarnecki (Software Process Imp)  [P]
   - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo [P]
-  - Steven Seeger [P]
+  - Olanrewaju Amoo  [P]
+  - Steven Seeger  [P]
   - Jandlyn Bentley
   - Yasir Khan
-  - Eric Pollack [P]
-  - Ariel Adams [P]
-  - Alex Campbell [P]
+  - Eric Pollack 
+  - Ariel Adams  [P]
+  - Alex Campbell  [P]
   - Alan Gibson
-  - Rhonda Whitelocke (Code 372) [P]
-  - Elaine Gunter (Code 372)
+  - Rhonda Whitelocke (Code 372)  [P]
+  - Elaine Gunter (Code 372)  [P]
 
 ## NASA-JSC
 
@@ -79,14 +88,14 @@ Almost ready to merge
   - Tam Ngo, AES Lead
   - Carrejo, Daniel Systems
   - Schlesinger, Adam Avionics and Software
-  - Thad Fleming
+  - Thad Fleming [P]
   - Jonatahn Brandenburg
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]  
+  - Chris Knight(@CDKnight), SBN Developer & Researcher  [P]
   - Joseph (Pat) Castle
-  - Michael Scott
+  - Michael Scott  [P]
   - Craig Pires
 
 ## LaRC
@@ -97,7 +106,7 @@ Almost ready to merge
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice [P]
+  - Stefanie Justice
   - Lisa Vanderaar, Software lead
 
 ## GRC
@@ -105,7 +114,7 @@ Almost ready to merge
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing [P]
+  - Matt Grub, SmallSat baseline and build testing
 
 ## JHU-APL
 
