@@ -16,6 +16,10 @@ See PRs at <https://github.com/orgs/nasa/projects/4?card_filter_query=label%3Acc
 
 ## Items for Discussion
 
+### @CDKnight
+
+[cFE PR #1063](https://github.com/nasa/cFE/pull/1063) Fix #1062, Remove CFE_SB_TimeOut_t typedef 
+
 ### @skliper
 
 - [osal PR #720](https://github.com/nasa/osal/pull/720) Fix #606, Resolve cast-align error in VxWorks OS_TaskGetId_Impl
