@@ -9,7 +9,7 @@ IC 2021-01-05 (FastTrack)
 
 - Bundle <https://github.com/nasa/cFS/pull/172>
   - cFE <https://github.com/nasa/cFE/pull/1066>  
-  - osal <https://github.com/nasa/osal/pull/690>  
+  - osal <https://github.com/nasa/osal/pull/744>  
   - psp <https://github.com/nasa/PSP/pull/234>
 
 See PRs at <https://github.com/orgs/nasa/projects/4?card_filter_query=label%3Accb-fasttrack+label%3Aic-20210105>
@@ -18,7 +18,7 @@ See PRs at <https://github.com/orgs/nasa/projects/4?card_filter_query=label%3Acc
 
 ### @CDKnight
 
-[cFE PR #1063](https://github.com/nasa/cFE/pull/1063) Fix #1062, Remove CFE_SB_TimeOut_t typedef 
+[cFE PR #1063](https://github.com/nasa/cFE/pull/1063) Fix #1062, Remove CFE_SB_TimeOut_t typedef
 
 ### @skliper
 
