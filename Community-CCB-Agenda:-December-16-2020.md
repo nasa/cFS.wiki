@@ -29,14 +29,14 @@ Almost ready to merge
 
 ### @jphickey
 
-[osal PR #689](https://github.com/nasa/osal/pull/689) Fix #688, implement value check and bug report macros
+- [osal PR #689](https://github.com/nasa/osal/pull/689) Fix #688, implement value check and bug report macros
 
 
 ### @zanzaben
 
-[cFE PR #1046](https://github.com/nasa/cFE/pull/1046) Fix #1030, change test_MSG to UT_DisplayPkt #1046
+- [cFE PR #1046](https://github.com/nasa/cFE/pull/1046) Fix #1030, change test_MSG to UT_DisplayPkt #1046
 
-[osal PR #683](https://github.com/nasa/osal/pull/683) Fix #377, "OSAL select" functional tests
+- [osal PR #683](https://github.com/nasa/osal/pull/683) Fix #377, "OSAL select" functional tests
 
 
 ### @ArielAdams
