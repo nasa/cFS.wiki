@@ -18,6 +18,7 @@ See PRs at <https://github.com/orgs/nasa/projects/4?card_filter_query=label%3Acc
 
 ### @CDKnight
 
+[cFE PR #1061](https://github.com/nasa/cFE/pull/1061) fix #1055 - CFE_SB_ReceiveBuffer stub returns timeout or empty if buffer
 [cFE PR #1063](https://github.com/nasa/cFE/pull/1063) Fix #1062, Remove CFE_SB_TimeOut_t typedef
 
 ### @skliper
