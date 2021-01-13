@@ -19,6 +19,7 @@ IC 2021-01-12
 
 
 ### @zanzaben
+> All these Approved
 
 - [cFE PR #1053](https://github.com/nasa/cfe/issues/1053) Fix #1052, Refactor UT_ClearForceFail to UT_ClearDefaultReturnValue
 
@@ -35,8 +36,10 @@ IC 2021-01-12
 - [sample_app PR #116](https://github.com/nasa/sample_app/issues/116) Fix #115, Refactor UT_ClearForceFail to UT_ClearDefaultReturnValue
 
 - *MERGED* [OSAL PR #756](https://github.com/nasa/osal/issues/756) Fix #755, resolve subtasks not ending on time
+> Approved. Will have follow-up detailed review with Joe Hickey
 
 ### @skliper
+> All these Approved
 
 - [cFE Issue #905](https://github.com/nasa/cfe/issues/905) Fix #903, Add CFE_SB_GetUserData padding check
 
@@ -53,6 +56,7 @@ IC 2021-01-12
 - [OSAL PR #754](https://github.com/nasa/osal/issues/754) Fix #753, Remove UT_CheckForOpenSockets
 
 - [PSP PR #235](https://github.com/nasa/psp/issues/235) Fix #126, Refactor CFE_PSP_ModuleType_t enum
+> Approved with one change (Invalid should stay zero).
 
 - [cFS-GroundSystem PR #145](https://github.com/nasa/cfs-groundsystem/issues/145) Fix #144, Pad cmdUtil header to 64 bit boundary
 
@@ -65,18 +69,18 @@ IC 2021-01-12
 ### @jphickey
 
 - [cFE PR #1072](https://github.com/nasa/cfe/issues/1072) Fix #1070, patch PSP include directory reference
+> Approved
 
 - [cFE PR #1091](https://github.com/nasa/cfe/issues/1091) Fix #1090, UT event check bounds
-
-- [cFE PR #1092](https://github.com/nasa/cfe/issues/1092) Fix #1073, software bus locking
+> Approved
 
 - [osal PR #735](https://github.com/nasa/osal/issues/735) Fix #429, OS_time_t with single tick counter
+> Approved
 
-
-
-
-
-
+- [cFE PR #1092](https://github.com/nasa/cfe/issues/1092) Fix #1073, software bus locking
+> From ticket: The root cause of the mysterious message delivery issues was tracked down to inconsistent locking. When running on multi core systems a variety of buffer corruption issues were observed. This fix is really a rework of all CFE SB API implementations toward the goal of more consistent locking patterns to solve this issue. See ticket for description of this signifiant effort.
+Several discussion lints added to comment in ticket.
+Also link this to "SB: remove AppName (and PipeName?) from CFE_SB_PipeD_t #287"
 
 # Invite list
 
@@ -85,24 +89,25 @@ IC 2021-01-12
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager) [P]
-  - Alan Cudmore (cFS Architect) [P]
+  - Jonathan Wilmot (cFS Program Manager)
+  - Alan Cudmore (cFS Architect)  [P]
   - Gerardo Cruz-Ortiz (cFS Management) [P]
-  - Dan Knutsen (cFS Developer) [P]
+  - Dan Knutsen (cFS Developer)  [P]
   - Jay Czarnecki (Software Process Imp)  [P]
   - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
-  - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo [P]
-  - Steven Seeger [P]
+  - Anhelina Yurkova (cFS Test Automation)  [P]
+  - Olanrewaju Amoo  [P]
+  - Steven Seeger  [P]
   - Jandlyn Bentley
   - Yasir Khan
   - Eric Pollack [P]
-  - Ariel Adams [P]
-  - Alex Campbell [P]
+  - Ariel Adams  [P]
+  - Alex Campbell  [P]
   - Alan Gibson
-  - Rhonda Whitelocke (Code 372) [P]
-  - Elaine Gunter (Code 372)
+  - Emily Anderson  [P]
+  - Rhonda Whitelocke (Code 372)
+  - Elaine Gunter (Code 372) [P]
 
 ## NASA-JSC
 
@@ -118,7 +123,7 @@ IC 2021-01-12
 
 ## NASA-ARC
 
-  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]  
+  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
   - Joseph (Pat) Castle
   - Michael Scott
   - Craig Pires
@@ -131,7 +136,7 @@ IC 2021-01-12
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice [P]
+  - Stefanie Justice
   - Lisa Vanderaar, Software lead
 
 ## GRC
@@ -139,7 +144,7 @@ IC 2021-01-12
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing [P]
+  - Matt Grub, SmallSat baseline and build testing
 
 ## JHU-APL
 
