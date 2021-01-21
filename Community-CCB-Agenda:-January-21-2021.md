@@ -74,7 +74,8 @@ Pending
 > Approved
 
 > Added in meeting:
->[cFE PR #1102] (https://github.com/nasa/cFE/pull/1102) Fix #982, separate pipeinfo file data structure
+> [cFE PR #1102] (https://github.com/nasa/cFE/pull/1102) Fix #982, separate pipeinfo file data structure
+> Approved
 
 # Invite list
 
