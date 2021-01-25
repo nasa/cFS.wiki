@@ -73,10 +73,12 @@ Pending
 [tblcrctool PR #26](https://github.com/nasa/tblcrctool/issues/26) *FastTrack* Fix #15, Remove unimplemented crc cases
 > Approved
 
-> Added in meeting:
+### @jphickey
 
-[cFE PR #1102] (https://github.com/nasa/cFE/pull/1102) Fix #982, separate pipeinfo file data structure
+[cFE PR #1102](https://github.com/nasa/cFE/pull/1102) Fix #982, separate pipeinfo file data structure
+> Added in meeting,
 > Approved
+
 
 # Invite list
 
