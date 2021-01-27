@@ -6,7 +6,7 @@
 
 IC 2021-01-19
 
-We've Closed 85 Issues in the last two weeks!!!
+We've Closed 85 Issues in the last two weeks!!! Lots of FastTracked PRs look for items that are marked with both `CCB:FastTrack` and `IC:2021-01-19` labels
 
 [cFS Bundle](https://github.com/nasa/cFS/pull/177)
 
@@ -25,11 +25,37 @@ Combines:
   [elf2cfetbl](https://github.com/nasa/elf2cfetbl/issues/65)  
   [cFS-GroundSystem](https://github.com/nasa/cfs-groundsystem/issues/150)
 
+
 ## Items for Discussion
+
+### @zanzaben
+
+[osal PR #766](https://github.com/nasa/osal/issues/766) Fix #742, make sure all pointers are checked for null  
 
 ### @skliper
 
 [cFE PR #1083](https://github.com/nasa/cfe/issues/1083) Fix #793, Clarify restart/reload app behavior
+Code
+
+[cFE PR #1111](https://github.com/nasa/cfe/issues/1111) Fix #996, Remove CFE_PLATFORM_SB_MAX_PIPE_DEPTH in favor of OS_QUEUE_MAX_DEPTH  
+
+[cFE PR #1112](https://github.com/nasa/cfe/issues/1112)  Fix #997, Simplify UT_InitData SB setup
+
+[cFE PR #1113](https://github.com/nasa/cfe/issues/1113) Fix #1014, Remove Test_SB_Cmds_SubRptUnexpCmd
+
+[cFE PR #1114](https://github.com/nasa/cfe/issues/1114) Fix #1110, Remove unimplemented ES prototypes
+
+[cFE PR #1115](https://github.com/nasa/cfe/issues/1115) Fix #1071, Initialize Status in CFE_ES_WaitForSystemState  
+
+[cFE PR #1116](https://github.com/nasa/cfe/issues/1116) Fix #1069, Resolve mismatched types in SBR throttle  
+
+[cFE PR #1118](https://github.com/nasa/cfe/issues/1118) Fix #1032, Send->Write name update for SB write cmds  
+
+[cFE PR #1120](https://github.com/nasa/cfe/issues/1120) Fix #986, Remove unnecessary CFE_MSG_Init in TBL  
+
+[cFE PR #1121](https://github.com/nasa/cfe/issues/1121) Fix #780, Hex output for return checking ASSERTs  
+
+[cFE PR #1124](https://github.com/nasa/cfe/issues/1124) Fix #1036, Clear task data in EarlyInit and standardize name  
 
 [cFE PR #1125](https://github.com/nasa/cfe/issues/1125) Fix #1123, Convert global CFE_SB_Default_Qos to macro
 
@@ -39,14 +65,17 @@ Combines:
 
 [cFE PR #1129](https://github.com/nasa/cfe/issues/1129) Fix #609, Remove CFE_PLATFORM_EVS_LOG_ON undefined option to diasble log
 
-[cFE PR #1133](https://github.com/nasa/cfe/issues/1133) Fix #723, CFE_EVS_Register const correct and report truncation
-
 [cFE PR #1132](https://github.com/nasa/cfe/issues/1132) Fix #680, Remove table service exclusion logic
 
+[cFE PR #1133](https://github.com/nasa/cfe/issues/1133) Fix #723, CFE_EVS_Register const correct and report truncation
 
 
 
+### @jphickey
 
+[cFE PR #1136](https://github.com/nasa/cFE/pull/1136) Fix #1108, split resource id functions into module  
+
+[osal PR #768](https://github.com/nasa/osal/pull/768) Fix #602, bring OSAL code coverage back up to 100%
 
 
 # Invite list
