@@ -28,7 +28,9 @@ IC 2021-02-02 - In progress
 #### Merged - FastTracked
 
 [cFE PR #1147](https://github.com/nasa/cFE/pull/1147) Fix #1144, Add workflow action timeout
+
 [cFE PR #1146](https://github.com/nasa/cFE/pull/1146) Fix #1145, Update workflow action badge
+
 [cFE PR #1139](https://github.com/nasa/cfe/issues/1139) Fix #1070 for main branch (merge of 6.8.x after bookkeeping)
 
 ### @jphickey
