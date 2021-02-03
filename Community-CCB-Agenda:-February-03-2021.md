@@ -20,11 +20,6 @@ IC 2021-02-02 - In progress
 [PSP PR #247](https://github.com/nasa/psp/issues/247) Fix #210, Apply standard formatting
 > Approved
 
-[cFE PR #1148](https://github.com/nasa/cfe/issues/1148) Fix #139, Do file writes in background
-
-[cFE PR #1151](https://github.com/nasa/cfe/issues/1151) Fix #978, put task parameters into task record
-
-
 #### Merged - FastTracked
 
 [cFE PR #1147](https://github.com/nasa/cFE/pull/1147) Fix #1144, Add workflow action timeout
@@ -35,6 +30,12 @@ IC 2021-02-02 - In progress
 
 ### @jphickey
 
+[cFE PR #1148](https://github.com/nasa/cfe/issues/1148) Fix #139, Do file writes in background
+> Approved
+
+[cFE PR #1151](https://github.com/nasa/cfe/issues/1151) Fix #978, put task parameters into task record
+> Approved
+
 #### Merged - FastTracked
 
 [cFE PR #1142](https://github.com/nasa/cfe/issues/1142) Fix #1141, pipe name unset
@@ -43,22 +44,26 @@ IC 2021-02-02 - In progress
 ### ArielAdamsNasa
 
 [cFS PR #180](https://github.com/nasa/cfs/issues/180) Fix #178, Remove debug build in CodeQL
+> Approved
+
 [cFS PR #181](https://github.com/nasa/cfs/issues/181) Fix #179, Add main branch to pull.request for CodeQL
+> Approved
 
 ### astrogeco
 
 [PSP PR #242](https://github.com/nasa/PSP/pull/242) Fix #241, Add missing +dev to development version string
+> Approved
 
 ### Community Submissions
 
 [tblcrctool PR #24](https://github.com/nasa/tblcrctool/issues/24) Fix #19, Changed full word help option '-help' to '--help'
+> Approved
 
 [cFS-GroundSystem PR #137](https://github.com/nasa/cfs-groundsystem/issues/137) Fix #123, create package for cfs-groundsystem
+> Approved
 
 [to_lab PR #76](https://github.com/nasa/to_lab/issues/76) Fix #68, Remove end of function comments
-
-
-
+> Approved
 
 
 # Invite list
@@ -73,7 +78,7 @@ IC 2021-02-02 - In progress
   - Gerardo Cruz-Ortiz (cFS Management) [P]
   - Dan Knutsen (cFS Developer) [P]
   - Jay Czarnecki (Software Process Imp) [P]
-  - Beth Timmons (GSFC Apps)
+  - Beth Timmons (GSFC Apps) [P]
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
   - Olanrewaju Amoo [P]
