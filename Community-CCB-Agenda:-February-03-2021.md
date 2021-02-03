@@ -14,13 +14,13 @@ IC 2021-02-02 - In progress
 
 ### @skliper
 
+[ci_lab PR #70](https://github.com/nasa/ci_lab/issues/70) Fix #69, Add static analysis and format check
+> Approved
+[PSP PR #247](https://github.com/nasa/psp/issues/247) Fix #210, Apply standard formatting
+> Approved
 [cFE PR #1148](https://github.com/nasa/cfe/issues/1148) Fix #139, Do file writes in background
 
 [cFE PR #1151](https://github.com/nasa/cfe/issues/1151) Fix #978, put task parameters into task record
-
-[PSP PR #247](https://github.com/nasa/psp/issues/247) Fix #210, Apply standard formatting
-
-[ci_lab PR #70](https://github.com/nasa/ci_lab/issues/70) Fix #69, Add static analysis and format check
 
 
 #### Merged - FastTracked
@@ -34,6 +34,7 @@ IC 2021-02-02 - In progress
 #### Merged - FastTracked
 
 [cFE PR #1142](https://github.com/nasa/cfe/issues/1142) Fix #1141, pipe name unset
+> Approved
 
 ### ArielAdamsNasa
 
@@ -63,23 +64,23 @@ IC 2021-02-02 - In progress
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager)
+  - Jonathan Wilmot (cFS Program Manager) [P]
   - Alan Cudmore (cFS Architect) [P]
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer)
-  - Jay Czarnecki (Software Process Imp)
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer) [P]
+  - Jay Czarnecki (Software Process Imp) [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo
-  - Steven Seeger [P]
+  - Olanrewaju Amoo [P]
+  - Steven Seeger
   - Jandlyn Bentley
   - Yasir Khan
   - Eric Pollack [P]
   - Ariel Adams [P]
   - Alex Campbell [P]
   - Alan Gibson
-  - Emily Anderson
+  - Emily Anderson [P]
   - Rhonda Whitelocke (Code 372)
   - Elaine Gunter (Code 372) [P]
 
