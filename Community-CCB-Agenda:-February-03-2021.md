@@ -16,8 +16,10 @@ IC 2021-02-02 - In progress
 
 [ci_lab PR #70](https://github.com/nasa/ci_lab/issues/70) Fix #69, Add static analysis and format check
 > Approved
+
 [PSP PR #247](https://github.com/nasa/psp/issues/247) Fix #210, Apply standard formatting
 > Approved
+
 [cFE PR #1148](https://github.com/nasa/cfe/issues/1148) Fix #139, Do file writes in background
 
 [cFE PR #1151](https://github.com/nasa/cfe/issues/1151) Fix #978, put task parameters into task record
