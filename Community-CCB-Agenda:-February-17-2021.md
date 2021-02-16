@@ -1,0 +1,126 @@
+## Announcements
+
+- HUGE Kudos to Jake, Beth, Alan, and Jonathan for responding to some hard questions at our townhall last week.
+
+## Integration Candidate
+
+IC 2021-02-02 - COMPLETED
+
+[cFS Bundle](https://github.com/nasa/cFS/pull/182)
+- [cFE](https://github.com/nasa/cFE/pull/1150)
+- [osal](https://github.com/nasa/osal/pull/774)
+- [psp](https://github.com/nasa/PSP/pull/250)
+- [to_lab](https://github.com/nasa/to_lab/pull/84)
+- [tblcrctool](https://github.com/nasa/tblCRCTool/pull/35)
+
+
+## Items for Discussion
+
+### @zanzaben
+
+[cFE PR #1140](https://github.com/nasa/cfe/issues/1140) Fix #546 #547, api argument validation
+[cFE PR #1168](https://github.com/nasa/cfe/issues/1168) Fix #735, add comment if null terminated or not.
+
+[osal PR #794](https://github.com/nasa/osal/issues/794) Fix #779, Change global vars to not be hidden by local vars.
+[osal PR #813](https://github.com/nasa/osal/issues/813) Fix #798 #799, tests fail when no network
+[osal PR #816](https://github.com/nasa/osal/issues/816) Fix #752, Utilize UTASSERT_CASETYPE_NA to report OS_ERR_NOT_IMPLEMENTED
+
+#### Merged - FastTracked
+
+[cFE PR #1147](https://github.com/nasa/cFE/pull/1147) Fix #1144, Add workflow action timeout
+[cFE PR #1146](https://github.com/nasa/cFE/pull/1146) Fix #1145, Update workflow action badge
+[cFE PR #1139](https://github.com/nasa/cfe/issues/1139) Fix #1070 for main branch (merge of 6.8.x after bookkeeping)
+
+### @jphickey
+
+[cFE PR #1154](https://github.com/nasa/cfe/issues/1154) Fix #1020, refactor SB buffer descriptor object
+[cFE PR #1156](https://github.com/nasa/cfe/issues/1156) Fix #981, implement better filename parser
+[cFE PR #1158](https://github.com/nasa/cfe/issues/1158) Fix #790, allow directories and symlinks in FILELIST.
+
+#### Merged - FastTracked
+
+[cFE PR #1142](https://github.com/nasa/cfe/issues/1142) Fix #1141, pipe name unset
+
+### skliper
+
+[osal #787](https://github.com/nasa/osal/issues/787) Move general ASSERT* macros to ut_assert
+
+[osal #815](https://github.com/nasa/osal/issues/815)  Fix #814, UT Stub match macro behavior
+
+
+### Merged - FastTracked
+
+[cFE PR #1167](https://github.com/nasa/cFE/pull/1167) Fix #1166, Remove deployment guide reference
+
+
+# Invite list
+
+>  [P] = Present today
+
+## NASA-GSFC
+
+  - Jacob Hageman (cFS Framework Lead) [P]
+  - Jonathan Wilmot (cFS Program Manager)
+  - Alan Cudmore (cFS Architect) [P]
+  - Gerardo Cruz-Ortiz (cFS Management)
+  - Dan Knutsen (cFS Developer)
+  - Jay Czarnecki (Software Process Imp)
+  - Beth Timmons (GSFC Apps)
+  - Dwaine Molock (Project Developer)
+  - Anhelina Yurkova (cFS Test Automation) [P]
+  - Olanrewaju Amoo
+  - Steven Seeger [P]
+  - Jandlyn Bentley
+  - Yasir Khan
+  - Eric Pollack [P]
+  - Ariel Adams [P]
+  - Alex Campbell [P]
+  - Alan Gibson
+  - Emily Anderson
+  - Rhonda Whitelocke (Code 372)
+  - Elaine Gunter (Code 372) [P]
+
+## NASA-JSC
+
+  - Steve Duran, PSP and OSAL Developer
+  - Ron Maglothin, Lunar CATALYST Developer
+  - Allen Brown, AES Developer
+  - Thomas Brain, AES Integration
+  - Tam Ngo, AES Lead
+  - Carrejo, Daniel Systems
+  - Schlesinger, Adam Avionics and Software
+  - Thad Fleming
+  - Jonatahn Brandenburg
+
+## NASA-ARC
+
+  - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
+  - Joseph (Pat) Castle
+  - Michael Scott
+  - Craig Pires
+
+## LaRC
+
+  - Chris Thames, Lead/FSW Management
+  - Noah Ryan, Software Developer
+
+## MSFC
+
+  - Deanna Whitehead
+  - Stefanie Justice
+  - Lisa Vanderaar, Software lead
+
+## GRC
+  - Joe Hickey(@jphickey), cFS Developer [P]
+
+## IV&V
+
+  - Matt Grub, SmallSat baseline and build testing
+
+## JHU-APL
+
+  - Chris Monaco
+
+## Guests
+
+  - Dave McComas, NASA-GSFC Emeritus
