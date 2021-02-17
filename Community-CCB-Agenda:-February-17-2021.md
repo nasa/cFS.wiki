@@ -45,7 +45,12 @@ IC 2021-02-02 - COMPLETED
 
 [osal #787](https://github.com/nasa/osal/issues/787) Move general ASSERT* macros to ut_assert
 
-[osal #815](https://github.com/nasa/osal/issues/815)  Fix #814, UT Stub match macro behavior
+[osal #815](https://github.com/nasa/osal/issues/815) Fix #814, UT Stub match macro behavior
+
+[osal PR #818](https://github.com/nasa/osal/issues/818) Fix #817, Simplify name truncation in OS_CreateSocketName
+
+[cFS-Ground System PR #156](https://github.com/nasa/cfs-groundsystem/issues/156) Fix #155, Remove unnecessary type translations
+
 
 
 ### Merged - FastTracked
