@@ -37,9 +37,9 @@ IC 2021-02-02 - COMPLETED
 
 #### Merged - FastTracked
 
-[cFE PR #1147](https://github.com/nasa/cFE/pull/1147) Fix #1144, Add workflow action timeout
-[cFE PR #1146](https://github.com/nasa/cFE/pull/1146) Fix #1145, Update workflow action badge
-[cFE PR #1139](https://github.com/nasa/cfe/issues/1139) Fix #1070 for main branch (merge of 6.8.x after bookkeeping)
+[cFE PR #1147](https://github.com/nasa/cFE/pull/1147) Fix #1144, Add workflow action timeout  
+[cFE PR #1146](https://github.com/nasa/cFE/pull/1146) Fix #1145, Update workflow action badge  
+[cFE PR #1139](https://github.com/nasa/cfe/issues/1139) Fix #1070 for main branch (merge of 6.8.x after bookkeeping)  
 
 ### @jphickey
 
@@ -54,11 +54,11 @@ IC 2021-02-02 - COMPLETED
 
 #### Merged - FastTracked
 
-[cFE PR #1142](https://github.com/nasa/cfe/issues/1142) Fix #1141, pipe name unset
+[cFE PR #1142](https://github.com/nasa/cfe/issues/1142) Fix #1141, pipe name unset  
 
-[osal PR #811](https://github.com/nasa/osal/issues/811) Fix #809, cast args to printf in queue-test
+[osal PR #811](https://github.com/nasa/osal/issues/811) Fix #809, cast args to printf in queue-test  
 
-[osal PR #810](https://github.com/nasa/osal/issues/810) Fix #808, length-limited string length checks
+[osal PR #810](https://github.com/nasa/osal/issues/810) Fix #808, length-limited string length checks  
 
 ### skliper
 
@@ -79,42 +79,41 @@ IC 2021-02-02 - COMPLETED
 
 ### Merged - FastTracked
 
-[cFE PR #1167](https://github.com/nasa/cfe/issues/1167) Fix #1166, Remove deployment guide reference
+[cFE PR #1167](https://github.com/nasa/cfe/issues/1167) Fix #1166, Remove deployment guide reference  
 
-[cFE PR #1167](https://github.com/nasa/cFE/pull/1167) Fix #1166, Remove deployment guide reference
+[cFE PR #1167](https://github.com/nasa/cFE/pull/1167) Fix #1166, Remove deployment guide reference  
 
-[cFE PR #1163](https://github.com/nasa/cFE/pull/1163) Fix #1162, Add CodeQL analysis to workflow
+[cFE PR #1163](https://github.com/nasa/cFE/pull/1163) Fix #1162, Add CodeQL analysis to workflow  
 
+[osal PR #789](https://github.com/nasa/osal/issues/789) Fix #788, Resolve coercion alters value warnings  
 
-[osal PR #789](https://github.com/nasa/osal/issues/789) Fix #788, Resolve coercion alters value warnings
+[osal PR #807](https://github.com/nasa/osal/issues/807) Fix #805, Null terminate when using strncpy  
 
-[osal PR #807](https://github.com/nasa/osal/issues/807) Fix #805, Null terminate when using strncpy
+[osal PR #800](https://github.com/nasa/osal/issues/800) Fix #796, Update os-impl-no-sockets.c to match APIs  
 
-[osal PR #800](https://github.com/nasa/osal/issues/800) Fix #796, Update os-impl-no-sockets.c to match APIs
+[osal PR #801](https://github.com/nasa/osal/issues/801) Fix #797, Update os-impl-no-symtab.c to match APIs  
 
-[osal PR #801](https://github.com/nasa/osal/issues/801) Fix #797, Update os-impl-no-symtab.c to match APIs
+[osal PR #778](https://github.com/nasa/osal/issues/778) Fix #777, Static allocation of DummyVec in OSC_INUM_TO_IVEC stub  
 
-[osal PR #778](https://github.com/nasa/osal/issues/778) Fix #777, Static allocation of DummyVec in OSC_INUM_TO_IVEC stub
+[osal PR #792](https://github.com/nasa/osal/issues/792) Fix #790, Return status from OS_ConsoleAPI_Init  
 
-[osal PR #792](https://github.com/nasa/osal/issues/792) Fix #790, Return status from OS_ConsoleAPI_Init
+[osal PR #804](https://github.com/nasa/osal/pull/804)Fix #803, Add check of semaphore to avoid unreachable code in posix OS_BinSemCreate_Impl  
 
-[osal PR #804](https://github.com/nasa/osal/pull/804)Fix #803, Add check of semaphore to avoid unreachable code in posix OS_BinSemCreate_Impl
+[osal PR #802](https://github.com/nasa/osal/pull/802) Fix #793, Remove unreachable code in OS_SocketOpen_Impl for BSD socket  
 
-[osal PR #802](https://github.com/nasa/osal/pull/802) Fix #793, Remove unreachable code in OS_SocketOpen_Impl for BSD socket
+[osal PR #784](https://github.com/nasa/osal/pull/784) Fix #783, Initialize locals flagged in static analysis  
 
-[osal PR #784](https://github.com/nasa/osal/pull/784) Fix #783, Initialize locals flagged in static analysis
+[osal PR #782](https://github.com/nasa/osal/pull/782) Fix #781, Terminate UT macro variadic lists  
 
-[osal PR #782](https://github.com/nasa/osal/pull/782) Fix #781, Terminate UT macro variadic lists
+[osal PR #776](https://github.com/nasa/osal/pull/776) Fix #775, Add CodeQL analysis to workflow  
 
-[osal PR #776](https://github.com/nasa/osal/pull/776) Fix #775, Add CodeQL analysis to workflow
+[osal PR #786](https://github.com/nasa/osal/pull/786) Fix #785, Clean commented out code  
 
-[osal PR #786](https://github.com/nasa/osal/pull/786) Fix #785, Clean commented out code
+[osal PR #773](https://github.com/nasa/osal/issues/773) Fix #769, Apply standard formatting  
 
-[osal PR #773](https://github.com/nasa/osal/issues/773) Fix #769, Apply standard formatting
+[osal PR #772](https://github.com/nasa/osal/issues/772) Fix #771, Add workflow timeout and format check  
 
-[osal PR #772](https://github.com/nasa/osal/issues/772) Fix #771, Add workflow timeout and format check
-
-[cFS-GroundSystem #158](https://github.com/nasa/cfs-groundsystem/issues/158) Fix #157, Apply formatting
+[cFS-GroundSystem #158](https://github.com/nasa/cfs-groundsystem/issues/158) Fix #157, Apply formatting  
 
 # Invite list
 
