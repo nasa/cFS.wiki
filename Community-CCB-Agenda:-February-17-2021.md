@@ -21,13 +21,17 @@ IC 2021-02-02 - COMPLETED
 ### @zanzaben
 
 [cFE PR #1140](https://github.com/nasa/cfe/issues/1140) Fix #546 #547, api argument validation
-> Alex said this is not ready for review yet (removed CCB:Ready tag in meeting). Provided quick summary of his analysis / needed changes.
+> Alex said this is not ready for review yet - removed CCB:Ready tag in meeting . Provided quick summary of his analysis / needed changes.
+
 [cFE PR #1168](https://github.com/nasa/cfe/issues/1168) Fix #735, add comment if null terminated or not.
 > From ticket: Follow on with architectural discussion: "do we want follow the same pattern everywhere?" - Current rule: anything inside a message DOES NOT have to be null terminated because we can't control them. - Open new issues based on findings from this.
+
 [osal PR #794](https://github.com/nasa/osal/issues/794) Fix #779, Change global vars to not be hidden by local vars.
 > Approved.
+
 [osal PR #813](https://github.com/nasa/osal/issues/813) Fix #798 #799, tests fail when no network
 > Approved (squash the "752" commit).
+
 [osal PR #816](https://github.com/nasa/osal/issues/816) Fix #752, Utilize UTASSERT_CASETYPE_NA to report OS_ERR_NOT_IMPLEMENTED
 > Approved. 
 
