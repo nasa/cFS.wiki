@@ -45,8 +45,10 @@ IC 2021-02-02 - COMPLETED
 
 [cFE PR #1154](https://github.com/nasa/cfe/issues/1154) Fix #1020, refactor SB buffer descriptor object
 > Approved.
+
 [cFE PR #1156](https://github.com/nasa/cfe/issues/1156) Fix #981, implement better filename parser
 > Approved.
+
 [cFE PR #1158](https://github.com/nasa/cfe/issues/1158) Fix #790, allow directories and symlinks in FILELIST.
 > Approved.
 
@@ -60,12 +62,16 @@ IC 2021-02-02 - COMPLETED
 
 [osal #787](https://github.com/nasa/osal/issues/787) Move general ASSERT* macros to ut_assert
 > Approved.
+
 [osal #815](https://github.com/nasa/osal/issues/815) Fix #814, UT Stub match macro behavior
 > Approved.
+
 [osal PR #818](https://github.com/nasa/osal/issues/818) Fix #817, Simplify name truncation in OS_CreateSocketName
 > Approved.
+
 [cFS-Ground System PR #156](https://github.com/nasa/cfs-groundsystem/issues/156) Fix #155, Remove unnecessary type translations
 > Approved.
+
 (https://github.com/nasa/osal/pull/820/files) Fix #819, Remove redundant logic #820
 > Added in meeting. Approved.
 
