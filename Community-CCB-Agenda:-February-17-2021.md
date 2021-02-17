@@ -1,6 +1,8 @@
 ## Announcements
 
-- HUGE Kudos to Jake, Beth, Alan, and Jonathan for responding to some hard questions at our townhall last week.
+- HUGE Kudos to Jake, Beth, Alan, Jonathan, and Joe for responding to some hard questions at our townhall last week.
+- What stood out to you about the workshop or the townhall in relation to cFS? What can we improve on?
+- Next constellation: Draco! 
 
 ## Integration Candidate
 
