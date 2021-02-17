@@ -21,11 +21,15 @@ IC 2021-02-02 - COMPLETED
 ### @zanzaben
 
 [cFE PR #1140](https://github.com/nasa/cfe/issues/1140) Fix #546 #547, api argument validation
+> Alex said this is not ready for review yet (removed CCB:Ready tag in meeting). Provided quick summary of his analysis / needed changes.
 [cFE PR #1168](https://github.com/nasa/cfe/issues/1168) Fix #735, add comment if null terminated or not.
-
+> From ticket: Follow on with architectural discussion: "do we want follow the same pattern everywhere?" - Current rule: anything inside a message DOES NOT have to be null terminated because we can't control them. - Open new issues based on findings from this.
 [osal PR #794](https://github.com/nasa/osal/issues/794) Fix #779, Change global vars to not be hidden by local vars.
+> Approved.
 [osal PR #813](https://github.com/nasa/osal/issues/813) Fix #798 #799, tests fail when no network
+> Approved (squash the "752" commit).
 [osal PR #816](https://github.com/nasa/osal/issues/816) Fix #752, Utilize UTASSERT_CASETYPE_NA to report OS_ERR_NOT_IMPLEMENTED
+> Approved. 
 
 #### Merged - FastTracked
 
@@ -36,8 +40,11 @@ IC 2021-02-02 - COMPLETED
 ### @jphickey
 
 [cFE PR #1154](https://github.com/nasa/cfe/issues/1154) Fix #1020, refactor SB buffer descriptor object
+> Approved.
 [cFE PR #1156](https://github.com/nasa/cfe/issues/1156) Fix #981, implement better filename parser
+> Approved.
 [cFE PR #1158](https://github.com/nasa/cfe/issues/1158) Fix #790, allow directories and symlinks in FILELIST.
+> Approved.
 
 #### Merged - FastTracked
 
@@ -48,13 +55,15 @@ IC 2021-02-02 - COMPLETED
 ### skliper
 
 [osal #787](https://github.com/nasa/osal/issues/787) Move general ASSERT* macros to ut_assert
-
+> Approved.
 [osal #815](https://github.com/nasa/osal/issues/815) Fix #814, UT Stub match macro behavior
-
+> Approved.
 [osal PR #818](https://github.com/nasa/osal/issues/818) Fix #817, Simplify name truncation in OS_CreateSocketName
-
+> Approved.
 [cFS-Ground System PR #156](https://github.com/nasa/cfs-groundsystem/issues/156) Fix #155, Remove unnecessary type translations
-
+> Approved.
+(https://github.com/nasa/osal/pull/820/files) Fix #819, Remove redundant logic #820
+> Added in meeting. Approved.
 
 ### Merged - FastTracked
 
@@ -87,15 +96,15 @@ IC 2021-02-02 - COMPLETED
 ## NASA-GSFC
 
   - Jacob Hageman (cFS Framework Lead) [P]
-  - Jonathan Wilmot (cFS Program Manager)
+  - Jonathan Wilmot (cFS Program Manager) [P]
   - Alan Cudmore (cFS Architect) [P]
-  - Gerardo Cruz-Ortiz (cFS Management)
-  - Dan Knutsen (cFS Developer)
-  - Jay Czarnecki (Software Process Imp)
+  - Gerardo Cruz-Ortiz (cFS Management) [P]
+  - Dan Knutsen (cFS Developer) [P]
+  - Jay Czarnecki (Software Process Imp) [P]
   - Beth Timmons (GSFC Apps)
   - Dwaine Molock (Project Developer)
   - Anhelina Yurkova (cFS Test Automation) [P]
-  - Olanrewaju Amoo
+  - Olanrewaju Amoo [P]
   - Steven Seeger [P]
   - Jandlyn Bentley
   - Yasir Khan
@@ -103,9 +112,9 @@ IC 2021-02-02 - COMPLETED
   - Ariel Adams [P]
   - Alex Campbell [P]
   - Alan Gibson
-  - Emily Anderson
+  - Emily Anderson [P]
   - Rhonda Whitelocke (Code 372)
-  - Elaine Gunter (Code 372) [P]
+  - Elaine Gunter (Code 372)
 
 ## NASA-JSC
 
@@ -123,7 +132,7 @@ IC 2021-02-02 - COMPLETED
 
   - Chris Knight(@CDKnight), SBN Developer & Researcher [P]
   - Joseph (Pat) Castle
-  - Michael Scott
+  - Michael Scott [P]
   - Craig Pires
 
 ## LaRC
@@ -134,7 +143,7 @@ IC 2021-02-02 - COMPLETED
 ## MSFC
 
   - Deanna Whitehead
-  - Stefanie Justice
+  - Stefanie Justice [P]
   - Lisa Vanderaar, Software lead
 
 ## GRC
@@ -142,7 +151,7 @@ IC 2021-02-02 - COMPLETED
 
 ## IV&V
 
-  - Matt Grub, SmallSat baseline and build testing
+  - Matt Grub, SmallSat baseline and build testing [P]
 
 ## JHU-APL
 
