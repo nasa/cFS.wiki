@@ -18,33 +18,49 @@ IC 2021-02-23 - IN PROGRESS
 
 ### @skliper
 
-[cFE PR #1178](https://github.com/nasa/cFE/pull/1178) Fix #1153, Remove logic based on LogEnabled status
+[cFE PR #1178](https://github.com/nasa/cFE/pull/1178) Fix #1153, Remove logic based on LogEnabled status  
 
-[cFE PR #935](https://github.com/nasa/cFE/pull/935) *Community Contribution* - Fix #922, Update cfe_error.h to use the CFE_Status_t type
+[cFE PR #935](https://github.com/nasa/cFE/pull/935) *Community Contribution* - Fix #922, Update cfe_error.h to use the CFE_Status_t type  
 
-[osal PR #826](https://github.com/nasa/osal/pull/826) Fix #795, Add uncovered vxworks source files to coverage statistics
+[osal PR #826](https://github.com/nasa/osal/pull/826) Fix #795, Add uncovered vxworks source files to coverage statistics  
 
-[PSP #246](https://github.com/nasa/psp/issues/246) C++ comment style and commented out code violations
+[PSP #246](https://github.com/nasa/psp/issues/246) C++ comment style and commented out code violations  
+
+#### FastTracked
+
+[cFE PR #1173](https://github.com/nasa/cfe/issues/1173) Fix #1172, Update to use Ut_Stub_CheckDefaultReturnValue API  
+
+[cFE PR #1175](https://github.com/nasa/cfe/issues/1175) Fix #1160, Shorten task info default filename  
+
+[osal PR #822](https://github.com/nasa/osal/issues/822)  Fix #770, Remove deprecated elements  
+
+[osal PR #823](https://github.com/nasa/osal/issues/823) Fix #737, UT_Stub_CheckForceFail -> UT_Stub_CheckDefaultReturnValue  
+
 
 
 ### @zanzaben
 
-[cFE PR #1140](https://github.com/nasa/cfe/issues/1140) Fix #546 #547, api argument validation
+[cFE PR #1140](https://github.com/nasa/cfe/issues/1140) Fix #546 #547, api argument validation  
 
-[osal PR #827](https://github.com/nasa/osal/pull/827) Fix #780, restrict permissions on file create
+[osal PR #827](https://github.com/nasa/osal/pull/827) Fix #780, restrict permissions on file create  
 
-[cFS PR #1179](https://github.com/nasa/cfe/pull/1179) Fix #1149, remove `cfeesugshellsrv` from user guide
+[cFE PR #1179](https://github.com/nasa/cfe/pull/1179) Fix #1149, remove `cfeesugshellsrv` from user guide  
 
+#### FastTracked
+
+[osal PR #829](https://github.com/nasa/osal/issues/829) Fix #828, fix comment style  
+
+[elf2cfetbl PR #71](https://github.com/nasa/elf2cfetbl/issues/71) Fix #70, fix comment stlye  
 
 ### @jphickey
 
-[osal PR #824](https://github.com/nasa/osal/pull/824) Fix #821, add accessor functions for version strings
+[osal PR #824](https://github.com/nasa/osal/pull/824) Fix #821, add accessor functions for version strings  
 
 ### @ArielAdamsNASA
 
-[cFS PR #195](https://github.com/nasa/cFS/pull/195) Fix #194, Create Contributing.md
+[cFS PR #195](https://github.com/nasa/cFS/pull/195) Fix #194, Create   Contributing.md
 
-[cFS PR #197](https://github.com/nasa/cFS/pull/197) Fix #196, Update the Security Policy
+[cFS PR #197](https://github.com/nasa/cFS/pull/197) Fix #196, Update the Security Policy  
 
 
 # Invite list
