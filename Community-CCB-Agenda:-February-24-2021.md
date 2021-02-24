@@ -2,10 +2,10 @@
 
 IC 2021-02-23 - IN PROGRESS
 
-[cFS Bundle](https://github.com/nasa/cFS/pull/193)
-- [cFE](https://github.com/nasa/cFE/pull/1171)
-- [osal](https://github.com/nasa/osal/pull/830)
-- [cFS-GroundSystem](https://github.com/nasa/cFS-GroundSystem/pull/162)
+[cFS Bundle PR #193](https://github.com/nasa/cFS/pull/193)
+- [cFE PR #1171](https://github.com/nasa/cFE/pull/1171)
+- [osal PR #830](https://github.com/nasa/osal/pull/830)
+- [cFS-GroundSystem PR #162](https://github.com/nasa/cFS-GroundSystem/pull/162)
 
 ### Conflicts
 
