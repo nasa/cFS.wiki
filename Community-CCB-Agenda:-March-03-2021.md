@@ -11,6 +11,7 @@ IC 2021-03-02 - IN PROGRESS
 
 ## Items for Discussion
 
+
 ### @jphickey
 
 [cFE PR #1159](https://github.com/nasa/cfe/pull/1159)  Fix #979, add fields to task info struct  
@@ -33,6 +34,12 @@ IC 2021-03-02 - IN PROGRESS
 [PSP PR #253](https://github.com/nasa/psp/issues/253) Fix #246, fix comment style   
 
 [tblcrctool PR #37](https://github.com/nasa/tblcrctool/pull/37) Fix #36, handle read failure  
+
+[tblCRCTool PR #39](https://github.com/nasa/tblCRCTool/pull/39)  Fix #38, Handle lseek error   
+
+### @arieladams
+
+[cFS PR #202](https://github.com/nasa/cFS/pull/202)  Fix #201, Create Changelog GitHub Actions Workflow   
 
 
 
