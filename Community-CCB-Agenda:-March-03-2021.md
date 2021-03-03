@@ -21,7 +21,7 @@ IC 2021-03-02 - IN PROGRESS
 > Approved    
 
 [cFE PR #1203](https://github.com/nasa/cfe/pull/1203) Fix #972, reorganize directory structure    
-> current
+> Substantial. Discussed sequence for merging this: do as a discrete event. Will plan/manage via splinter. Asked members to comment on this PR if you want to be included in the meeting discussion at https://github.com/nasa/cfe/pull/1203.
 
 [PSP PR #255](https://github.com/nasa/PSP/pull/255) Fix #254, use CMake to publish interface details  
 > Approved  
@@ -52,7 +52,7 @@ IC 2021-03-02 - IN PROGRESS
 ### @arieladams
 
 [cFS PR #202](https://github.com/nasa/cFS/pull/202)  Fix #201, Create Changelog GitHub Actions Workflow   
-
+> deferred to next week
 
 
 # Invite list
