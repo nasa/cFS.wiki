@@ -7,10 +7,7 @@ IC 2021-03-02 - IN PROGRESS
 - [osal PR #835](https://github.com/nasa/osal/pull/835)
 - [elf2cfetbl #72](https://github.com/nasa/elf2cfetbl/pull/72)
 
-
-
 ## Items for Discussion
-
 
 ### @jphickey
 
@@ -18,11 +15,13 @@ IC 2021-03-02 - IN PROGRESS
 > Approved  
 
 [cFE PR #1174](https://github.com/nasa/cfe/pull/1174) Fix #1170, refactor target config objects
+> Approved. Discussion/comments on future direction doc'ed in the ticket.    
+
+[cFE PR #1197](https://github.com/nasa/cfe/pull/1197) Fix #1189, correct compiler warnings
 > Approved    
 
-[cFE PR #1197](https://github.com/nasa/cfe/pull/1197) Fix #1189, correct compiler warnings  
-
 [cFE PR #1203](https://github.com/nasa/cfe/pull/1203) Fix #972, reorganize directory structure    
+> current
 
 [PSP PR #255](https://github.com/nasa/PSP/pull/255) Fix #254, use CMake to publish interface details  
 > Approved  
@@ -31,7 +30,6 @@ IC 2021-03-02 - IN PROGRESS
 > Approved (note: follows pattern implemented in nasa/osal#824)
 
 ### @zanzaben
-
 
 [cFE PR #1169](https://github.com/nasa/cfe/pull/1169) Fix #1165, remove configs about shells  
 > Approved  
@@ -46,6 +44,7 @@ IC 2021-03-02 - IN PROGRESS
 > Approved   
 
 [tblcrctool PR #37](https://github.com/nasa/tblcrctool/pull/37) Fix #36, handle read failure  
+> TBD
 
 [tblCRCTool PR #39](https://github.com/nasa/tblCRCTool/pull/39)  Fix #38, Handle lseek error
 > Approved with changes. Captured in ticket: add exit 1 instead since exit 0 means success, open new issue. Conversation about using strerror. Does it make sense to check against the desired offset instead?. Use oft instead of int when checking the output. 
