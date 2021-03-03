@@ -22,6 +22,10 @@ IC 2021-03-02 - IN PROGRESS
 
 [cFE PR #1203](https://github.com/nasa/cfe/pull/1203) Fix #972, reorganize directory structure    
 
+[PSP PR #255](https://github.com/nasa/PSP/pull/255) Fix #254, use CMake to publish interface details  
+
+[PSP PR #257](https://github.com/nasa/PSP/pull/257) Fix #256, add PSP version API   
+
 ### @zanzaben
 
 
