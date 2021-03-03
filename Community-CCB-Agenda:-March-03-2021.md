@@ -44,7 +44,7 @@ IC 2021-03-02 - IN PROGRESS
 > Approved   
 
 [tblcrctool PR #37](https://github.com/nasa/tblcrctool/pull/37) Fix #36, handle read failure  
-> TBD
+> Approved   
 
 [tblCRCTool PR #39](https://github.com/nasa/tblCRCTool/pull/39)  Fix #38, Handle lseek error
 > Approved with changes. Captured in ticket: add exit 1 instead since exit 0 means success, open new issue. Conversation about using strerror. Does it make sense to check against the desired offset instead?. Use oft instead of int when checking the output. 
