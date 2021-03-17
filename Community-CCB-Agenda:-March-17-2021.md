@@ -17,10 +17,15 @@
 > all these Fasttracked
 
 [osal PR #890](https://github.com/nasa/osal/issues/890) Fix #875, Move copyblock size to define
+
 [osal PR #891](https://github.com/nasa/osal/issues/891) Fix #873, Remove rogue while loop in OS_DeleteAllObjects
+
 [osal PR #892](https://github.com/nasa/osal/issues/892) Fix #868, Use quotes for local includes
+
 [osal PR #894](https://github.com/nasa/osal/issues/894) _FastTrack_ Fix #854, Const correct input pointers
+
 [osal PR #895](https://github.com/nasa/osal/issues/895) _FastTrack_ Fix #851, Remove duplicate network prototypes
+
 [osal PR #896](https://github.com/nasa/osal/issues/896) _FastTrack_ Fix #842, Remove NULL redefine
 
 ### Other Items
