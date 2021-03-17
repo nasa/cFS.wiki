@@ -15,6 +15,7 @@
 
 ### cFS-38 Related Items
 > all these Fasttracked
+
 [osal PR #890](https://github.com/nasa/osal/issues/890) Fix #875, Move copyblock size to define
 [osal PR #891](https://github.com/nasa/osal/issues/891) Fix #873, Remove rogue while loop in OS_DeleteAllObjects
 [osal PR #892](https://github.com/nasa/osal/issues/892) Fix #868, Use quotes for local includes
