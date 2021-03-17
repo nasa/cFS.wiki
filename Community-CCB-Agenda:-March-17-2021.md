@@ -1,5 +1,7 @@
 # Announcements
+
 - Directory Refactor and standard-style changes are in cFE!! Thanks to everyone who attended the splinter last week!
+
   - @jphickey, @skliper, @acudmore, @dmcomas, @zanzaben, @jwilmot, @mattgrubb and many others!
   - Creating two new tags as snapshots to help with the transition post directory change and post format change: cFE v7.0.0-eval-1 and eval-2
 
@@ -53,7 +55,11 @@
 
 ## @zanzaben
 
+[cFE PR #1193](https://github.com/nasa/cfe/issues/1193) Fix #1033, remove false child tasks statement.
+
 [cFE PR #1220](https://github.com/nasa/cfe/issues/1220) Fix #590, Clarify the documentation on SB MsgId
+
+[osal PR #840](https://github.com/nasa/osal/issues/840) Fix #416, add shell functional test
 
 [osal PR #914](https://github.com/nasa/osal/issues/914) Fix #752, Utilize UTASSERT_CASETYPE_NA to report OS_ERR_NOT_IMPLEMENTED
 
@@ -114,9 +120,27 @@
 
 ### Contributing Guides
 
-[cfe](https://github.com/nasa/cfe/issues/1227) [osal](https://github.com/nasa/osal/issues/912) [psp](https://github.com/nasa/psp/issues/271)
+[cfe PR #1227](https://github.com/nasa/cfe/issues/1227)
 
-[tblcrctool](https://github.com/nasa/tblcrctool/issues/47) [elf2cfetbl](https://github.com/nasa/elf2cfetbl/issues/77) [cfs-groundsystem](https://github.com/nasa/cfs-groundsystem/issues/170) [sample_app](https://github.com/nasa/sample_app/issues/136) [sample_lib](https://github.com/nasa/sample_lib/issues/53) [sch_lab](https://github.com/nasa/sch_lab/issues/73) [to_lab](https://github.com/nasa/to_lab/issues/94) [ci_lab](https://github.com/nasa/ci_lab/issues/81)
+[osal PR #912](https://github.com/nasa/osal/issues/912)
+
+[psp PR #271](https://github.com/nasa/psp/issues/271)
+
+[sample_app PR #136](https://github.com/nasa/sample_app/issues/136)
+
+[sample_lib PR #53](https://github.com/nasa/sample_lib/issues/53)
+
+[sch_lab PR #73](https://github.com/nasa/sch_lab/issues/73)
+
+[to_lab PR #94](https://github.com/nasa/to_lab/issues/94)
+
+[ci_lab PR #81](https://github.com/nasa/ci_lab/issues/81)
+
+[tblcrctool PR #47](https://github.com/nasa/tblcrctool/issues/47)
+
+[elf2cfetbl PR #77](https://github.com/nasa/elf2cfetbl/issues/77)
+
+[cfs-groundsystem PR #170](https://github.com/nasa/cfs-groundsystem/issues/170)
 
 # Invite list
 
