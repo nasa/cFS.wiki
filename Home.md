@@ -42,4 +42,8 @@ The CCB process is explained in the link below
 
 - [The-cFS-CCB-Process](https://github.com/nasa/cFS/wiki/The-cFS-CCB-Process)
 
-### Merge process
+### Merge Process
+
+The merge process is explained in the Contributing Guide linked below
+
+- [Pull Request section of the Contributing Guide](https://github.com/nasa/cFS/blob/main/CONTRIBUTING.md#pull-requests)
