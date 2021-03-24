@@ -19,12 +19,14 @@ IC:2021-03-23 Includes:
 ## @zanzaben
 
 [cFE PR #1242](https://github.com/nasa/cfe/issues/1242) Fix #1223, shorten TestRunner function name  
-
+> Approved 
 
 ## @skliper
 
-[osal PR #878](https://github.com/nasa/osal/issues/878) Fix #843, remove BIG/LITTLE bit order macros  
+[osal PR #878](https://github.com/nasa/osal/issues/878) Fix #843, remove BIG/LITTLE bit order macros
+> Approved (dev=@jphickey)  
 [osal PR #923](https://github.com/nasa/osal/issues/923) Fix #831, Finish os-impl-bsd-socket.c coverage testing
+> Approved
 
 ## @ejtimmon
 
@@ -50,7 +52,7 @@ IC:2021-03-23 Includes:
 
 > [P] = Present today
 
-## NASA-GSFC
+## NASA-GSFC 13
 
 - Jacob Hageman (cFS Framework Lead) [P]
 - Jonathan Wilmot (cFS Program Manager)
@@ -61,17 +63,17 @@ IC:2021-03-23 Includes:
 - Beth Timmons (GSFC Apps) [P]
 - Dwaine Molock (Project Developer)
 - Anhelina Yurkova (cFS Test Automation) [P]
-- Olanrewaju Amoo [P]
-- Steven Seeger [P]
+- Olanrewaju Amoo 
+- Steven Seeger 
 - Jandlyn Bentley
 - Yasir Khan
-- Eric Pollack [P]
+- Eric Pollack 
 - Ariel Adams [P]
-- Alex Campbell
+- Alex Campbell [P]
 - Alan Gibson
-- Emily Anderson
+- Emily Anderson [P]
 - Rhonda Whitelocke (Code 372)
-- Elaine Gunter (Code 372)
+- Elaine Gunter (Code 372) [P]
 
 ## NASA-JSC
 
@@ -105,7 +107,7 @@ IC:2021-03-23 Includes:
 
 ## GRC
 
-- Joe Hickey(@jphickey), cFS Developer
+- Joe Hickey(@jphickey), cFS Developer [P]
 
 ## IV&V
 
