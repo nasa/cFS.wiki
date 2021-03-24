@@ -39,16 +39,22 @@ IC:2021-03-23 Includes:
 > Approved  
 [cFE PR #1250](https://github.com/nasa/cfe/issues/1250) Fix #1215, remove task registration calls  
 > Approved
+
 [cFE PR #1254](https://github.com/nasa/cfe/issues/1254) Fix #1181, global variable cleanup
-> Approved  
+> Approved
+  
 [cFE PR #1255](https://github.com/nasa/cfe/issues/1255) Fix #1206, report PSP version in ES HK TLM
-> Approved  
+> Approved
+  
 [cFE PR #1256](https://github.com/nasa/cfe/issues/1256) Fix #1194, check for NULL in SlotUsed helpers
-> Approved  
+> Approved
+  
 [cFE PR #1257](https://github.com/nasa/cfe/issues/1257) Fix #1155, clean up zero copy API  
 > Approved
+
 [osal PR #915](https://github.com/nasa/osal/issues/915) Fix #888, better return codes from OS_SymbolTableDump_Impl
-> Approved  
+> Approved
+  
 [osal PR #926](https://github.com/nasa/osal/issues/926) Fix #853, remove OS_TaskRegister
 > Approved  
 
