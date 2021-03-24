@@ -31,28 +31,40 @@ IC:2021-03-23 Includes:
 ## @ejtimmon
 
 [psp PR #276](https://github.com/nasa/PSP/pull/276) Fix #275, Add stub for CFE_PSP_GetKernelTextSegmentInfo
+> Approved
 
 ## @jphickey
 
-[cFE PR #1229](https://github.com/nasa/cfe/issues/1229) Fix #1164, use FS file name parser for commands  
+[cFE PR #1229](https://github.com/nasa/cfe/issues/1229) Fix #1164, use FS file name parser for commands
+> Approved  
 [cFE PR #1250](https://github.com/nasa/cfe/issues/1250) Fix #1215, remove task registration calls  
-[cFE PR #1254](https://github.com/nasa/cfe/issues/1254) Fix #1181, global variable cleanup  
-[cFE PR #1255](https://github.com/nasa/cfe/issues/1255) Fix #1206, report PSP version in ES HK TLM  
-[cFE PR #1256](https://github.com/nasa/cfe/issues/1256) Fix #1194, check for NULL in SlotUsed helpers  
+> Approved
+[cFE PR #1254](https://github.com/nasa/cfe/issues/1254) Fix #1181, global variable cleanup
+> Approved  
+[cFE PR #1255](https://github.com/nasa/cfe/issues/1255) Fix #1206, report PSP version in ES HK TLM
+> Approved  
+[cFE PR #1256](https://github.com/nasa/cfe/issues/1256) Fix #1194, check for NULL in SlotUsed helpers
+> Approved  
 [cFE PR #1257](https://github.com/nasa/cfe/issues/1257) Fix #1155, clean up zero copy API  
+> Approved
+[osal PR #915](https://github.com/nasa/osal/issues/915) Fix #888, better return codes from OS_SymbolTableDump_Impl
+> Approved  
+[osal PR #926](https://github.com/nasa/osal/issues/926) Fix #853, remove OS_TaskRegister
+> Approved  
 
-[osal PR #915](https://github.com/nasa/osal/issues/915) Fix #888, better return codes from OS_SymbolTableDump_Impl  
-[osal PR #926](https://github.com/nasa/osal/issues/926) Fix #853, remove OS_TaskRegister  
+> Added in mtg and approved:
+https://github.com/nasa/ci_lab/pull/84
 
 ## @arieladamsNASA
 
 [cFS PR #224](https://github.com/nasa/cfs/issues/224) Fix #205, Remove Duplicate Workflows
+> Approved
 
 # Invite list
 
 > [P] = Present today
 
-## NASA-GSFC 13
+## NASA-GSFC [16]
 
 - Jacob Hageman (cFS Framework Lead) [P]
 - Jonathan Wilmot (cFS Program Manager)
@@ -63,7 +75,7 @@ IC:2021-03-23 Includes:
 - Beth Timmons (GSFC Apps) [P]
 - Dwaine Molock (Project Developer)
 - Anhelina Yurkova (cFS Test Automation) [P]
-- Olanrewaju Amoo 
+- Olanrewaju Amoo [P]
 - Steven Seeger 
 - Jandlyn Bentley
 - Yasir Khan
@@ -89,7 +101,7 @@ IC:2021-03-23 Includes:
 
 ## NASA-ARC
 
-- Chris Knight(@CDKnight), SBN Developer & Researcher
+- Chris Knight(@CDKnight), SBN Developer & Researcher [P]
 - Joseph (Pat) Castle
 - Michael Scott
 - Craig Pires
@@ -111,7 +123,7 @@ IC:2021-03-23 Includes:
 
 ## IV&V
 
-- Matt Grubb, SmallSat baseline and build testing
+- Matt Grubb, SmallSat baseline and build testing [P]
 
 ## JHU-APL
 
