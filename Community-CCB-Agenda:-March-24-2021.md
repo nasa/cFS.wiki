@@ -62,11 +62,11 @@ IC:2021-03-23 Includes:
 - Yasir Khan
 - Eric Pollack [P]
 - Ariel Adams [P]
-- Alex Campbell [P]
+- Alex Campbell
 - Alan Gibson
-- Emily Anderson [P]
-- Rhonda Whitelocke (Code 372) [P]
-- Elaine Gunter (Code 372) [P]
+- Emily Anderson
+- Rhonda Whitelocke (Code 372)
+- Elaine Gunter (Code 372)
 
 ## NASA-JSC
 
@@ -82,7 +82,7 @@ IC:2021-03-23 Includes:
 
 ## NASA-ARC
 
-- Chris Knight(@CDKnight), SBN Developer & Researcher [P]
+- Chris Knight(@CDKnight), SBN Developer & Researcher
 - Joseph (Pat) Castle
 - Michael Scott
 - Craig Pires
@@ -100,11 +100,11 @@ IC:2021-03-23 Includes:
 
 ## GRC
 
-- Joe Hickey(@jphickey), cFS Developer [P]
+- Joe Hickey(@jphickey), cFS Developer
 
 ## IV&V
 
-- Matt Grubb, SmallSat baseline and build testing [P]
+- Matt Grubb, SmallSat baseline and build testing
 
 ## JHU-APL
 
