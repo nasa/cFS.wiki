@@ -37,7 +37,8 @@ IC:2021-03-23 Includes:
 ## @jphickey
 
 [cFE PR #1229](https://github.com/nasa/cfe/issues/1229) Fix #1164, use FS file name parser for commands
-> Approved  
+> Approved 
+ 
 [cFE PR #1250](https://github.com/nasa/cfe/issues/1250) Fix #1215, remove task registration calls  
 > Approved
 
@@ -60,6 +61,7 @@ IC:2021-03-23 Includes:
 > Approved  
 
 > Added in mtg and approved:
+
 https://github.com/nasa/ci_lab/pull/84
 
 ## @arieladamsNASA
