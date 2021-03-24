@@ -24,7 +24,8 @@ IC:2021-03-23 Includes:
 ## @skliper
 
 [osal PR #878](https://github.com/nasa/osal/issues/878) Fix #843, remove BIG/LITTLE bit order macros
-> Approved (dev=@jphickey)  
+> Approved (dev=@jphickey) 
+ 
 [osal PR #923](https://github.com/nasa/osal/issues/923) Fix #831, Finish os-impl-bsd-socket.c coverage testing
 > Approved
 
