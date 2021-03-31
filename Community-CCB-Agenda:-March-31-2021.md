@@ -4,11 +4,9 @@
 - cFE Code Review coming up. Contact @tngo67 and @skliper to get access to Crucible system and submit [this NAMS request <internal-link>](https://idmax.nasa.gov/nams/asset/254350/) 
   - Looking for volunteers: great opportunity to build up your "community service"
   - Will split and schedule into modules, one module per week
-  - ES: 7780 lines of code
-  - resourceid: 59 lines, and a handful of target config code
+  - ES: 7780, resourceid: 59 lines, and a handful of target config code
   - EVS: 2107 and FS: 621
-  - SB: 3260
-  - MSG: 660 and SBR: 197
+  - SB: 3260, MSG: 660, SBR: 197
   - TBL: 3559 and TIME: 2675
   - core_api headers: 1160 (this we’ll likely split up relative to each service) and core_private: 227
 
