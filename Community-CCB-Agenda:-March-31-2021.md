@@ -1,20 +1,20 @@
 # Announcements
 
 - We merged over 30 PRs in the last IC!!!!
-- cFE Code Review coming up. Contact @tngo67 and @skliper to get access to Crucible system and submit [this NAMS request <internal-link>](https://idmax.nasa.gov/nams/asset/254350/) 
+- cFE Code Review coming up. Contact @tngo67 and @skliper to get access to Crucible system and submit [this NAMS request
+
+  <internal-link>
+  </internal-link>](https://idmax.nasa.gov/nams/asset/254350/)
+
   - Looking for volunteers: great opportunity to build up your "community service"
   - Will split and schedule into modules, one module per week
   - ES: 7780, resourceid: 59 lines, and a handful of target config code
   - EVS: 2107 and FS: 621
   - SB: 3260, MSG: 660, SBR: 197
   - TBL: 3559 and TIME: 2675
-  - core_api headers: 1160 (this we’ll likely split up relative to each service) and core_private: 227
+  - core_api headers: 1160 (this we'll likely split up relative to each service) and core_private: 227
 
-
-
-
-
-
+> Note: you can sign up to review a **single** module.
 
 # Integration Candidate
 
@@ -27,32 +27,41 @@ IC:2021-03-30 Includes:
 - [sample_app PR #145](https://github.com/nasa/sample_app/pull/145)
 - [ci_lab PR #85](https://github.com/nasa/ci_lab/pull/85)
 
-
 # Items for Discussion
 
 ## @zanzaben
 
-[cFE PR #1268](https://github.com/nasa/cfe/pull/1268) *MERGED* Fix #1267, #1269 add null pointer check
+[cFE PR #1268](https://github.com/nasa/cfe/pull/1268) _MERGED_ Fix #1267, #1269 add null pointer check
 
 [cFE PR #1251](https://github.com/nasa/cfe/pull/1251) Fix #808, ES API functional tests
+
+>
+APPROVED
+- Is there a `#define` to use in `es_info_test.c:50`?  
+- Assert on addresses, not sure if "zero" is invalid  
+- need to test on vxworks  
+- Note on file names: use the same name but append   "coverage_test" as a prefix. See osal example  
+
 
 ## @skliper
 
 [cFE PR #1260](https://github.com/nasa/cfe/pull/1260) Fix #1259, Add branch coverage option to genhtml
 
-[osal PR #935](https://github.com/nasa/osal/issues/935) Fix #934, Remove unused SCRIPT_MODE flag
+[osal PR #935](https://github.com/nasa/osal/issues/935) Fix #934, Remove unused SCRIPT_MODE flag  
 
-[osal #933](https://github.com/nasa/osal/issues/933) Improve compliance with public coding standards (and document non-compliance)
-
+[osal #933](https://github.com/nasa/osal/issues/933) Improve compliance with public coding standards (and document non-compliance)  
 
 ## @jphickey
 
-[cFE PR #1274](https://github.com/nasa/cfe/pull/1274) Fix #1273, remove PspConfig global object
-[cFE PR #1271](https://github.com/nasa/cfe/pull/1271) *MERGED* Fix #1270, limit check in pool validation
+[cFE PR #1274](https://github.com/nasa/cfe/pull/1274) Fix #1273, remove PspConfig global object   
 
-[osal PR #937](https://github.com/nasa/osal/pull/937) Fix #844, switch to use CLOCK_REALTIME
+[cFE PR #1271](https://github.com/nasa/cfe/pull/1271) _MERGED_ Fix #1270, limit check in pool validation
+
+[osal PR #937](https://github.com/nasa/osal/pull/937) Fix #844, switch to use CLOCK_REALTIME  
+
 [osal PR #931](https://github.com/nasa/osal/pull/931) Fix #916, scrub include guards
-[osal PR #930](https://github.com/nasa/osal/pull/930) *FastTracked* Fix #929, use test function for osal_id_t  
+
+[osal PR #930](https://github.com/nasa/osal/pull/930) _FastTracked_ Fix #929, use test function for osal_id_t
 
 [psp PR #282](https://github.com/nasa/psp/pull/282) Fix #10, modularize the ram, port, and eeprom access
 
@@ -66,11 +75,7 @@ IC:2021-03-30 Includes:
 
 [sample_app PR #144](https://github.com/nasa/sample_app/pull/144) Fix #55, add timeout to SB receive
 
-
-
-
 ## @arieladamsNASA
-
 
 # Invite list
 
