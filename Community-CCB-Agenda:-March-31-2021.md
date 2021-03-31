@@ -77,6 +77,11 @@ Approved
 >
 Need a unit test
 
+
+[osal PR #938](https://github.com/nasa/osal/pull/938) Fix #887, specify shell name in ShellOutputToFile
+
+> APPROVED
+
 [osal PR #937](https://github.com/nasa/osal/pull/937) Fix #844, switch to use CLOCK_REALTIME  
 
 >
