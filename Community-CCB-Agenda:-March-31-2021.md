@@ -1,10 +1,7 @@
 # Announcements
 
 - We merged over 30 PRs in the last IC!!!!
-- cFE Code Review coming up. Contact @tngo67 and @skliper to get access to Crucible system and submit [this NAMS request
-
-  <internal-link>
-  </internal-link>](https://idmax.nasa.gov/nams/asset/254350/)
+- cFE Code Review coming up. Contact @tngo67 and @skliper to get access to Crucible system and submit [this NAMS request](https://idmax.nasa.gov/nams/asset/254350/) (NASA-internal link)
 
   - Looking for volunteers: great opportunity to build up your "community service"
   - Will split and schedule into modules, one module per week
