@@ -24,38 +24,40 @@ IC:2021-04-06 *In progress:*
 
 ## @ArielAdams
 
-[cFS PR #237](https://github.com/nasa/cfs/issues/237) Fix #226, Add Instructions on How to Squash and Amend Commits  
+[cFS PR #237](https://github.com/nasa/cfs/pull/237) Fix #226, Add Instructions on How to Squash and Amend Commits  
 
-[cFS PR #235](https://github.com/nasa/cfs/issues/235) Fix #232, Rename duplicate-job for Workflows  
+[cFS PR #235](https://github.com/nasa/cfs/pull/235) Fix #232, Rename duplicate-job for Workflows  
 
-[cFS PR #236](https://github.com/nasa/cfs/issues/236) Fix #234, Documentation and Guides Workflow Run on All Push Events  
+[cFS PR #236](https://github.com/nasa/cfs/pull/236) Fix #234, Documentation and Guides Workflow Run on All Push Events  
 
 
 ## @jphickey
 
 ### OSAL
 
-[osal PR #940](https://github.com/nasa/osal/issues/940) Fix #939, rework shell test  
+[osal PR #940](https://github.com/nasa/osal/pull/940) Fix #939, rework shell test  
 
-[osal PR #941](https://github.com/nasa/osal/issues/941) Fix #871, allow OSAL re-initialization  
+[osal PR #941](https://github.com/nasa/osal/pull/941) Fix #871, allow OSAL re-initialization  
 
-[osal PR #948](https://github.com/nasa/osal/issues/948) Fix #944, add OS_API_Teardown  
+[osal PR #948](https://github.com/nasa/osal/pull/948) Fix #944, add OS_API_Teardown  
 
-### cFE 
+### cFE
 
-[cFE PR #1275](https://github.com/nasa/cfe/issues/1275) Fix #1157, increment sequence if indicated
+[cFE PR #1275](https://github.com/nasa/cfe/pull/1275) Fix #1157, increment sequence if indicated
 
-[cFE PR #1276](https://github.com/nasa/cfe/issues/1276) Fix #1266, use events for CFE test asserts
+[cFE PR #1276](https://github.com/nasa/cfe/pull/1276) Fix #1266, use events for CFE test asserts
 
+## @skliper
 
+[osal PR #950](https://github.com/nasa/osal/pull/950) Fix #932, Eliminate time and access name collisions with VxWorks  
 
 ## @astrogeco
 
 ### Community
 
-[cFS-GroundSystem PR #174](https://github.com/nasa/cfs-groundsystem/issues/174) Fix #172, updating executable name and version in setup.py  
+[cFS-GroundSystem PR #174](https://github.com/nasa/cfs-groundsystem/pull/174) Fix #172, updating executable name and version in setup.py  
 
-[cFS-GroundSystem PR #175](https://github.com/nasa/cfs-groundsystem/issues/175) Fix #173 add executable install guide  
+[cFS-GroundSystem PR #175](https://github.com/nasa/cfs-groundsystem/pull/175) Fix #173 add executable install guide  
 
 
 # Invite list
