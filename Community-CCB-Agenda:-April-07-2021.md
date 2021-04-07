@@ -51,7 +51,7 @@ IC:2021-04-06 *In progress:*
 > Deferred pending splinter meeting.
 
 [cFE PR #1276](https://github.com/nasa/cfe/pull/1276) Fix #1266, use events for CFE test asserts
-> Approved. Several comments on the discussion capture din the ticket.
+> Approved. Several comments on the discussion captured in the ticket.
 
 ## @skliper
 
