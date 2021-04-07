@@ -23,7 +23,7 @@ IC:2021-04-06 *In progress:*
 # Items for Discussion
 
 ## @ArielAdams
-
+> all approved ...
 [cFS PR #237](https://github.com/nasa/cfs/pull/237) Fix #226, Add Instructions on How to Squash and Amend Commits  
 
 [cFS PR #235](https://github.com/nasa/cfs/pull/235) Fix #232, Rename duplicate-job for Workflows  
