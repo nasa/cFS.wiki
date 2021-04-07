@@ -63,16 +63,14 @@ Used jpl because MISRA "isn't public"
 
 [cFE PR #1274](https://github.com/nasa/cfe/pull/1274) Fix #1273, remove PspConfig global object   
 
->
-Approved
--    might depend on other PRs  
--    do we want to use a version API for cFE?  
+> Approved
+> - might depend on other PRs  
+> - do we want to use a version API for cFE?  
 
 
-[cFE PR #1271](https://github.com/nasa/cfe/pull/1271) _MERGED_ Fix #1270, limit check in pool validation  
+[cFE PR #1271](https://github.com/nasa/cfe/pull/1271) _MERGED_ Fix #1270, limit check in pool validation   
 
->
-Need a unit test
+> Need a unit test
 
 
 [osal PR #938](https://github.com/nasa/osal/pull/938) Fix #887, specify shell name in ShellOutputToFile
@@ -81,32 +79,28 @@ Need a unit test
 
 [osal PR #937](https://github.com/nasa/osal/pull/937) Fix #844, switch to use CLOCK_REALTIME  
 
->
-Approved
+> Approved
 
 [osal PR #931](https://github.com/nasa/osal/pull/931) Fix #916, scrub include guards
 
->
-Approved
-- Future work: replace \ with @ for doxygen commands
+> Approved
+> - Future work: replace \ with @ for doxygen commands
 
 [osal PR #930](https://github.com/nasa/osal/pull/930) _FastTracked_ Fix #929, use test function for osal_id_t
 
 > APPROVED
 > Fix format
 
-[psp PR #282](https://github.com/nasa/psp/pull/282) Fix #10, modularize the ram, port, and eeprom access
+[psp PR #282](https://github.com/nasa/psp/pull/282) Fix #10, modularize the ram, port, and eeprom access  
 
->  
-APPROVED
-- moves a platform-specific file in the shared directory so it is hard to override it
-- makes this modular
+> APPROVED
+> - moves a platform-specific file in the shared directory so it is hard to override it
+> - makes this modular
 
 [psp PR #286](https://github.com/nasa/psp/pull/286) Fix #171, use OSAL timebase for CFE timers  
 
->
-APPROVED
-- how is soft_timebase routine called? worried about namespace conflicts
+> APPROVED
+> - how is soft_timebase routine called? worried about namespace conflicts
 
 
 [psp PR #285](https://github.com/nasa/psp/pull/285) Fix #266, psp module to implement timebase   
@@ -114,23 +108,22 @@ APPROVED
 > APPROVED
 
 
-[psp PR #287](https://github.com/nasa/psp/pull/287) Fix #280, remove psp configdata global object
+[psp PR #287](https://github.com/nasa/psp/pull/287) Fix #280, remove psp configdata global object  
 
->  
-APPROVED  
-- corresponds to cleanup in cFE side
-- might be time to revisit concept of splitting up PSPs (copied version in all three files)?
-- Fixed Found bug with #define for codename -> open issue?
+>  APPROVED  
+> - corresponds to cleanup in cFE side
+> - might be time to revisit concept of splitting up PSPs (copied version in all three files)?
+> - Fixed Found bug with #define for codename -> open issue?
 
 
-[psp PR #283](https://github.com/nasa/psp/pull/283) Fix #281, cleanup memory range table
->
-APPROVED
+[psp PR #283](https://github.com/nasa/psp/pull/283) Fix #281, cleanup memory range table  
 
-[sample_app PR #144](https://github.com/nasa/sample_app/pull/144) Fix #55, add timeout to SB receive
->
-APPROVED
-- is the documentation "too forceful"?
+> APPROVED
+
+[sample_app PR #144](https://github.com/nasa/sample_app/pull/144) Fix #55, add timeout to SB receive  
+
+> APPROVED
+> - is the documentation "too forceful"?
 
 # Invite list
 
