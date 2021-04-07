@@ -33,11 +33,21 @@ IC:2021-04-06 *In progress:*
 
 ## @jphickey
 
+### OSAL
+
 [osal PR #940](https://github.com/nasa/osal/issues/940) Fix #939, rework shell test  
+
+[osal PR #941](https://github.com/nasa/osal/issues/941) Fix #871, allow OSAL re-initialization  
+
+[osal PR #948](https://github.com/nasa/osal/issues/948) Fix #944, add OS_API_Teardown  
+
+### cFE 
 
 [cFE PR #1275](https://github.com/nasa/cfe/issues/1275) Fix #1157, increment sequence if indicated
 
 [cFE PR #1276](https://github.com/nasa/cfe/issues/1276) Fix #1266, use events for CFE test asserts
+
+
 
 ## @astrogeco
 
