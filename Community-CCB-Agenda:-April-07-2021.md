@@ -37,33 +37,40 @@ IC:2021-04-06 *In progress:*
 ### OSAL
 
 [osal PR #940](https://github.com/nasa/osal/pull/940) Fix #939, rework shell test  
+> Approved
 
-[osal PR #941](https://github.com/nasa/osal/pull/941) Fix #871, allow OSAL re-initialization  
+[osal PR #941](https://github.com/nasa/osal/pull/941) Fix #871, allow OSAL re-initialization   
+> Approved
 
 [osal PR #948](https://github.com/nasa/osal/pull/948) Fix #944, add OS_API_Teardown  
+> Approved
 
 ### cFE
 
-[cFE PR #1275](https://github.com/nasa/cfe/pull/1275) Fix #1157, increment sequence if indicated
+[cFE PR #1275](https://github.com/nasa/cfe/pull/1275) Fix #1157, increment sequence if indicated 
+> Deferred ending splinter meeting.
 
 [cFE PR #1276](https://github.com/nasa/cfe/pull/1276) Fix #1266, use events for CFE test asserts
+> Approved. Several comments on the discussion capture din the ticket.
 
 ## @skliper
 
 [osal PR #950](https://github.com/nasa/osal/pull/950) Fix #932, Eliminate time and access name collisions with VxWorks  
+> Approved
 
 ## @astrogeco
 
 ### Community
 
-[cFS-GroundSystem PR #174](https://github.com/nasa/cfs-groundsystem/pull/174) Fix #172, updating executable name and version in setup.py  
+[cFS-GroundSystem PR #174](https://github.com/nasa/cfs-groundsystem/pull/174) Fix #172, updating executable name and version in setup.py 
+> Approved  
 
 [cFS-GroundSystem PR #175](https://github.com/nasa/cfs-groundsystem/pull/175) Fix #173 add executable install guide  
-
+> Approved  
 
 # Invite list
 
-> [P] = Present today
+> [P] = Present today (18)
 
 ## NASA-GSFC
 
@@ -77,16 +84,16 @@ IC:2021-04-06 *In progress:*
 - Dwaine Molock (Project Developer)
 - Anhelina Yurkova (cFS Test Automation) [P]
 - Olanrewaju Amoo [P]
-- Steven Seeger [P]
+- Steven Seeger
 - Jandlyn Bentley
 - Yasir Khan
 - Eric Pollack [P]
 - Ariel Adams [P]
-- Alex Campbell
+- Alex Campbell [P]
 - Alan Gibson
-- Emily Anderson
+- Emily Anderson [P]
 - Rhonda Whitelocke (Code 372)
-- Elaine Gunter (Code 372)
+- Elaine Gunter (Code 372) [P]
 
 ## NASA-JSC
 
@@ -97,12 +104,12 @@ IC:2021-04-06 *In progress:*
 - Tam Ngo, AES Lead
 - Carrejo, Daniel Systems
 - Schlesinger, Adam Avionics and Software
-- Thad Fleming
-- Jonatahn Brandenburg [P]
+- Thad Fleming [P]
+- Jonatahn Brandenburg
 
 ## NASA-ARC
 
-- Chris Knight(@CDKnight), SBN Developer & Researcher
+- Chris Knight(@CDKnight), SBN Developer & Researcher [P]
 - Joseph (Pat) Castle
 - Michael Scott
 - Craig Pires
@@ -115,16 +122,16 @@ IC:2021-04-06 *In progress:*
 ## MSFC
 
 - Deanna Whitehead
-- Stefanie Justice
+- Stefanie Justice [P]
 - Lisa Vanderaar, Software lead
 
 ## GRC
 
-- Joe Hickey(@jphickey), cFS Developer
+- Joe Hickey(@jphickey), cFS Developer [P]
 
 ## IV&V
 
-- Matt Grubb, SmallSat baseline and build testing
+- Matt Grubb, SmallSat baseline and build testing [P]
 
 ## JHU-APL
 
