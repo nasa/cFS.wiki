@@ -5,7 +5,7 @@
 
 # Integration Candidate
 
-IC:2021-04-02 Merged last Friday before code review:
+IC:2021-04-02 *Merged* last Friday before code review:
 
 - [cFS Bundle PR #233](https://github.com/nasa/cFS/pull/233)
 - [cfe PR #1279](https://github.com/nasa/cFE/pull/1279)
@@ -16,7 +16,7 @@ IC:2021-04-06 *In progress:*
 5 PRs pending merge
 
 - [cFS Bundle PR #238](https://github.com/nasa/cFS/pull/238)
-- [psp PR #289](https://github.com/nasa/cFS/pull/289)
+- [psp PR #289](https://github.com/nasa/psp/pull/289)
 
 
 
