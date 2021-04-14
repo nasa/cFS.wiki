@@ -42,54 +42,74 @@ PRs pending merge
 ## @ArielAdams
 - cFS
   - [Fix #240, Add Instruction on How To Use Workflows in Contributing.md](https://github.com/nasa/cFS/pull/241)
+> Approved
+
   - [Fix #231, Rename Getting Started in Contributing.md](https://github.com/nasa/cFS/pull/239)
+> Approved
 
 ## @zanzaben
 - cFE
   - [Fix #1314, Remove Unused Error Codes](https://github.com/nasa/cFE/pull/1316) - FASTTRACK
+> Approved
+
   - [WIP cFE Functional Test Structure Preview](https://github.com/nasa/cFE/pull/1312)
+> Approved
+
   - [WIP Fix809 es child task functional test](https://github.com/nasa/cFE/pull/1289)
+> Approved
 
 ## @jphickey
 - cFE
   - [Fix #1301, remove option for "osal_compatible"](https://github.com/nasa/cFE/pull/1305)
+> Approved
+
   - [Fix #1281, remove testrunner and convert testcase to app](https://github.com/nasa/cFE/pull/1292)
+> Approved
+
   - [Fix #1287, split interface and implementation modules](https://github.com/nasa/cFE/pull/1290)
+> Approved
+
 - OSAL
   - [Fix #957, move async console option](https://github.com/nasa/osal/pull/959)
+> Approved
+
   - [Fix #945, shell implementation on posix and rtems](https://github.com/nasa/osal/pull/946)
+> Approved
 
 ## @skliper
 - cFE
   - [Fix #1285, Remove broken BUILDDIR reference](https://github.com/nasa/cFE/pull/1286) - FASTTRACK
+> Approved
+
 - OSAL
   - [Fix #419 #729 #954, Adds local makefile and bundle/local unit test actions with coverage verification](https://github.com/nasa/osal/pull/953)
+> Approved
 
 ## @astrogeco
 
 # Invite list
 
-> [P] = Present today (x)
+> [P] = Present today (15)
 
 ## NASA-GSFC
 
-- Jacob Hageman(@skliper) (cFS Framework Lead)
+- Jacob Hageman(@skliper) (cFS Framework Lead) [P] 
 - Joe Hickey(@jphickey), cFS Developer
-- Jonathan Wilmot (cFS Program Manager)
+- Jonathan Wilmot (cFS Program Manager) [P] 
 - Alan Cudmore (cFS Architect)
 - Gerardo Cruz-Ortiz (cFS Management)
-- Dan Knutsen (cFS Developer)
+- Dan Knutsen (cFS Developer)  [P]
 - Jay Czarnecki (Software Process Imp)
-- Beth Timmons (GSFC Apps)
+- Beth Timmons (GSFC Apps) [P]
 - Dwaine Molock (Project Developer)
-- Anhelina Yurkova (cFS Test Automation)
-- Olanrewaju Amoo
-- Steven Seeger
-- Eric Pollack
-- Ariel Adams
-- Alex Campbell
+- Anhelina Yurkova (cFS Test Automation) [P] 
+- Olanrewaju Amoo [P]
+- Steven Seeger [P] 
+- Eric Pollack [P] 
+- Ariel Adams [P] 
+- Alex Campbell [P] 
 - Alan Gibson
-- Emily Anderson
+- Emily Anderson [P] 
 - Rhonda Whitelocke (Code 372)
 - Elaine Gunter (Code 372)
 
@@ -107,7 +127,7 @@ PRs pending merge
 
 ## NASA-ARC
 
-- Chris Knight(@CDKnight), SBN Developer & Researcher
+- Chris Knight(@CDKnight), SBN Developer & Researcher [P] 
 - Joseph (Pat) Castle
 - Michael Scott
 - Craig Pires
@@ -125,7 +145,7 @@ PRs pending merge
 
 ## NASA-GRC
 
-- Vacant
+- Joe Hickey [P] 
 
 ## NASA-IV&V
 
