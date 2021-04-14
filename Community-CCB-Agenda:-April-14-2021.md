@@ -94,7 +94,7 @@ PRs pending merge
 ## NASA-GSFC
 
 - Jacob Hageman(@skliper) (cFS Framework Lead) [P] 
-- Joe Hickey(@jphickey), cFS Developer
+- Joe Hickey(@jphickey), cFS Developer [P]
 - Jonathan Wilmot (cFS Program Manager) [P] 
 - Alan Cudmore (cFS Architect)
 - Gerardo Cruz-Ortiz (cFS Management)
@@ -145,7 +145,7 @@ PRs pending merge
 
 ## NASA-GRC
 
-- Joe Hickey [P] 
+- Vacant
 
 ## NASA-IV&V
 
