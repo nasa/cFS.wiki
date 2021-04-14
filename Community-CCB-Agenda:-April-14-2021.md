@@ -112,22 +112,22 @@ PRs pending merge
 - Michael Scott
 - Craig Pires
 
-## LaRC
+## NASA-LaRC
 
 - Chris Thames, Lead/FSW Management
 - Noah Ryan, Software Developer
 
-## MSFC
+## NASA-MSFC
 
 - Deanna Whitehead
 - Stefanie Justice
 - Lisa Vanderaar, Software lead
 
-## GRC
+## NASA-GRC
 
 - Vacant
 
-## IV&V
+## NASA-IV&V
 
 - Matt Grubb, SmallSat baseline and build testing
 
