@@ -28,9 +28,9 @@ IC:2021-04-13 *Merged* 4/11:
 PRs pending merge
 
 - cFS
-  - https://github.com/nasa/cFS/pull/237
-  - https://github.com/nasa/cFS/pull/236
-  - https://github.com/nasa/cFS/pull/235
+  - [Fix #226, Add Instructions on How to Squash and Amend Commits](https://github.com/nasa/cFS/pull/237)
+  - [Fix #234, Documentation and Guides Workflow Run on All Push Events](https://github.com/nasa/cFS/pull/236)
+  - [Fix #232, Rename duplicate-job for Workflows](https://github.com/nasa/cFS/pull/235)
 - OSAL
   - [Fix #932, Eliminate time and access name collisions with VxWorks](https://github.com/nasa/osal/pull/950)
 - cFS-GroundSystem
