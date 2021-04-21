@@ -9,6 +9,11 @@ Combining IC:2021-04-20 with IC:2021-04-27
 
 # Items for Discussion
 
+
+## @zanzaben
+
+[cFE #1401](https://github.com/nasa/cFE/pull/1401) CDS Name inconsistent 
+
 ## @jphickey
 
 ### OSAL
