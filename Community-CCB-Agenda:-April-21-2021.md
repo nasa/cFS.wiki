@@ -5,6 +5,7 @@
 
 # Integration Candidate
 
+Combining IC:2021-04-20 with IC:2021-04-27
 
 # Items for Discussion
 
@@ -68,8 +69,7 @@
 - Anhelina Yurkova (cFS Test Automation) [P]
 - Olanrewaju Amoo [P]
 - Steven Seeger
-- Jandlyn Bentley
-- Yasir Khan
+- Alex Campbell
 - Eric Pollack [P]
 - Ariel Adams [P]
 - Alex Campbell [P]
