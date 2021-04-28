@@ -1,6 +1,12 @@
 # Announcements
 
 - Last item for cFE Code Review ongoing this week! Participate on github: [search for "CFS-"](https://github.com/nasa/cFE/pulls?q=is%3Apr+is%3Aopen+CFS-) under pull requests to find the current open review. See for example [CFS-43](https://github.com/nasa/cFE/pull/1420)
+- Picking Nits: Please remember to add dependencies to your PRs in the "additional context" section. If to be fancy, you can use [zenhub plugin's](https://www.zenhub.com/extension) "blocker" [feature](https://help.zenhub.com/support/solutions/articles/43000010349-create-github-issue-dependencies). See screenshot below.
+
+***
+
+![Zenhub Blockers UI](/nasa/cFS/wiki/ZenHub_Blockers_Button.png)
+*** 
 
 # Integration Candidate
 
@@ -43,7 +49,7 @@ Write three new issues for the remaining work from #810.
 > Approved
 
 [cFE PR #1429](https://github.com/nasa/cfe/issues/1429) Fix #1336, function block comments
-> Approved with changes. From ticket: 
+> Approved with changes. From ticket:
 all comments, some hand edits to docs
 Is there a way to "tell at a glance" what corresponds to public APIs? -> Yes, the file naming pattern and where the header file lives
 Missing some parameters but we will add those in a separate issue
