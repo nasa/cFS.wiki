@@ -10,16 +10,14 @@
 
 # Integration Candidate
 
-IC:2021-05-04 [cfs bundle PR #250](https://github.com/nasa/cFS/pull/)
+IC:2021-05-04 [cfs bundle PR #252](https://github.com/nasa/cFS/pull/252)
 
-Includes:
-[osal PR #975](https://github.com/nasa/osal/pull)
-[cfe PR #1431](https://github.com/nasa/cFE/pull/)
+Includes:  
+
+[osal PR #979](https://github.com/nasa/osal/pull/979)  
+[cfe PR #1481](https://github.com/nasa/cFE/pull/1481)  
 
 # Items for Discussion
-
-
-## @zanzaben
 
 
 ## @jphickey
@@ -77,8 +75,8 @@ Includes:
 - Eric Pollack
 - Ariel Adams [P]
 - Alex Campbell [P]
-- Alan Gibson 
-- Emily Anderson 
+- Alan Gibson
+- Emily Anderson
 - Rhonda Whitelocke (Code 372)
 - Elaine Gunter (Code 372)
 
@@ -115,7 +113,7 @@ Includes:
 
 ## IV&V
 
-- Matt Grubb, SmallSat baseline and build testing 
+- Matt Grubb, SmallSat baseline and build testing
 
 ## JHU-APL
 
