@@ -38,30 +38,15 @@ Sometimes the CCB determines that a submitted pull request is not ready or warra
 
 ## Preparing for the CCB as a cFS Maintainer
 
-cFS maintainers use the [cFS framework Kanban Board](https://github.com/orgs/nasa/projects/4) (internal-only) to place issues and pull requests from across the cFS framework's repositories into the appropriate status column.
+cFS maintainers use the [cFS framework Kanban Board](<https://app.zenhub.com/workspaces/cfs-5f52a413a715c20022728815/board?repos=4814601,95805331,95806205,186877209,186877696,186877320,186877266,186877574,186877362,186877930,186877461,186877527&showEstimates=false>) (internal-only) to place issues and pull requests from across the cFS framework's repositories into the appropriate status column.
 
 ### Adding issues and pull requests to the upcoming CCB's agenda.
 
-We use the "Ready for CCB" column of the cfs-framework GitHub project as a queue for the next set of issues and pull requests to discuss. Adding new items to the CCB queue often requires searching for new pull requests and issues and adding them to the "cfs-framework" GitHub project.
+We use the "CCB:Ready" label as a queue for the next set of issues and pull requests to discuss. 
 
 #### Useful search keys
 
 The following GitHub search keys are useful for finding new pull requests and issues for discussion at the CCB:  
-`label:CCB_READY``label:CCB_FASTRACK` `is:new` `is:pr`  `is:open`
+`label:CCB:Ready` `label:CCB:FastTrack` `is:new` `is:pr`  `is:open`
 
 #### Preparing the Agenda and adding a new entry to the Wiki
-
-### The cFS-Framework Kanban Board
-
-#### Issue and Pull Request Stages
-
-The other columns in the Kanban board represent an issue's life cycle:
-
-`Waiting for PR` - Issue discussed in the CCB that does not have a related pull request
-`Issues being worked on` - Issue discussed in the CCB that has an associated pull request
-`In-progress PRs` - Pull requests that is in draft form and waiting for GitHub approvals
-`In Review` - Pull requests that have been reviewed by at least one person
-`Ready for CCB` - Issues and Pull Requests that are ready to be discussed in the next CCB
-`Discussed in CCB` - Issues and pull requests that have just been discussed in the CCB
-`Integration Candidate` - Pull Requests that are ready to be merged into the integration candidate
-`Done` - Closed Issues or Pull Requests
