@@ -21,7 +21,8 @@ Includes:
 ## @zanzaben
 
 [osal PR #990](https://github.com/nasa/osal/issues/990) Fix #982, Add test for object id inline functions
-> Approved  
+> Approved
+  
 [osal PR #998](https://github.com/nasa/osal/issues/998) Fix #994, fixed invalid inputs for OS_mkdir
 > Approved  
 
@@ -29,12 +30,16 @@ Includes:
 ## @jphickey
 [osal PR #993] (https://github.com/nasa/osal/pull/993) Fix #988, do not require nonblock mode
 > Approved
+
 [osal PR #985](https://github.com/nasa/osal/issues/985) Fix #983, rename hooks to handlers
 > Approved (requested at last CCB)
+
 [osal PR #1000](https://github.com/nasa/osal/issues/1000) Fix #999, propagate status code in OS_rmdir
-> Approved  
+> Approved
+  
 [osal PR #1001](https://github.com/nasa/osal/issues/1001) Fix #981, rework "unit-tests" to use macros
-> Approved  
+> Approved
+  
 [osal PR #1003](https://github.com/nasa/osal/pull/1003) Fix #1002, remove extra newlines in utassert logs
 > Approved  
 
@@ -69,7 +74,8 @@ Includes:
 ### Community PRs
 
 [cFE PR #1491](https://github.com/nasa/cfe/issues/1491) Fix #1421, Correctly format code block section terminator
-> Approved  
+> Approved
+  
 [cFS-GroundSystem PR #177](https://github.com/nasa/cfs-groundsystem/issues/177) Updating commands for macOS
 > Approved  
 
