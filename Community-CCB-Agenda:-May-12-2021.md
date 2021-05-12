@@ -29,7 +29,7 @@ Includes:
 [osal PR #985](https://github.com/nasa/osal/issues/985) Fix #983, rename hooks to handlers  
 [osal PR #1000](https://github.com/nasa/osal/issues/1000) Fix #999, propagate status code in OS_rmdir  
 [osal PR #1001](https://github.com/nasa/osal/issues/1001) Fix #981, rework "unit-tests" to use macros  
-
+[osal PR #1003](https://github.com/nasa/osal/pull/1003) Fix #1002, remove extra newlines in utassert logs  
 
 ### Fast Tracked
 
