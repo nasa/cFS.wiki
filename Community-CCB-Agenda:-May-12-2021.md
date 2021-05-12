@@ -20,43 +20,45 @@ Includes:
 
 ## @zanzaben
 
-[osal PR #990](https://github.com/nasa/osal/issues/990) Fix #982, Add test for object id inline functions
-[osal PR #998](https://github.com/nasa/osal/issues/998)
+[osal PR #990](https://github.com/nasa/osal/issues/990) Fix #982, Add test for object id inline functions  
+[osal PR #998](https://github.com/nasa/osal/issues/998) Fix #994, fixed invalid inputs for OS_mkdir  
 
 
 ## @jphickey
 
-[osal PR #985](https://github.com/nasa/osal/issues/985) Fix #983, rename hooks to handlers
+[osal PR #985](https://github.com/nasa/osal/issues/985) Fix #983, rename hooks to handlers  
+[osal PR #1000](https://github.com/nasa/osal/issues/1000) Fix #999, propagate status code in OS_rmdir  
+[osal PR #1001](https://github.com/nasa/osal/issues/1001) Fix #981, rework "unit-tests" to use macros  
 
 
 ### Fast Tracked
 
 
-[osal PR #992](https://github.com/nasa/osal/issues/992) Fix #989, add local mutex to BSP console
-[osal PR #993](https://github.com/nasa/osal/issues/993) Fix #988, do not require nonblock mode
+[osal PR #992](https://github.com/nasa/osal/issues/992) Fix #989, add local mutex to BSP console  
+[osal PR #993](https://github.com/nasa/osal/issues/993) Fix #988, do not require nonblock mode  
 
 
 
 
 ## @skliper
 
-[cFE PR #1482](https://github.com/nasa/cfe/issues/1482) Fix #1419, Resolve sequence count auto-increment rollover bug
+[cFE PR #1482](https://github.com/nasa/cfe/issues/1482) Fix #1419, Resolve sequence count auto-increment rollover bug  
 
 
 ## @ArielAdamsNASA
 
-[cFS PR #254](https://github.com/nasa/cfs/issues/254) Fix #251, Implement Coding Standard Rules in CodeQL
+[cFS PR #254](https://github.com/nasa/cfs/issues/254) Fix #251, Implement Coding Standard Rules in CodeQL  
 
-[cFS PR #255](https://github.com/nasa/cfs/issues/255) Fix #253 Add Workflow Descriptions in CONTRIBUTING.md
+[cFS PR #255](https://github.com/nasa/cfs/issues/255) Fix #253 Add Workflow Descriptions in CONTRIBUTING.md  
 
-[osal PR #987](https://github.com/nasa/osal/issues/987) Fix #986, Show CodeQL Preview
+[osal PR #987](https://github.com/nasa/osal/issues/987) Fix #986, Show CodeQL Preview  
 
 ## @astrogeco
 
 ### Community PRs
 
-[cFE PR #1491](https://github.com/nasa/cfe/issues/1491) Fix #1421, Correctly format code block section terminator
-[cFS-GroundSystem PR #177](https://github.com/nasa/cfs-groundsystem/issues/177) Updating commands for macOS
+[cFE PR #1491](https://github.com/nasa/cfe/issues/1491) Fix #1421, Correctly format code block section terminator  
+[cFS-GroundSystem PR #177](https://github.com/nasa/cfs-groundsystem/issues/177) Updating commands for macOS  
 
 # Invite list
 
