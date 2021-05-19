@@ -1,7 +1,10 @@
 # Announcements
 
 - How do we want to label PRs that address part of an issue but don't close it?
+> Consensus: stick with "Partial"
+
 - What to do with missing CLAs for small, documentation-only PRs?
+> Treat every contribution the same way.
 
 # Integration Candidate
 
@@ -17,26 +20,34 @@ Includes:
 
 ## @zanzaben
 
-[osal PR #1026](https://github.com/nasa/osal/issues/1026) Fix #991, Add count sem timeout test  
+[osal PR #1026](https://github.com/nasa/osal/issues/1026) Fix #991, Add count sem timeout test
+> Approved  
 
 ## @skliper
 
-[cFE PR #1551](https://github.com/nasa/cfe/issues/1551) Partial #1474, Resolve API prototype/implementation discrepancies  
+[cFE PR #1551](https://github.com/nasa/cfe/issues/1551) Partial #1474, Resolve API prototype/implementation discrepancies
+> Approved  
 
 
 ## @jphickey
 
-[cfe PR #1520](https://github.com/nasa/cFE/pull/1520) Fix #1505, accept "NULL" as entry point  
+[cfe PR #1520](https://github.com/nasa/cFE/pull/1520) Fix #1505, accept "NULL" as entry point
+> Approved  
 
-[cFE PR #1549](https://github.com/nasa/cfe/pull/1549) Fix #1538, add capability to generate multiple tables  
+[cFE PR #1549](https://github.com/nasa/cfe/pull/1549) Fix #1538, add capability to generate multiple tables
+> Approved  
 
-[cFE PR #1524](https://github.com/nasa/cfe/issues/1524) Fix #1522, add printf format casts  
-
+[cFE PR #1524](https://github.com/nasa/cfe/issues/1524) Fix #1522, add printf format casts
+> Approved  
 
 
 ## @astrogeco
+> Two minor fastbacks:
+https://github.com/nasa/osal/issues/1027
+https://github.com/nasa/cFE/issues/1548
 
-[nasa cFS #258](https://github.com/nasa/cfs/issues/258) Fix #257, Correct links to community mailing list  
+[nasa cFS #258](https://github.com/nasa/cfs/issues/258) Fix #257, Correct links to community mailing list
+> Approved  
 
 
 ### Community PRs
