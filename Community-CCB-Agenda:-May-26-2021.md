@@ -21,15 +21,25 @@ Includes:
 > Approved
 
 [cFE PR #1513](https://github.com/nasa/cfe/pull/1513) Fix #1512, Add Coding Standard Rules in CodeQL
+
 [psp PR #292](https://github.com/nasa/psp/pull/292) Fix #291, Implement Coding Standards in CodeQL
+
 [ci_lab PR #87](https://github.com/nasa/ci_lab/pull/87) Fix #86, Implement Coding Standard Rules in CodeQL
+
 [to_lab PR #99](https://github.com/nasa/to_lab/pull/99) Fix #98, Implement Coding Standard in CodeQL
+
 [sch_lab PR #79](https://github.com/nasa/sch_lab/pull/79) Fix #78, Implement Coding Standard CodeQL
+
 [sample_lib PR #63](https://github.com/nasa/sample_lib/pull/63) Fix #62, Implement Coding Standard CodeQL
+
 [sample_app PR #149](https://github.com/nasa/sample_app/pull/149) Fix #146, Implement Coding Standard in CodeQL
+
 [cFS-GroundSystem PR #180](https://github.com/nasa/cfs-groundsystem/pull/180) Fix #179, Implement Coding Standard in CodeQL
+
 [elf2cfetbl PR #80](https://github.com/nasa/elf2cfetbl/pull/80) Fix #78, Implement Coding Standard CodeQL
+
 [tblCRCTool](https://github.com/nasa/tblcrctool/pull/49) Fix #48, Implement Coding Standard in CodeQL
+
 > All Approved
 
 
