@@ -151,6 +151,8 @@ Includes:
 
 ### cFE
 
+> All these cFE Approved
+
 [cFE PR #1577](https://github.com/nasa/cfe/pull/1577) Fix #1386, Remove CFE_EVS_Unregister API   
 
 [cFE PR #1572](https://github.com/nasa/cfe/pull/1572) Fix #1435, Consistent use of uint16 for EventID
