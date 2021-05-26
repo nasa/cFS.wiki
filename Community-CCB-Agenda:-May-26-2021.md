@@ -18,67 +18,76 @@ Includes:
 ## @ArielAdamsNASA
 
 [osal PR #1039](https://github.com/nasa/osal/pull/1039) Fix #1035, Rename CodeQL cFE Build and add Duplicate Job
+> Approved
 
 [cFE PR #1513](https://github.com/nasa/cfe/pull/1513) Fix #1512, Add Coding Standard Rules in CodeQL
-
 [psp PR #292](https://github.com/nasa/psp/pull/292) Fix #291, Implement Coding Standards in CodeQL
-
 [ci_lab PR #87](https://github.com/nasa/ci_lab/pull/87) Fix #86, Implement Coding Standard Rules in CodeQL
-
 [to_lab PR #99](https://github.com/nasa/to_lab/pull/99) Fix #98, Implement Coding Standard in CodeQL
-
 [sch_lab PR #79](https://github.com/nasa/sch_lab/pull/79) Fix #78, Implement Coding Standard CodeQL
-
 [sample_lib PR #63](https://github.com/nasa/sample_lib/pull/63) Fix #62, Implement Coding Standard CodeQL
-
 [sample_app PR #149](https://github.com/nasa/sample_app/pull/149) Fix #146, Implement Coding Standard in CodeQL
-
 [cFS-GroundSystem PR #180](https://github.com/nasa/cfs-groundsystem/pull/180) Fix #179, Implement Coding Standard in CodeQL
-
 [elf2cfetbl PR #80](https://github.com/nasa/elf2cfetbl/pull/80) Fix #78, Implement Coding Standard CodeQL
-
 [tblCRCTool](https://github.com/nasa/tblcrctool/pull/49) Fix #48, Implement Coding Standard in CodeQL
+> All Approved
 
 
 ## @zanzaben
 
 [cFE PR #1556](https://github.com/nasa/cfe/pull/1556) Fix #1441, Replace Header Content Type magic number.
+> Approved
 
 
 ## @pepepr08
 
 [cFE PR #1553](https://github.com/nasa/cfe/pull/1553) Fix #1446, Remove unused EVS LogMode defines
+> Approved
 
 
 ## @skliper
 
 [osal PR #1031](https://github.com/nasa/osal/pull/1031) Fix #984, Document OS_ObjectIdToArrayIndex as public
+> Approved
 
 [cFE PR #1557](https://github.com/nasa/cfe/pull/1557) Fix #1548, Include verify headers to validate config
+> Approved
 
 [cFE PR #1558](https://github.com/nasa/cfe/pull/1558) Fix #1507, Document TblName as app specific
+> Approved
 
 [cFE PR #1560](https://github.com/nasa/cfe/pull/1560) Fix #1494, Documentation cleanup in TBL/TIME
+> Approved
 
 [cFE PR #1562](https://github.com/nasa/cfe/pull/1562) Fix #1485, Document CFE_ES_PoolCreateEx NumBlockSizes error handling
+> Approved
 
 [cFE PR #1575](https://github.com/nasa/cfe/pull/1575) Fix #1394, Remove shell file subtype and clarify scope
+> Approved
 
 [cFE PR #1580](https://github.com/nasa/cfe/pull/1580) Fix #1364, Update ES verify errors to match test
+> Approved
 
 [cFE PR #1578](https://github.com/nasa/cfe/pull/1578) Fix #1366, Resolve mismatched endforeach of CMakeList.txt
+> Approved
 
 [cFE PR #1579](https://github.com/nasa/cfe/pull/1579) Fix #1390, Improve event filter documentation
+> Approved
 
 [cFE PR #1576](https://github.com/nasa/cfe/pull/1576) Fix #1391, EVS/FS documentation cleanup
+> Approved
 
 [cFE PR #1567](https://github.com/nasa/cfe/pull/1567) Fix #1423, Remove deprecated elements
+> Approved
 
 [cFE PR #1570](https://github.com/nasa/cfe/pull/1570) Fix #1452 #1569, SB/MSG/SBR documentation cleanup and remove unused `CFE_SB_NO_SUBSCRIBERS`
+> Approved
 
 [cFE PR #1565](https://github.com/nasa/cfe/pull/1565) Fix #1455, Add CFE_SB_DestinationD tag and use for pointers
+> Approved
 
 [cFE PR #1564](https://github.com/nasa/cfe/pull/1564) Fix #1476, Use CFE_MSG_SequenceCount_t for seqcnt type
+> Approved
 
 ## @jphickey
 
