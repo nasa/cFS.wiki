@@ -1,6 +1,6 @@
 # Announcements
 
-- We have over 100 Items for today. Scheduled an overflow for tomorrow 2021-05-27 at 12pm EST to respect everyone's time.
+- We have over 50 Items for today. Scheduled an overflow for tomorrow 2021-05-27 at 12pm EST to respect everyone's time.
 
 
 # Latest Integration Candidate
