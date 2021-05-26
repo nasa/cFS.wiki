@@ -99,20 +99,28 @@ Includes:
 [cFE PR #1564](https://github.com/nasa/cfe/pull/1564) Fix #1476, Use CFE_MSG_SequenceCount_t for seqcnt type
 > Approved
 
+[cFE PR #1582](https://github.com/nasa/cFE/pull/1582) Fix #1362, Simplify CFE_ES_QueryAllCmd file open logic
+> Added in CCB meeting. Approved
+
 
 ## @jphickey
 
 [sch_lab PR #81](https://github.com/nasa/sch_lab/pull/81) Fix #80, exit the main loop if init fails
+> Approved
 
 ### osal
 
 [osal PR #1028](https://github.com/nasa/osal/pull/1028) *MERGED* Fix #1027, defer cancellation when BSP locked
+> Approved
 
 [osal PR #1033](https://github.com/nasa/osal/pull/1033) Fix #913, include doxygen targets locally
+> Approved
 
 [osal PR #1040](https://github.com/nasa/osal/pull/1040) Fix #1008, resolve discrepancies between binsem API and unit tests
+> Approved
 
 [osal PR #1029](https://github.com/nasa/osal/pull/1029) Fix #1009, add missing clock retcode tests
+> Approved
 
 [osal PR #1046](https://github.com/nasa/osal/pull/1046) Fix #1010, resolve discrepancies between common API and unit tests
 
@@ -129,12 +137,16 @@ Includes:
 [osal PR #1041](https://github.com/nasa/osal/pull/1041) Fix #1011, resolve discrepancies between countsem API and unit tests
 
 [osal PR #1046](https://github.com/nasa/osal/pull/1046) Fix #1010, resolve discrepancies between common API and unit tests
+> All API and unit test discrepancy related fixes Approved
 
 [osal PR #1030](https://github.com/nasa/osal/pull/1030) Fix #1024, check misc API return codes
+> Approved
 
 [osal PR #1049](https://github.com/nasa/osal/pull/1049) Fix #1048, filter only whole words for keyword match
+> Approved
 
-
+[osal PR #1053] (https://github.com/nasa/osal/issues/1053) Fix #1023, resolve descrepancies between timer API and unit tests
+> Added in CCB meeting. Approved
 
 ### cFE
 
