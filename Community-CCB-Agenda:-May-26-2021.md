@@ -137,6 +137,7 @@ Includes:
 [osal PR #1041](https://github.com/nasa/osal/pull/1041) Fix #1011, resolve discrepancies between countsem API and unit tests
 
 [osal PR #1046](https://github.com/nasa/osal/pull/1046) Fix #1010, resolve discrepancies between common API and unit tests
+
 > All API and unit test discrepancy related fixes Approved
 
 [osal PR #1030](https://github.com/nasa/osal/pull/1030) Fix #1024, check misc API return codes
