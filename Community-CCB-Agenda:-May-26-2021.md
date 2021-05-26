@@ -99,6 +99,7 @@ Includes:
 [cFE PR #1564](https://github.com/nasa/cfe/pull/1564) Fix #1476, Use CFE_MSG_SequenceCount_t for seqcnt type
 > Approved
 
+
 ## @jphickey
 
 [sch_lab PR #81](https://github.com/nasa/sch_lab/pull/81) Fix #80, exit the main loop if init fails
