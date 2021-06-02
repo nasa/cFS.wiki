@@ -20,6 +20,7 @@ Includes:
 ## @zanzaben
 
 [cFE PR #1586](https://github.com/nasa/cfe/issues/1586) Fix #814, add ES Misc Functional test
+
 [cFE PR #1591](https://github.com/nasa/cfe/issues/1591) Fix #1585, Fix Calculate CRC header return description
 
 ## @pepepr08
@@ -29,12 +30,15 @@ Includes:
 ## @skliper
 
 [cFE PR #1566](https://github.com/nasa/cfe/issues/1566) Fix #1442, Simplify CFE_FS_SetTimestamp and fix syslog typo
+
 [cFE PR #1592](https://github.com/nasa/cfe/issues/1592) Fix #1308, Removed redundant check/set of CFE_CPU_ID_VALUE
 
 
 ## @jphickey
 
 [cFE PR #1593](https://github.com/nasa/cfe/issues/1593) Fix #1544, add time get reference error bit
+
+[cFE PR #1596](https://github.com/nasa/cFE/pull/1596) Fix #1595, provide CFE assert lock/unlock 
 
 [osal PR #1056](https://github.com/nasa/osal/issues/1056) Fix #1013, resolve discrepancies between file API and unit tests
 
@@ -49,6 +53,7 @@ Includes:
 [osal PR #1065](https://github.com/nasa/osal/issues/1065) Fix #1061, add mutex lock around UtAssert globals
 
 [osal PR #1063](https://github.com/nasa/osal/issues/1063) Fix #1062, const correct OS_SelectFdIsSet
+
 
 
 
