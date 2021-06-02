@@ -33,6 +33,7 @@ Includes:
 
 [cFE PR #1592](https://github.com/nasa/cfe/issues/1592) Fix #1308, Removed redundant check/set of CFE_CPU_ID_VALUE
 
+[cFE PR #1594](https://github.com/nasa/cfe/issues/1594) WIP #1320 #1583 #508, Event ID updates
 
 ## @jphickey
 
