@@ -1,6 +1,7 @@
 # Announcements
 
-- How do we feel about squashing instead of rebase? 
+- How do we feel about squashing instead of rebase? There's downsides to both...
+  - https://andy-berry.co.uk/2015-08-why-squashing-commits-is-bad
 
 
 # Latest Integration Candidate
@@ -19,6 +20,7 @@ Includes:
 ## @zanzaben
 
 [cFE PR #1586](https://github.com/nasa/cfe/issues/1586) Fix #814, add ES Misc Functional test
+[cFE PR #1591](https://github.com/nasa/cfe/issues/1591) Fix #1585, Fix Calculate CRC header return description
 
 ## @pepepr08
 
