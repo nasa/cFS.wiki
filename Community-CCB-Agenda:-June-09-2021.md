@@ -43,7 +43,7 @@ IC:2021-06-08, In work
 
 [cFE PR #1612](https://github.com/nasa/cfe/issues/1612) Fix #1378, 1589, doxygen cleanup
 
-
+[osal PR #1070](https://github.com/nasa/osal/issues/1070) Fix #1069, add detail design template 
 
 
 
