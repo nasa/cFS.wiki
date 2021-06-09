@@ -40,10 +40,11 @@ IC:2021-06-08, In work
 
 ## @jphickey
 
-
 [cFE PR #1612](https://github.com/nasa/cfe/issues/1612) Fix #1378, 1589, doxygen cleanup
 
-[osal PR #1070](https://github.com/nasa/osal/issues/1070) Fix #1069, add detail design template 
+[cFE PR #1613](https://github.com/nasa/cfe/issues/1613) Fix #1490, allow multiple sources in add_cfe_coverage_test
+
+[osal PR #1070](https://github.com/nasa/osal/issues/1070) Fix #1069, add detail design template
 
 
 
