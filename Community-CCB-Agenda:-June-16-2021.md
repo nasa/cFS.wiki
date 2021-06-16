@@ -7,6 +7,7 @@
 # Latest Integration Candidate
 
 IC:2021-06-15, In work
+- [cFS Bundle PR #265](https://github.com/nasa/cfs/issues/265)
 
 # Items for Discussion
 
