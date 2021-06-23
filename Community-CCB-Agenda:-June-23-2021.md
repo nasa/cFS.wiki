@@ -30,6 +30,8 @@ IC:2021-06-22, In work
 
 ## @jphickey
 
+[cFE PR #1624](https://github.com/nasa/cFE/pull/1624) REVISITING Fix #596, scrub all UT_Report calls 
+
 [cFE PR #1633](https://github.com/nasa/cfe/issues/1633) Fix #1625, add test log file
 
 [osal PR #1066](https://github.com/nasa/osal/issues/1066) Fix #1052, implement missing parameter/retcode test permutations
@@ -37,5 +39,4 @@ IC:2021-06-22, In work
 [cFE PR #1627](https://github.com/nasa/cfe/issues/1627) Fix #1626, rename/clean CFE coverage assert macros
 
 [cFE PR #1630](https://github.com/nasa/cfe/issues/1630) Fix #1629, correct path to users guide warning log
-
 
