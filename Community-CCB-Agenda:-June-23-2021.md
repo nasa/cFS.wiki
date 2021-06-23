@@ -18,25 +18,32 @@ IC:2021-06-22, In work
 ## @nmullane
 
 [cFS PR #273](https://github.com/nasa/cfs/issues/273) Fix #272, Apply fix for Osal guide pdf generation
+> Approved
 
 ## @zanzaben
 
 [cFE PR #1634](https://github.com/nasa/cfe/issues/1634) Fix #1478, Expand CDS Functional Tests
-
+> Approved
 
 ## @skliper
 
 [cFE PR #1594](https://github.com/nasa/cfe/issues/1594) REVISITING Fix #1320 #1583 #508, Event ID updates
+> Approved
 
 ## @jphickey
 
-[cFE PR #1624](https://github.com/nasa/cFE/pull/1624) REVISITING Fix #596, scrub all UT_Report calls 
+[cFE PR #1624](https://github.com/nasa/cFE/pull/1624) REVISITING Fix #596, scrub all UT_Report calls
+> Approved 
 
-[cFE PR #1633](https://github.com/nasa/cfe/issues/1633) Fix #1625, add test log file
+[cFE PR #1633](https://github.com/nasa/cfe/issues/1633) Fix #1625, add test log filehttps://github.com/nasa/cfe/issues/1627
+> Approved. Now can write an issue to update the functional test.
 
 [osal PR #1066](https://github.com/nasa/osal/issues/1066) Fix #1052, implement missing parameter/retcode test permutations
+> Approved
 
 [cFE PR #1627](https://github.com/nasa/cfe/issues/1627) Fix #1626, rename/clean CFE coverage assert macros
+> Approved
 
 [cFE PR #1630](https://github.com/nasa/cfe/issues/1630) Fix #1629, correct path to users guide warning log
+> Approved
 
