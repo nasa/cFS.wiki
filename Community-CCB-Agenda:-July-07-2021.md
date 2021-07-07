@@ -21,6 +21,8 @@ IC:2021-06-29, Merged
 [cFS PR #291](https://github.com/nasa/cfs/issues/291) Fix #286, Documentation Duplicate Check
 > Approved.
 
+## @astrogeco
+
 > Added in meeting: https://github.com/nasa/osal/issues/1099
 "Move test runs out of Code QL Workflow #1099"
 Will use local workflow.
