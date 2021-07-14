@@ -1,20 +1,20 @@
-# Latest Integration Candidate
+## Latest Integration Candidate
 
 IC:2021-07-13, Merged
 <https://github.com/nasa/cFS/pull/297>
 
-# Items for Discussion
 
+## Items for Discussion
 
-## @zanzaben
+### @zanzaben
 
 [cFE PR #1660](https://github.com/nasa/cfe/issues/1660) Fix #1635, Change CI to use Test Log.
 
-## @jphickey
+### @jphickey
 
 [cFE PR #1664](https://github.com/nasa/cfe/issues/1664) Fix #1662, remove default .dat extension
 
-## @ArielAdamsNASA
+### @ArielAdamsNASA
 
 [cFS PR #292](https://github.com/nasa/cFS/pull/292) Fix #288, Add Workflow README
 
