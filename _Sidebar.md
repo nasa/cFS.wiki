@@ -5,7 +5,7 @@
 [Latest Community Announcement](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020)
 ***
 
-Join the [mailing list](https://lists.nasa.gov/mailman/listinfo/cfs-community)!
+Join our [Community Forum](https://github.com/nasa/cFS/discussions)!
 
 Contact the cFS team:  
 <cfs-program@lists.nasa.gov>
