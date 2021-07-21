@@ -26,6 +26,10 @@ IC:2021-07-20, Merged?
 
 [osal PR #1112](https://github.com/nasa/osal/issues/1112) Partial #1108, add typedef for OSAL status codes
 
+[cFE PR #1699](https://github.com/nasa/cFE/pull/1699) Fix #1698, correct return code check Â
+
+[cFE PR #1700](https://github.com/nasa/cFE/pull/1700) Fix #1599, documentation for FS APIs that return OSAL codes
+
 [cFE PR #1694](https://github.com/nasa/cfe/issues/1694) Fix #1693, correct function name in UT_BSP_Unlock
 
 [cFE PR #1671](https://github.com/nasa/cfe/issues/1671) Fix #1606, update documentation for CFE_ES_GetPoolBufInfo
