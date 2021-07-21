@@ -4,8 +4,13 @@
 
 ## Latest Integration Candidate
 
-IC:2021-07-20, Merged?
-<https://github.com/nasa/cfs/issues/311>
+IC:2021-07-20, Merged  
+<https://github.com/nasa/cfs/pull/311>
+
+**Combines**
+
+nasa/cFE#1665, v6.8.0-rc1+dev762  
+nasa/osal#1113, v5.1.0-rc1+dev573  
 
 
 ## Items for Discussion
