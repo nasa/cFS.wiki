@@ -33,9 +33,9 @@ nasa/osal#1116, https://github.com/nasa/osal/pull/1116
 ### @pepepr08
 
 [cFE PR #1711](https://github.com/nasa/cfe/issues/1711) *MERGED* Fix #1659, Add custom epoch support to TIME UT
-> Approved with changes: 
-> Open new issue to use configurable leap seconds
-> Open issue to add macro for manual inspection (MIR)("manual inspection required")
+> Approved with changes:
+* Open new issue to use configurable leap seconds
+* Open issue to add macro for manual inspection (MIR)("manual inspection required")
 
 ### @jphickey
 
