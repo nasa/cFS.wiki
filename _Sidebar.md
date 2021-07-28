@@ -1,4 +1,4 @@
-[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-July-21-2021)
+[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-July-28-2021)
 
 [Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/Community-CCB-Agenda:-July-14-2021)
 ***
