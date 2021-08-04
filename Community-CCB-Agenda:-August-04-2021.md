@@ -53,6 +53,8 @@ IC:2021-08-03, In progress
 
 [cFE PR #1707](https://github.com/nasa/cfe/issues/1707) [COMMUNITY:@pavll] Fix #1690, Tests for time conversion api
 
+[cFE PR #1758](https://github.com/nasa/cFE/pull/1758) Fix #1757, Handle fail status from internal functions of
+
 ### @nmullane
 
 [osal PR #1117](https://github.com/nasa/osal/issues/1117) Fix #1115, Add absolute branch coverage check
