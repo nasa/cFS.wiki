@@ -1,8 +1,14 @@
-# Welcome to the cFS wiki!
+## Welcome to the cFS wiki!
 
 This wiki details how cFS is run and managed from a management perspective. For detailed technical information and documentation see the repositories below.
 
-### The cFS Core
+### Configuration Control Board Agenda
+
+The CCB meets weekly on Wednesdays to discuss recent code changes. For details on the CCB process, [see the CCB section](#configuration-control-board-ccb).
+
+See latest agenda [here](Community-CCB-Agenda:-August-04-2021).
+
+### The cFS Framework
 
 * [cFS Bundle](https://github.com/nasa/cFS)    
 * [core Flight Executive(cFE)](https://github.com/nasa/cFE)
@@ -31,7 +37,7 @@ You can access our documentation at https://github.com/nasa/cFS/tree/gh-pages
 
 The latest community announcement was sent in October 2020. You can read more about the next cFS version, App updates, and the future of our community [here](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020).
 
-## Configuration Control Board
+## Configuration Control Board (CCB)
 
 ### Meetings
 
