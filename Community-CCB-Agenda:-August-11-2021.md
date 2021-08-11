@@ -15,9 +15,6 @@ IC:2021-08-10, [MERGED]!
 
 [cFE PR #1779](https://github.com/nasa/cfe/issues/1779) Fix #1775, #1773 - Adds invalid id syslog to for CFE_ES_DeleteApp and CFE_ES_ReloadApp and verifies required reporting
 
-[cFE PR #1779](https://github.com/nasa/cfe/issues/1779)  Fix #1775, #1773 - Adds invalid id syslog to for CFE_ES_DeleteApp and CFE_ES_ReloadApp and verifies required reporting
-
-
 ### @zanzaben
 
 [cFE PR #1745](https://github.com/nasa/cfe/issues/1745) [COMMUNITY:@pavll] Fix #1677, Add Message API Functional Test
