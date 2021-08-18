@@ -1,7 +1,7 @@
 ## Latest Integration Candidate
 
 IC:2021-08-17, [MERGED]!
-<https://github.com/nasa/cFS/pull/340>
+<https://github.com/nasa/cFS/pull/337>
 
 **Combines**
 
@@ -24,7 +24,7 @@ Remember to remove the one in apps so your local build succeeds cleanly
 
 [cFE PR #1802](https://github.com/nasa/cFE/pull/1802) [Community:jbohren-hbr] Adding note on SB undefined behavior with SB_PEND_FOREVER and CFE_SB_DeletePipe()
 
-[cFE PR #1777](https://github.com/nasa/cfe/issues/1777) [Community:jbohren-hbr] Adding test to cfe_testcase app demonstrating non-detection of pipe destruction by CFE_SB_ReceiveBuffer 
+[cFE PR #1777](https://github.com/nasa/cfe/issues/1777) [Community:jbohren-hbr] Adding test to cfe_testcase app demonstrating non-detection of pipe destruction by CFE_SB_ReceiveBuffer
 
 ### @zanzaben
 
