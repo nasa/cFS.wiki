@@ -14,7 +14,10 @@ IC:2021-08-24, MERGED!
 
 ### @skliper
 
+[cFE PR #1881](https://github.com/nasa/cfe/issues/1881) Fix #1879, Improve EVS code coverage 
+
 [cFE PR #1857](https://github.com/nasa/cfe/issues/1857) [MERGED] Fix #1771, End Child Task requirement remove error code
+
 [cFE PR #1752](https://github.com/nasa/cfe/issues/1752) [MERGED, Author @nmullane] Fix #1751, Add null pointer check to table GetAddresses and ReleaseAddresses
 
 ### @zanzaben
@@ -27,13 +30,13 @@ IC:2021-08-24, MERGED!
 
 ### @pepepr08
 
-https://github.com/nasa/cfe/issues/1865 Fix #1834 CFE_TBL_Modified: Test CRC, updated flag #1865
+[cFE PR #1865](https://github.com/nasa/cfe/issues/1865) Fix #1834 CFE_TBL_Modified: Test CRC, updated flag
 
 [cFE PR #1856](https://github.com/nasa/cfe/issues/1856) [MERGED]Fix #1827 Check error ctr to TransmitMsg test
 
 ### @jphickey
 
-https://github.com/nasa/cfe/issues/1877 Fix #1769, add call to CFE_ES_ExitChildTask #1877
+[cFE PR #1877](https://github.com/nasa/cfe/issues/1877) Fix #1769, add call to CFE_ES_ExitChildTask
 
 [cFE PR #1873](https://github.com/nasa/cfe/issues/1873) Fix #1672, return type conversions in CFE_ES_GetTaskName
 
@@ -64,6 +67,8 @@ https://github.com/nasa/cfe/issues/1877 Fix #1769, add call to CFE_ES_ExitChildT
 
 ### @astrogeco
 
-https://github.com/nasa/cfs-groundsystem/issues/190  Fix #189, Virtualenv and Pipenv .gitignore support #190 Community
+[cFS PR #347](https://github.com/nasa/cfs/issues/347) Fix #346, Use correct ref in CodeQL checkout
+
+[cFS-GroundSystem PR #190](https://github.com/nasa/cfs-groundsystem/issues/190) Fix #189, Virtualenv and Pipenv .gitignore support #190 Community
 
 [cFE PR #343](https://github.com/nasa/cfs/issues/343) [MERGED, Community @thnkslprpt] Fixed minor typos in the cFS docs
