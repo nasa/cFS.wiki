@@ -15,28 +15,38 @@ IC:2021-08-24, MERGED!
 ### @skliper
 
 [cFE PR #1881](https://github.com/nasa/cfe/issues/1881) Fix #1879, Improve EVS code coverage
+> Approved.
 
-[cFE PR #1884](https://github.com/nasa/cFE/pull/1884) Fix #1880, Improve FS coverage 
+[cFE PR #1884](https://github.com/nasa/cFE/pull/1884) Fix #1880, Improve FS coverage
+> Approved. 
 
 [cFE PR #1857](https://github.com/nasa/cfe/issues/1857) [MERGED] Fix #1771, End Child Task requirement remove error code
+> Approved.
 
 [cFE PR #1752](https://github.com/nasa/cfe/issues/1752) [MERGED, Author @nmullane] Fix #1751, Add null pointer check to table GetAddresses and ReleaseAddresses
+> Approved.
 
 ### @zanzaben
 
 [cFE PR #1860](https://github.com/nasa/cfe/issues/1860) Fix #1843, Add Time Clock Test
+> Approved.
 
 [cFE PR #1862](https://github.com/nasa/cfe/issues/1862) Fix #1819, Fix #1820, evs coverage test
+> Approved.
 
 [cFE PR #1758](https://github.com/nasa/cfe/issues/1758) [MERGED] Fix #1757, Handle fail status from internal functions of CFE_MSG_GetT…
+> Approved.
 
 ### @pepepr08
 
 [cFE PR #1865](https://github.com/nasa/cfe/issues/1865) Fix #1834 CFE_TBL_Modified: Test CRC, updated flag
+> Approved.
 
 [cFE PR #1856](https://github.com/nasa/cfe/issues/1856) [MERGED]Fix #1827 Check error ctr to TransmitMsg test
+> Approved.
 
 ### @jphickey
+> All these Approved.
 
 [cFE PR #1877](https://github.com/nasa/cfe/issues/1877) Fix #1769, add call to CFE_ES_ExitChildTask
 
@@ -70,7 +80,10 @@ IC:2021-08-24, MERGED!
 ### @astrogeco
 
 [cFS PR #347](https://github.com/nasa/cfs/issues/347) Fix #346, Use correct ref in CodeQL checkout
+> Approved. 
 
 [cFS-GroundSystem PR #190](https://github.com/nasa/cfs-groundsystem/issues/190) Fix #189, Virtualenv and Pipenv .gitignore support #190 Community
+> Approved. 
 
 [cFE PR #343](https://github.com/nasa/cfs/issues/343) [MERGED, Community @thnkslprpt] Fixed minor typos in the cFS docs
+> Approved. 
