@@ -14,7 +14,9 @@ IC:2021-08-24, MERGED!
 
 ### @skliper
 
-[cFE PR #1881](https://github.com/nasa/cfe/issues/1881) Fix #1879, Improve EVS code coverage 
+[cFE PR #1881](https://github.com/nasa/cfe/issues/1881) Fix #1879, Improve EVS code coverage
+
+[cFE PR #1884](https://github.com/nasa/cFE/pull/1884) Fix #1880, Improve FS coverage 
 
 [cFE PR #1857](https://github.com/nasa/cfe/issues/1857) [MERGED] Fix #1771, End Child Task requirement remove error code
 
