@@ -41,8 +41,10 @@ IC:2021-08-31
 ### @jphickey
 
 [osal PR #1136](https://github.com/nasa/osal/pull/1136) Fix #1135, add bitmask assert macros
+> Approved.
 
 [cFE PR #1923](https://github.com/nasa/cfe/issues/1913) Fix #1912, Update time tests to use bitmask check macros
+> Approved.
 
 [cFE PR #1864](https://github.com/nasa/cfe/issues/1864) [COMMUNITY: @jboren-hbr] cmake: Fix support for non-standard psp source directory
 > Approved.
