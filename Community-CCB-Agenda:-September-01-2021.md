@@ -44,11 +44,13 @@ IC:2021-08-31
 
 [cFE PR #1923](https://github.com/nasa/cfe/issues/1913) Fix #1912, Update time tests to use bitmask check macros
 
-
 [cFE PR #1864](https://github.com/nasa/cfe/issues/1864) [COMMUNITY: @jboren-hbr] cmake: Fix support for non-standard psp source directory
+> Approved.
 
 ### @ArielAdamsNASA
 
 [cFE PR #1902](https://github.com/nasa/cfe/issues/1902) Fix #1616, Incorrect OSAL Format in Users Guide Reference
+> Approved.
 
 [cFE PR #1903](https://github.com/nasa/cfe/issues/1903) Fix #1216, Update Directory Diagrams in App Developer Guide
+> Approved.
