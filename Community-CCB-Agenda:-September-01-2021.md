@@ -32,6 +32,7 @@ IC:2021-08-31
 [cFE PR #1922](https://github.com/nasa/cfe/issues/1922) Fix #1905, Improve SB coverage
 
 [cFE PR #1909](https://github.com/nasa/cfe/issues/1909) [COMMUNITY: @pavll] Fix #1302, Use macro in CFE_ResourceId_IsDefined
+> Deferred to Draco (jphickey to review in more detail)
 
 ### @zanzaben
 
