@@ -16,6 +16,7 @@ IC:2021-08-31
 ## Items for Discussion
 
 ### @skliper
+> All but last one of these Approved.
 
 [cFE PR #1891](https://github.com/nasa/cfe/issues/1891) Fix #1890, Improve resource ID branch coverage
 
@@ -26,8 +27,6 @@ IC:2021-08-31
 [cFE PR #1896](https://github.com/nasa/cfe/issues/1896) Fix #1895, Improve TIME branch coverage
 
 [cFE PR #1894](https://github.com/nasa/cfe/issues/1894) Fix #1893, Improve SBR branch coverage
-
-[cFE PR #1922](https://github.com/nasa/cfe/issues/1922) Fix #1905, Improve SB coverage
 
 [cFE PR #1922](https://github.com/nasa/cfe/issues/1922) Fix #1905, Improve SB coverage
 
