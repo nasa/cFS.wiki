@@ -20,7 +20,7 @@ IC:2021-08-31
 
 [cFE PR #1891](https://github.com/nasa/cfe/issues/1891) Fix #1890, Improve resource ID branch coverage
 
-[cFE PR #1904](https://github.com/nasa/cfe/issues/1891) Fix #1897 #1899, Improve TBL code coverage
+[cFE PR #1904](https://github.com/nasa/cfe/issues/1904) Fix #1897 #1899, Improve TBL code coverage
 
 [cFE PR #1889](https://github.com/nasa/cfe/issues/1889) Fix #1888, Improve MSG branch coverage
 
