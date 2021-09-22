@@ -1,7 +1,15 @@
 ## Latest Integration Candidate
 
-- [cFS PR #](https://github.com/nasa/cFS/pull/) IC:2021-09-21
+[cFS PR #359](https://github.com/nasa/cFS/pull/) IC:2021-09-21
 
+Combines:
+
+[cFE PR #1967](https://github.com/nasa/cFE/pull/1967) v6.8.0-rc1+dev1024  
+[osal PR #1158](https://github.com/nasa/osal/pull/1158) v5.1.0-rc1+dev619  
+[sch_lab #92](https://github.com/nasa/sch_lab/pull/92) v2.4.0-rc1+dev53  
+[sample_app PR #155](https://github.com/nasa/sample_app/pull/155) v1.2.0-rc1+dev73  
+[to_lab PR #105](https://github.com/nasa/to_lab/pull/105) v2.4.0-rc1+dev58  
+[ci_lab PR #93](https://github.com/nasa/ci_lab/pull/93) v2.4.0-rc1+dev46  
 
 ## Items for Discussion
 
