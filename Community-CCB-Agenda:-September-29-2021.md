@@ -52,5 +52,6 @@ Includes
 Additional topic: email post shared by Alan Cudmore. Main question is: 
 "Is the SCH application intended to be used when the underlying RTOS already provides sound real-time scheduling capability?" 
 > See https://github.com/nasa/cFS/discussions/365
+
 > This ESA Software Engineering Handbook is a key part of this discussion, and perhaps going forward for cFS.
 
