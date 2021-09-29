@@ -22,6 +22,7 @@ Includes
 ## Items for Discussion
 
 ### [@jphickey](https://github.com/jphickey)
+> Approved.
 
 [cFE PR #1983](https://github.com/nasa/cfe/issues/1983) Fix #1982, extended header definitions and test updates  
 
