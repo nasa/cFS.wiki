@@ -25,7 +25,7 @@ Includes
 
 [cFE PR #1983](https://github.com/nasa/cfe/issues/1983) Fix #1982, extended header definitions and test updates  
 
-[cFE PR #1978](https://github.com/nasa/cfe/issues/1978) Fix #1977, Functional requirements grammar cleanup  
+
 
 [osal PR #1169](https://github.com/nasa/osal/issues/1169) Fix #1166, recognize ifdef __cplusplus  
 
@@ -40,8 +40,12 @@ Includes
 
 <!-- ### [@pepepr08](https://github.com/pepepr08) -->
 
-<!-- ### [@skliper](https://github.com/skliper) -->
+### [@skliper](https://github.com/skliper)
+
+[cFE PR #1978](https://github.com/nasa/cfe/issues/1978) Fix #1977, Functional requirements grammar cleanup  
 
 
 <!-- ### [@astrogeco](https://github.com/astrogeco) -->
+
+
 
