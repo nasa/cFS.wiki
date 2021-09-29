@@ -27,24 +27,30 @@ Includes
 > Approved.
 
 [osal PR #1169](https://github.com/nasa/osal/issues/1169) Fix #1166, recognize ifdef __cplusplus  
+> Approved.
 
 [osal PR #1168](https://github.com/nasa/osal/issues/1168) Fix #1167, vxWorks intLib stub aliasing issue  
+> Approved.
 
 
 
 ### [@ArielAdamsNASA](https://github.com/ArielAdamsNASA)
 
 [cFS PR #363](https://github.com/nasa/cfs/issues/363) Fix #129, Add CI Status Badge in README  
-
+> Approved.
 
 <!-- ### [@pepepr08](https://github.com/pepepr08) -->
 
 ### [@skliper](https://github.com/skliper)
 
 [cFE PR #1978](https://github.com/nasa/cfe/issues/1978) Fix #1977, Functional requirements grammar cleanup  
+> Approved.  
 
 
 <!-- ### [@astrogeco](https://github.com/astrogeco) -->
 
-
+> Additional topic: email post shared by Alan Cudmore. Main question is: 
+"Is the SCH application intended to be used when the underlying RTOS already provides sound real-time scheduling capability?" 
+See https://github.com/nasa/cFS/discussions/365
+This ESA Software Engineering Handbook is a key part of this discussion, and perhaps going forward for cFS.
 
