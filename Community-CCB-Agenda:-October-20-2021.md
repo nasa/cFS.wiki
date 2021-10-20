@@ -35,4 +35,6 @@ Trying out new naming scheme for ICs
 [cFE PR #1911](https://github.com/nasa/cfe/issues/1911) Fix #1300, CFE_ES_MemAddOff structure to associated CFE_ES_MemAddress_t and CFE_ES_MemOffset_t
 > Approved.
 
-> Added in mtg and Approved: https://github.com/nasa/PSP/pull/314
+> Added in mtg:
+Fix #313, check the address in PSP get segment stubs #314 (https://github.com/nasa/PSP/pull/314)
+> Approved
