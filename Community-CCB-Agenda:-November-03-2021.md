@@ -17,10 +17,12 @@ Working on a build problem on RTEMS
 ### [@jphickey](https://github.com/jphickey)
 
 [cFE PR #1966](https://github.com/nasa/cfe/issues/1966) Fix #1965, better message type pointer conversion
+> After discussion, approved.
 
 ### [@ArielAdamsNASA](https://github.com/ArielAdamsNASA)
 
 [cFS PR #381](https://github.com/nasa/cfs/issues/381) Fix #380, OSAL CodeQL Full Configuration Path
+> Approved.
 
 [osal PR #1186](https://github.com/nasa/osal/issues/1186)   Fix #1183, Add Duplicate Check to Local Unit Test
 
