@@ -4,7 +4,7 @@ This wiki details how cFS is run and managed from a management perspective. For 
 
 ### Configuration Control Board Agenda
 
-[CLICK HERE for latest agenda](https://github.com/nasa/cFS/wiki/CCB:-2022.04.27) 
+[CLICK HERE for latest agenda](https://github.com/nasa/cFS/wiki/CCB:-2022.05.04) 
 
 The CCB meets weekly on Wednesdays to discuss recent code changes. For details on the CCB process, [see the CCB section](#configuration-control-board-ccb).
 
