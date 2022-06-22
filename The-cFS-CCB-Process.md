@@ -49,4 +49,113 @@ We use the "CCB:Ready" label as a queue for the next set of issues and pull requ
 The following GitHub search keys are useful for finding new pull requests and issues for discussion at the CCB:  
 `label:CCB:Ready` `label:CCB:FastTrack` `is:new` `is:pr`  `is:open`
 
-#### Preparing the Agenda and adding a new entry to the Wiki
+## Merging Pull Requests after a CCB
+
+The following only applies to pull requests in the cFS-Framework: cFE, osal, PSP, ci_lab, to_lab, sch_lab, sample_app, sample_lib, cFS-GroundSystem, elf2cfetbl, and tblCRCTool. 
+
+### Setting up your local git environment
+
+1. Set up git access using ssh keys. 
+2. Fork each repository in the cFS-framework including the bundle.
+3. Set up two remotes on your local environment: origin (nasa org repos) and fork (you can name this one as your username)
+4. Enable automatic pull-request branch fetches: Add the following to your .git/config file in your bundle repo.
+
+```
+[remote "origin"]
+		fetch = +refs/pull/*:refs/remotes/origin/pull/*
+```
+See <https://gist.github.com/piscisaureus/3342247> for a more detailed setup
+
+This will enable you to check out and merge pull request commits as local branches. 
+### Prepare the integration candidate branches
+
+The IC branches in each repository are meant for batch combination of approved PRs. These merges are done locally. 
+
+Before getting started with batch merges, make sure that both the remote and your local integration-candidate branches for all submodules are even with the main branch. 
+
+An easy way to do this is as follows: 
+
+```
+cd cfs
+git checkout main
+git pull
+git checkout integration-candidate
+git rebase main
+git log -1
+```
+
+THe output of git log should show that you're "even" with the remote and main. For example
+
+```git
+cfs % git log -1                                 
+commit 89d0bda572edc99b868a9f4ab8d214755d38602e (HEAD -> integration-candidate, origin/main, origin/HEAD, nasa/main, nasa/integration-candidate, astrogeco/integration-candidate, main)
+Merge: e158073 84e75f6
+Author: Gerardo E. Cruz-Ortiz <59618057+astrogeco@users.noreply.github.com>
+Date:   Wed Jun 22 11:42:32 2022 -0400
+
+    Merge pull request #505 from nasa/integration-candidate
+    
+    cFS Bundle Integration candidate: Caelum-rc4+dev11
+```
+
+The first line above shows that the local HEAD commit `89d0bda572edc99b868a9f4ab8d214755d38602e` in the integration branch is also the head commit for the origin main and integration branches as well as for other remotes. Note that in this example there are actually three remotes origin, nasa, and astrogeco. 
+
+
+### Merge approved PRs in submodules
+
+Navigate to a local submodule that has open and approved pull requests.  Merge PRs one by one by using the following commands:
+
+```
+cd COMPONENT-SUBMODULE
+git checkout integration-candidate
+git merge origin/pull/XYZ/head --no-ff
+```
+where `XYZ` refers to the PR's number. The `no-ff` flag forces git to create a new commit message. The message should read as follows:
+
+```
+Merge pull request #XYZ from author/fork-branch-name
+
+Fix #ABC, Pull Request Title
+```
+
+Then, push the local integration-candidate branch containing the newly-merged PR to the nasa remote's integration candidate. This will kick off the github actions workflows. 
+
+In parallel, update the submodule hash at the bundle level: 
+
+```
+cd CFS_DIR
+git commit MODIFIED-SUBMODULE
+```
+
+For the commit messsage, use 
+
+```
+IC:CodenameBaseline+devNUMBER
+
+nasa/COMPONENTNAME#XYZ, Pull Request Title
+```
+
+This links the merged PR in the submodule with the bundle repository. Note however, that we've removed the issue number `#ABC` reference. Then, push to the integration-candidate branch in the nasa cFS bundle repository. 
+
+### Prepare the cFS-Bundle integration candidate pull request
+
+Once there's at least one new commit at the bundle-level integration-candidate, open a new pull request in that repository. For the pull request information add the pull request titles for each submodules. If appropriate, cross-component pull requests that falls within a shared topic, can be grouped using small "sections" in the PR description. 
+
+### Merge local ICs into local main branch
+### Update version.h and Readme.md Changelog section 
+### Ammend merge commit to add build number changes in Step 4.
+### Push local ICs to your fork's main branches
+### Squash all IC commits in your local bundle repo.
+### Force push bundle repo to nasa integration-candidate
+### Push local submodule main branches to nasa main branches
+### Ensure submodules in bundle integration-candidate point to newly pushed submodule main branches in nasa repos. 
+### Verify that all submodule checks are passing
+### Ensure all PR information is filled out for Bundle Integration candidate
+### Verify that all Bundle IC checks pass
+### Click merge button
+### Fetch new main branch for all submodules
+### Rebase local submodule integration-candidate onto new main branch; this should make them even.
+### Push local submodule integration-candidates onto nasa repos
+### Checkout and pull bundle main branch from origin
+### Rebase local bundle integration-candidate on top of new bundle main branch.
+### Push local bundle integration-candidates onto nasa bundle integration-candidate
