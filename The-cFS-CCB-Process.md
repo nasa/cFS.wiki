@@ -141,8 +141,27 @@ This links the merged PR in the submodule with the bundle repository. Note howev
 
 Once there's at least one new commit at the bundle-level integration-candidate, open a new pull request in that repository. For the pull request information add the pull request titles for each submodules. If appropriate, cross-component pull requests that falls within a shared topic, can be grouped using small "sections" in the PR description. 
 
-### Merge local ICs into local main branch
 ### Update version.h and Readme.md Changelog section 
+
+Once all PRs for the current cycle have been merged and these merges are reflected in the cFS bundle integration-candidate, ensure that all github workflow checks are passing. 
+
+### Merge local ICs into local main branch
+
+Then, locally checkout each modified submodule's main branch and merge the IC using the following command 
+
+```
+git merge integration-candidate --no-ff
+```
+
+and commit-message convention:
+
+```git
+Merge IC:CodenameBaseline+devNUMBER, SUBMODULE vBASELINE+devBUILDNUM
+
+- Bulleted list of PR titles
+- See <nasa/cFS#BUNDLE_PR_NUM>
+```
+
 ### Ammend merge commit to add build number changes in Step 4.
 ### Push local ICs to your fork's main branches
 ### Squash all IC commits in your local bundle repo.
@@ -159,3 +178,4 @@ Once there's at least one new commit at the bundle-level integration-candidate, 
 ### Checkout and pull bundle main branch from origin
 ### Rebase local bundle integration-candidate on top of new bundle main branch.
 ### Push local bundle integration-candidates onto nasa bundle integration-candidate
+Gary’s performance year (PY22) started with revisiting an earlier study of his into the effects of optical aberration on guide star imaging for the Roman Space Telescope’s (RST) Fine Guidance System (FGS).  Unfortunately, Gary’s reanalysis revealed that FGS measurements, and therefore RST’s pointing performance, were indeed significantly sensitive to the effects of optical aberration and needed correction.
