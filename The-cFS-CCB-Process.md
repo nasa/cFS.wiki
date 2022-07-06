@@ -178,4 +178,3 @@ Merge IC:CodenameBaseline+devNUMBER, SUBMODULE vBASELINE+devBUILDNUM
 ### Checkout and pull bundle main branch from origin
 ### Rebase local bundle integration-candidate on top of new bundle main branch.
 ### Push local bundle integration-candidates onto nasa bundle integration-candidate
-Gary’s performance year (PY22) started with revisiting an earlier study of his into the effects of optical aberration on guide star imaging for the Roman Space Telescope’s (RST) Fine Guidance System (FGS).  Unfortunately, Gary’s reanalysis revealed that FGS measurements, and therefore RST’s pointing performance, were indeed significantly sensitive to the effects of optical aberration and needed correction.
