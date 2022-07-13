@@ -1,6 +1,6 @@
-[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/CCB:-2022.07.06)
+[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/CCB:-2022.07.13)
 
-[Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/CCB:-2022.06.29)
+[Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/CCB:-2022.07.06)
 
 ***
 [Latest Community Announcement](https://github.com/nasa/cFS/wiki/Community-Announcement-October-2020)
