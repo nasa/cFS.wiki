@@ -1,4 +1,4 @@
-[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/CCB:-2025.09.26)
+[Latest Configuration Control Board Agenda](https://github.com/nasa/cFS/wiki/CCB:-2025.11.13)
 
 [Notes from previous CCB Meeting](https://github.com/nasa/cFS/wiki/CCB:-2025.09.18)
 
